@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "productos": {
     "acelga": {
       "nombre_producto": "Acelga",
@@ -71,7 +71,7 @@
     "alfalfa": {
       "nombre_producto": "Alfalfa",
       "Chedraui": {
-        "precio": 14.0,
+        "precio": 13.9,
         "nombre": "Alfalfa Fresca Kg",
         "unidad": "un"
       },
@@ -128,8 +128,8 @@
     "betabel": {
       "nombre_producto": "Betabel",
       "Chedraui": {
-        "precio": 12.5,
-        "nombre": "Betabel por Kg",
+        "precio": 15.5,
+        "nombre": "Betabel Cambray con Rabo",
         "unidad": "kg"
       },
       "HEB": {
@@ -322,7 +322,7 @@
     "chicharo": {
       "nombre_producto": "Chícharo",
       "Chedraui": {
-        "precio": 94.9,
+        "precio": 58.5,
         "nombre": "Chícharo por kg",
         "unidad": "kg"
       },
@@ -682,7 +682,7 @@
     "germen_soya": {
       "nombre_producto": "Germen de Soya",
       "Chedraui": {
-        "precio": 39.9,
+        "precio": 64.9,
         "nombre": "Germen de Soya por kg",
         "unidad": "kg"
       },
@@ -806,8 +806,8 @@
     "jitomate_bola": {
       "nombre_producto": "Jitomate / Tomate Bola",
       "Chedraui": {
-        "precio": 26.0,
-        "nombre": "Tomate Bola por kg",
+        "precio": 30.0,
+        "nombre": "Jitomate Beef Gourmet Bola Kg",
         "unidad": "kg"
       },
       "HEB": {
@@ -863,7 +863,7 @@
     "lechuga_romana": {
       "nombre_producto": "Lechuga Romana",
       "Chedraui": {
-        "precio": 17.0,
+        "precio": 22.0,
         "nombre": "Lechuga Romana Pieza",
         "unidad": "un"
       },
@@ -938,7 +938,7 @@
     "mandarina": {
       "nombre_producto": "Mandarina",
       "Chedraui": {
-        "precio": 55.0,
+        "precio": 65.0,
         "nombre": "Mandarina por Kg",
         "unidad": "kg"
       },
@@ -1133,7 +1133,7 @@
     "papa_cambray": {
       "nombre_producto": "Papa Cambray",
       "Chedraui": {
-        "precio": 49.0,
+        "precio": 50.5,
         "nombre": "Papa Cambray por kg",
         "unidad": "kg"
       },
@@ -1391,7 +1391,7 @@
     "sandia": {
       "nombre_producto": "Sandía",
       "Chedraui": {
-        "precio": 21.0,
+        "precio": 21.9,
         "nombre": "Sandia Blanca Rayada por Kg",
         "unidad": "kg"
       },
@@ -1409,7 +1409,7 @@
     "te_limon": {
       "nombre_producto": "Té Limón",
       "Chedraui": {
-        "precio": 15.0,
+        "precio": 14.9,
         "nombre": "Té de Limón Manojo por Pieza",
         "unidad": "un"
       },
@@ -1518,7 +1518,7 @@
     "uva_roja": {
       "nombre_producto": "Uva Roja",
       "Chedraui": {
-        "precio": 111.9,
+        "precio": 89.0,
         "nombre": "Uva Roja sin Semilla por Kg",
         "unidad": "kg"
       },
@@ -1536,7 +1536,7 @@
     "uva_verde": {
       "nombre_producto": "Uva Verde",
       "Chedraui": {
-        "precio": 99.9,
+        "precio": 93.5,
         "nombre": "Uva Verde por kg",
         "unidad": "kg"
       }
@@ -1701,7 +1701,7 @@
       },
       {
         "nombre": "Albahaca Rollo",
-        "precio": 12.5,
+        "precio": 16.5,
         "unidad": "un"
       },
       {
@@ -1711,7 +1711,7 @@
       },
       {
         "nombre": "Alfalfa Fresca Kg",
-        "precio": 14.0,
+        "precio": 13.9,
         "unidad": "un"
       },
       {
@@ -1771,12 +1771,17 @@
       },
       {
         "nombre": "Betabel por Kg",
-        "precio": 12.5,
+        "precio": 28.5,
         "unidad": "kg"
       },
       {
         "nombre": "Blue Berry Domo 170g",
         "precio": 58.5,
+        "unidad": "un"
+      },
+      {
+        "nombre": "Blue Berry Tamaño Jumbo 278g",
+        "precio": 129.0,
         "unidad": "un"
       },
       {
@@ -1831,7 +1836,7 @@
       },
       {
         "nombre": "Calabaza Criolla por Kg",
-        "precio": 36.5,
+        "precio": 50.5,
         "unidad": "kg"
       },
       {
@@ -1971,7 +1976,7 @@
       },
       {
         "nombre": "Champiñón Monteblanco Baby 250g",
-        "precio": 39.9,
+        "precio": 38.0,
         "unidad": "un"
       },
       {
@@ -2001,7 +2006,7 @@
       },
       {
         "nombre": "Chícharo por kg",
-        "precio": 94.9,
+        "precio": 58.5,
         "unidad": "kg"
       },
       {
@@ -2171,7 +2176,7 @@
       },
       {
         "nombre": "Cremini Monteblanco Selección 225g",
-        "precio": 34.0,
+        "precio": 39.0,
         "unidad": "un"
       },
       {
@@ -2236,7 +2241,7 @@
       },
       {
         "nombre": "Espinaca Baby Hidropónica Eva 200g",
-        "precio": 49.9,
+        "precio": 50.0,
         "unidad": "un"
       },
       {
@@ -2331,7 +2336,7 @@
       },
       {
         "nombre": "Garbanzo Fresco por Pieza",
-        "precio": 25.0,
+        "precio": 24.9,
         "unidad": "un"
       },
       {
@@ -2366,12 +2371,12 @@
       },
       {
         "nombre": "Germen de Soya Germimax 250g",
-        "precio": 35.9,
+        "precio": 36.0,
         "unidad": "un"
       },
       {
         "nombre": "Germen de Soya por kg",
-        "precio": 39.9,
+        "precio": 64.9,
         "unidad": "kg"
       },
       {
@@ -2391,7 +2396,7 @@
       },
       {
         "nombre": "Granada Roja por kg",
-        "precio": 68.0,
+        "precio": 69.9,
         "unidad": "kg"
       },
       {
@@ -2421,7 +2426,7 @@
       },
       {
         "nombre": "Hierbas de Olor por Pieza",
-        "precio": 8.5,
+        "precio": 13.9,
         "unidad": "un"
       },
       {
@@ -2441,7 +2446,7 @@
       },
       {
         "nombre": "Hinojo Pieza",
-        "precio": 40.0,
+        "precio": 39.9,
         "unidad": "un"
       },
       {
@@ -2526,17 +2531,12 @@
       },
       {
         "nombre": "Jitomate Saladet Campo Vivo Orgánico 450g",
-        "precio": 50.0,
+        "precio": 49.9,
         "unidad": "un"
       },
       {
         "nombre": "Jitomate Uva Campo Vivo Orgánico 280g",
         "precio": 51.5,
-        "unidad": "un"
-      },
-      {
-        "nombre": "Kale Vegetalistos 150g",
-        "precio": 55.9,
         "unidad": "un"
       },
       {
@@ -2601,7 +2601,7 @@
       },
       {
         "nombre": "Lechuga Francesa Pieza",
-        "precio": 42.5,
+        "precio": 24.5,
         "unidad": "un"
       },
       {
@@ -2650,11 +2650,6 @@
         "unidad": "un"
       },
       {
-        "nombre": "Lechuga Mr Lucky Orejona Organica 2 Piezas",
-        "precio": 44.5,
-        "unidad": "un"
-      },
-      {
         "nombre": "Lechuga Mr. Lucky Rallada 284g",
         "precio": 35.0,
         "unidad": "un"
@@ -2666,7 +2661,7 @@
       },
       {
         "nombre": "Lechuga Romana Pieza",
-        "precio": 17.0,
+        "precio": 22.0,
         "unidad": "un"
       },
       {
@@ -2686,7 +2681,7 @@
       },
       {
         "nombre": "Lima de Chiche por kg",
-        "precio": 13.5,
+        "precio": 69.9,
         "unidad": "kg"
       },
       {
@@ -2736,7 +2731,7 @@
       },
       {
         "nombre": "Mandarina por Kg",
-        "precio": 55.0,
+        "precio": 65.0,
         "unidad": "kg"
       },
       {
@@ -2981,7 +2976,7 @@
       },
       {
         "nombre": "Pakchoy kg",
-        "precio": 66.5,
+        "precio": 78.5,
         "unidad": "kg"
       },
       {
@@ -3026,7 +3021,7 @@
       },
       {
         "nombre": "Papa Cambray por kg",
-        "precio": 49.0,
+        "precio": 50.5,
         "unidad": "kg"
       },
       {
@@ -3231,7 +3226,7 @@
       },
       {
         "nombre": "Romerito kg",
-        "precio": 23.9,
+        "precio": 30.9,
         "unidad": "kg"
       },
       {
@@ -3276,7 +3271,7 @@
       },
       {
         "nombre": "Sandia Blanca Rayada por Kg",
-        "precio": 21.0,
+        "precio": 21.9,
         "unidad": "kg"
       },
       {
@@ -3301,7 +3296,7 @@
       },
       {
         "nombre": "Seta Monteblanco Selección 250g",
-        "precio": 33.5,
+        "precio": 34.9,
         "unidad": "un"
       },
       {
@@ -3326,17 +3321,17 @@
       },
       {
         "nombre": "Té de Limón Manojo por Pieza",
-        "precio": 15.0,
+        "precio": 14.9,
         "unidad": "un"
       },
       {
         "nombre": "Tejocote por kg",
-        "precio": 52.0,
+        "precio": 21.0,
         "unidad": "kg"
       },
       {
         "nombre": "Tomate Bola por kg",
-        "precio": 26.0,
+        "precio": 34.9,
         "unidad": "kg"
       },
       {
@@ -3461,7 +3456,7 @@
       },
       {
         "nombre": "Tuna por kg",
-        "precio": 35.0,
+        "precio": 39.9,
         "unidad": "kg"
       },
       {
@@ -3486,12 +3481,12 @@
       },
       {
         "nombre": "Uva Roja sin Semilla por Kg",
-        "precio": 111.9,
+        "precio": 89.0,
         "unidad": "kg"
       },
       {
         "nombre": "Uva Verde por kg",
-        "precio": 99.9,
+        "precio": 93.5,
         "unidad": "kg"
       },
       {
@@ -7072,52 +7067,132 @@
   },
   "cambios": [
     {
-      "producto": "chicharo",
-      "nombre_producto": "Chícharo",
-      "tienda": "Chedraui",
-      "precio_anterior": 58.5,
-      "precio_nuevo": 94.9,
-      "diferencia": 36.4,
-      "porcentaje": 62.2,
-      "fecha_anterior": "2026-11-28"
-    },
-    {
       "producto": "germen_soya",
       "nombre_producto": "Germen de Soya",
       "tienda": "Chedraui",
-      "precio_anterior": 64.9,
-      "precio_nuevo": 39.9,
-      "diferencia": -25.0,
-      "porcentaje": -38.5,
-      "fecha_anterior": "2026-11-28"
+      "precio_anterior": 39.9,
+      "precio_nuevo": 64.9,
+      "diferencia": 25.0,
+      "porcentaje": 62.7,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "chicharo",
+      "nombre_producto": "Chícharo",
+      "tienda": "Chedraui",
+      "precio_anterior": 94.9,
+      "precio_nuevo": 58.5,
+      "diferencia": -36.4,
+      "porcentaje": -38.4,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "lechuga_romana",
+      "nombre_producto": "Lechuga Romana",
+      "tienda": "Chedraui",
+      "precio_anterior": 17.0,
+      "precio_nuevo": 22.0,
+      "diferencia": 5.0,
+      "porcentaje": 29.4,
+      "fecha_anterior": "2026-11-29"
     },
     {
       "producto": "betabel",
       "nombre_producto": "Betabel",
       "tienda": "Chedraui",
-      "precio_anterior": 15.5,
-      "precio_nuevo": 12.5,
-      "diferencia": -3.0,
-      "porcentaje": -19.4,
-      "fecha_anterior": "2026-11-28"
+      "precio_anterior": 12.5,
+      "precio_nuevo": 15.5,
+      "diferencia": 3.0,
+      "porcentaje": 24.0,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "uva_roja",
+      "nombre_producto": "Uva Roja",
+      "tienda": "Chedraui",
+      "precio_anterior": 111.9,
+      "precio_nuevo": 89.0,
+      "diferencia": -22.9,
+      "porcentaje": -20.5,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "mandarina",
+      "nombre_producto": "Mandarina",
+      "tienda": "Chedraui",
+      "precio_anterior": 55.0,
+      "precio_nuevo": 65.0,
+      "diferencia": 10.0,
+      "porcentaje": 18.2,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "jitomate_bola",
+      "nombre_producto": "Jitomate / Tomate Bola",
+      "tienda": "Chedraui",
+      "precio_anterior": 26.0,
+      "precio_nuevo": 30.0,
+      "diferencia": 4.0,
+      "porcentaje": 15.4,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "uva_verde",
+      "nombre_producto": "Uva Verde",
+      "tienda": "Chedraui",
+      "precio_anterior": 99.9,
+      "precio_nuevo": 93.5,
+      "diferencia": -6.4,
+      "porcentaje": -6.4,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "sandia",
+      "nombre_producto": "Sandía",
+      "tienda": "Chedraui",
+      "precio_anterior": 21.0,
+      "precio_nuevo": 21.9,
+      "diferencia": 0.9,
+      "porcentaje": 4.3,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "papa_cambray",
+      "nombre_producto": "Papa Cambray",
+      "tienda": "Chedraui",
+      "precio_anterior": 49.0,
+      "precio_nuevo": 50.5,
+      "diferencia": 1.5,
+      "porcentaje": 3.1,
+      "fecha_anterior": "2026-11-29"
+    },
+    {
+      "producto": "alfalfa",
+      "nombre_producto": "Alfalfa",
+      "tienda": "Chedraui",
+      "precio_anterior": 14.0,
+      "precio_nuevo": 13.9,
+      "diferencia": -0.1,
+      "porcentaje": -0.7,
+      "fecha_anterior": "2026-11-29"
     },
     {
       "producto": "te_limon",
       "nombre_producto": "Té Limón",
       "tienda": "Chedraui",
-      "precio_anterior": 14.9,
-      "precio_nuevo": 15.0,
-      "diferencia": 0.1,
-      "porcentaje": 0.7,
-      "fecha_anterior": "2026-11-28"
+      "precio_anterior": 15.0,
+      "precio_nuevo": 14.9,
+      "diferencia": -0.1,
+      "porcentaje": -0.7,
+      "fecha_anterior": "2026-11-29"
     }
   ],
   "fuentes": {
     "Chedraui": {
       "ok": true,
       "stale": false,
-      "fecha": "2026-11-29",
-      "n": 395
+      "fecha": "2026-11-30",
+      "n": 394
     },
     "HEB": {
       "ok": false,
