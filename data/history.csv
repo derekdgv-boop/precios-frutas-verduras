@@ -14869,3 +14869,88 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-11,yaca,Chedraui,41.0,Yaca Fruta kg,kg
 2026-12-11,zanahoria,Chedraui,13.9,Zanahoria por kg,kg
 2026-12-11,zarzamora,Chedraui,48.5,Zarzamora por Pieza,un
+2026-12-12,acelga,Chedraui,9.9,Acelgas Rollo,un
+2026-12-12,aguacate,Chedraui,19.9,Aguacate Hass por Kg,kg
+2026-12-12,ajo,Chedraui,181.9,Ajo por Kg,kg
+2026-12-12,alfalfa,Chedraui,13.9,Alfalfa Fresca Kg,un
+2026-12-12,apio,Chedraui,29.9,Apio por kg,kg
+2026-12-12,berenjena,Chedraui,64.9,Berenjena por Kg,kg
+2026-12-12,betabel,Chedraui,15.5,Betabel Cambray con Rabo,kg
+2026-12-12,brocoli,Chedraui,39.9,Brócoli por Kg,kg
+2026-12-12,camote,Chedraui,44.5,Camote Amarillo por kg,kg
+2026-12-12,cana_azucar,Chedraui,26.0,Caña por Kg,kg
+2026-12-12,cebolla_blanca,Chedraui,44.0,Cebolla Blanca por kg,kg
+2026-12-12,cebolla_cambray,Chedraui,13.9,Cebolla de Cambray por Manojo,un
+2026-12-12,cebolla_morada,Chedraui,54.9,Cebolla Morada por kg,kg
+2026-12-12,cebollin,Chedraui,14.5,Cebollín por Pieza,un
+2026-12-12,cereza,Chedraui,195.0,Cereza Jumbo 454 gr,un
+2026-12-12,chayote,Chedraui,19.9,Chayote sin Espinas por kg,kg
+2026-12-12,chicharo,Chedraui,58.5,Chícharo por kg,kg
+2026-12-12,chile_arbol,Chedraui,166.5,Chile de Árbol por Kg,kg
+2026-12-12,chile_guero,Chedraui,78.5,Chile Güero por Kg,kg
+2026-12-12,chile_habanero,Chedraui,120.0,Chile Habanero por Kg,kg
+2026-12-12,chile_poblano,Chedraui,89.0,Chile Poblano por Kg,kg
+2026-12-12,chile_serrano,Chedraui,79.9,Chile Serrano por Kg,kg
+2026-12-12,cilantro,Chedraui,9.9,Cilantro Rollo,un
+2026-12-12,ciruela_roja,Chedraui,63.5,Ciruela con Hueso por kg,kg
+2026-12-12,col_blanca,Chedraui,19.9,Col Blanca por kg,kg
+2026-12-12,coliflor,Chedraui,33.5,Floretes de Coliflor Mr. Lucky 454g,un
+2026-12-12,durazno_rojo,Chedraui,91.5,Durazno Rojo por Kg,kg
+2026-12-12,ejote,Chedraui,59.9,Ejote por kg,kg
+2026-12-12,elote,Chedraui,56.0,Grano de Elote por kg,kg
+2026-12-12,epazote,Chedraui,15.9,Epazote Rollo,un
+2026-12-12,esparrago,Chedraui,149.0,Esparrago Verde 454g,un
+2026-12-12,espinaca,Chedraui,9.9,Espinacas Rollo,un
+2026-12-12,frambuesa,Chedraui,58.5,Frambuesa Domo 170g,un
+2026-12-12,fresa,Chedraui,21.9,Vaso Pepino Fresa Pieza,un
+2026-12-12,germen_soya,Chedraui,64.9,Germen de Soya por kg,kg
+2026-12-12,guanabana,Chedraui,89.5,Guanábana por Kg,kg
+2026-12-12,guayaba,Chedraui,54.0,Guayaba por Kg,kg
+2026-12-12,jamaica,Chedraui,190.0,Jamaica por kg,kg
+2026-12-12,jengibre,Chedraui,70.5,Jengibre por kg,kg
+2026-12-12,jicama,Chedraui,16.9,Jícama por Kg,kg
+2026-12-12,jitomate_saladet,Chedraui,59.0,Tomate Saladet por kg,kg
+2026-12-12,jitomate_bola,Chedraui,30.0,Jitomate Beef Gourmet Bola Kg,kg
+2026-12-12,kiwi,Chedraui,109.0,Kiwi por Kg,kg
+2026-12-12,lechuga_orejona,Chedraui,26.0,Lechuga Larga Pieza,un
+2026-12-12,lechuga_romana,Chedraui,23.9,Lechuga Romana Pieza,un
+2026-12-12,lechuga_sangria,Chedraui,22.5,Lechuga Sangría Pieza,un
+2026-12-12,limon,Chedraui,24.9,Limón sin Semilla por Kg,kg
+2026-12-12,mamey,Chedraui,46.9,Mamey por Kg,kg
+2026-12-12,mandarina,Chedraui,49.9,Mandarina por Kg,kg
+2026-12-12,manzana_golden,Chedraui,36.0,Manzana Golden Chica en Bolsa por Kg,kg
+2026-12-12,manzana_granny,Chedraui,76.5,Manzana Granny Smith por Kg,kg
+2026-12-12,manzana_roja,Chedraui,42.0,Manzana Roja Chica en Bolsa por Kg,kg
+2026-12-12,manzana_royal_gala,Chedraui,42.0,Manzana Royal Gala en Bolsa por kg,kg
+2026-12-12,melon_amarillo,Chedraui,55.9,Melón Amarillo por Kg,kg
+2026-12-12,melon_chino,Chedraui,29.0,Melón Chino por Kg,kg
+2026-12-12,naranja,Chedraui,46.9,Naranja Paramount kg,kg
+2026-12-12,nopal_entero,Chedraui,49.0,Nopal por kg,kg
+2026-12-12,papa_blanca,Chedraui,56.0,Papa Blanca por kg,kg
+2026-12-12,papa_cambray,Chedraui,50.5,Papa Cambray por kg,kg
+2026-12-12,papaya,Chedraui,41.9,Papaya Maradol por kg,kg
+2026-12-12,pepino,Chedraui,24.0,Pepino Verde por Kg,kg
+2026-12-12,pera_mantequilla,Chedraui,49.0,Pera Mantequilla por Kg,kg
+2026-12-12,perejil,Chedraui,9.9,Perejil Liso Rollo,un
+2026-12-12,pimiento_amarillo,Chedraui,89.0,Pimiento Amarillo por kg,kg
+2026-12-12,pimiento_naranja,Chedraui,89.0,Pimiento Naranja por kg,kg
+2026-12-12,pimiento_rojo,Chedraui,89.0,Pimiento Rojo por kg,kg
+2026-12-12,pimiento_verde,Chedraui,75.0,Pimiento Verde por kg,kg
+2026-12-12,pina,Chedraui,26.0,Piña Gota Miel por Kg,kg
+2026-12-12,pitahaya,Chedraui,98.0,Pitahaya Granel kg,kg
+2026-12-12,platano_chiapas,Chedraui,21.0,Plátano Chiapas por Kg,kg
+2026-12-12,platano_macho,Chedraui,39.0,Plátano Macho por Kg,kg
+2026-12-12,rabano,Chedraui,17.9,Rábano Cambray Manojo,un
+2026-12-12,sandia,Chedraui,15.0,Sandia Blanca Rayada por Kg,kg
+2026-12-12,te_limon,Chedraui,14.9,Té de Limón Manojo por Pieza,un
+2026-12-12,tomate_cherry,Chedraui,21.0,Tomates Uva y Cherry NatureSweet Constellation to Go 71g,un
+2026-12-12,tomate_verde,Chedraui,77.0,Tomate Verde por kg,kg
+2026-12-12,tomillo,Chedraui,43.5,Tomillo Fresco Tiempo de Cosecha 50g,un
+2026-12-12,toronja,Chedraui,7.0,Toronja por Kg,kg
+2026-12-12,uva_globo,Chedraui,48.0,Uva Globo Emperador por kg,kg
+2026-12-12,uva_roja,Chedraui,88.9,Uva Roja sin Semilla por Kg,kg
+2026-12-12,uva_verde,Chedraui,118.9,Uva Verde por kg,kg
+2026-12-12,verdolaga,Chedraui,36.5,Verdolaga por kg,kg
+2026-12-12,yaca,Chedraui,41.0,Yaca Fruta kg,kg
+2026-12-12,zanahoria,Chedraui,13.9,Zanahoria por kg,kg
+2026-12-12,zarzamora,Chedraui,48.5,Zarzamora por Pieza,un
