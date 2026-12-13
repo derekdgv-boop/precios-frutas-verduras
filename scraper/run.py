@@ -16,6 +16,7 @@ import heb
 import comer
 import soriana
 import sniim
+import captura
 
 ROOT = Path(__file__).parent.parent
 DATA_DIR = ROOT / "data"
@@ -42,7 +43,12 @@ TIENDAS_INFO = {
     "Soriana": {"nombre": "Soriana", "tipo": "super"},
     "Central": {"nombre": "Central de Abasto", "tipo": "mayoreo",
                 "nota": "Precio frecuente de mayoreo por kg, SNIIM (Secretaría de Economía)"},
+    "Walmart": {"nombre": "Walmart", "tipo": "super", "manual": True},
+    "Sams": {"nombre": "Sam's Club", "tipo": "super", "manual": True},
 }
+# Tiendas de captura manual (scraper/captura.py): su sitio bloquea la lectura
+# automática. Sin capturas vigentes simplemente no tienen precios (no "stale").
+MANUALES = ("Walmart", "Sams")
 
 
 def strip_accents(text):
@@ -72,6 +78,11 @@ def match_basket(products, catalogo):
     compiled = {k: re.compile(v["patron"]) for k, v in catalogo.items()}
     found = {}
     for prod in products:
+        # Capturas manuales ya traen su producto canónico: no se adivina.
+        if prod.get("canon"):
+            if prod["canon"] in catalogo:
+                found[prod["canon"]] = prod
+            continue
         norm_name = normalize(prod["nombre"])
         for canon, rx in compiled.items():
             if not rx.search(norm_name):
@@ -119,6 +130,11 @@ def main():
             stores[nombre] = []
         print(f"  {len(stores[nombre])} productos")
 
+    capturas = captura.fetch_all(catalogo, hoy=datetime.now(TZ_MX).date())
+    for nombre in MANUALES:
+        stores[nombre] = capturas.get(nombre, [])
+        print(f"- {nombre} (captura manual)... {len(stores[nombre])} productos vigentes")
+
     # Snapshot previo: si una tienda hoy scrapeó 0 (bloqueo anti-bot / caída),
     # NO publicamos un catálogo vacío — conservamos su último dato bueno y lo
     # marcamos como "stale" para que la UI avise. Así un fallo parcial no borra
@@ -131,12 +147,24 @@ def main():
         except (ValueError, OSError):
             old_latest = {}
 
-    stale = {}  # tienda -> fecha del último dato bueno conservado
+    stale = {}  # tienda -> fecha del último dato bueno conservado (falló hoy)
+    conservadas = set()  # omitidas a propósito (SCRAPER_SKIP): se copian tal cual
     for store_name, products in stores.items():
-        if not products and old_latest.get("catalogos", {}).get(store_name):
-            prev = old_latest.get("fuentes", {}).get(store_name, {})
-            stale[store_name] = prev.get("fecha") or old_latest.get("fecha", today)
-            print(f"  ! {store_name} sin datos hoy — conservo {stale[store_name]}")
+        if products or store_name in MANUALES:
+            continue
+        if not old_latest.get("catalogos", {}).get(store_name):
+            continue
+        if store_name in skip:
+            conservadas.add(store_name)
+            continue
+        prev = old_latest.get("fuentes", {}).get(store_name, {})
+        stale[store_name] = prev.get("fecha") or old_latest.get("fecha", today)
+        print(f"  ! {store_name} sin datos hoy — conservo {stale[store_name]}")
+
+    # Tiendas cuyo dato de hoy se reescribe en esta corrida. Las demás
+    # (omitidas o caídas) conservan sus filas de historial y cambios de hoy si
+    # otra corrida del mismo día ya las había escrito (p. ej. Comer desde la PC).
+    refrescadas = {s for s, p in stores.items() if p} | set(MANUALES)
 
     # Guarda el catálogo crudo del día (auditoría / futuras canastas).
     # No escribimos raw de una tienda vacía: sería un [] engañoso.
@@ -161,10 +189,13 @@ def main():
     filas_previas = []
     if history_file.exists():
         with open(history_file, newline="", encoding="utf-8") as f:
-            filas_previas = [r for r in csv.DictReader(f) if r["fecha"] != today]
+            filas_previas = [r for r in csv.DictReader(f)
+                             if not (r["fecha"] == today and r["tienda"] in refrescadas)]
 
     ultimo_previo = {}
     for r in filas_previas:
+        if r["fecha"] == today:
+            continue  # filas de hoy de tiendas no refrescadas: no son "previas"
         key = (r["producto"], r["tienda"])
         if key not in ultimo_previo or r["fecha"] > ultimo_previo[key]["fecha"]:
             ultimo_previo[key] = r
@@ -206,6 +237,8 @@ def main():
                 "fecha_anterior": prev["fecha"],
             })
 
+    if old_latest.get("fecha") == today:
+        cambios += [c for c in old_latest.get("cambios", []) if c.get("tienda") not in refrescadas]
     cambios.sort(key=lambda c: abs(c["porcentaje"]), reverse=True)
 
     # data/latest.json: snapshot de hoy, pivotado por producto (canasta) +
@@ -223,18 +256,20 @@ def main():
                     "precio": match["precio"],
                     "nombre": match["nombre"],
                     "unidad": match.get("unidad", ""),
+                    **({"fecha": match["fecha"]} if match.get("fecha") else {}),
                 }
 
     for store_name, products in stores.items():
         ordenados = sorted(products, key=lambda p: normalize(p["nombre"]))
         latest["catalogos"][store_name] = [
             {"nombre": p["nombre"], "precio": p["precio"], "unidad": p.get("unidad", ""),
-             **({"presentacion": p["presentacion"]} if p.get("presentacion") else {})}
+             **({"presentacion": p["presentacion"]} if p.get("presentacion") else {}),
+             **({"fecha": p["fecha"]} if store_name in MANUALES and p.get("fecha") else {})}
             for p in ordenados
         ]
 
-    # Restaura el último dato bueno de las tiendas que hoy fallaron.
-    for store_name, fecha_ok in stale.items():
+    # Restaura el último dato bueno de las tiendas que hoy fallaron u omitimos.
+    for store_name in list(stale) + sorted(conservadas):
         latest["catalogos"][store_name] = old_latest["catalogos"][store_name]
         for canon in catalogo:
             prev_entry = old_latest.get("productos", {}).get(canon, {}).get(store_name)
@@ -243,7 +278,11 @@ def main():
 
     # fuentes: estado por tienda para que la UI muestre frescura / avisos.
     for store_name in stores:
-        if store_name in stale:
+        if store_name in conservadas:
+            latest["fuentes"][store_name] = old_latest.get("fuentes", {}).get(store_name) or {
+                "ok": True, "stale": False, "fecha": old_latest.get("fecha", today),
+                "n": len(latest["catalogos"][store_name])}
+        elif store_name in stale:
             latest["fuentes"][store_name] = {
                 "ok": False, "stale": True, "fecha": stale[store_name],
                 "n": len(latest["catalogos"][store_name]),
@@ -251,7 +290,8 @@ def main():
         else:
             # Fuentes con fecha propia del dato (SNIIM publica solo días
             # hábiles): se reporta la fecha del dato, no la de la corrida.
-            fecha_dato = next((p["fecha"] for p in stores[store_name] if p.get("fecha")), today)
+            fechas = [p["fecha"] for p in stores[store_name] if p.get("fecha")]
+            fecha_dato = max(fechas) if fechas else (None if store_name in MANUALES else today)
             latest["fuentes"][store_name] = {
                 "ok": True, "stale": False, "fecha": fecha_dato,
                 "n": len(stores[store_name]),

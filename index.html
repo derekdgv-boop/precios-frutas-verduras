@@ -232,6 +232,30 @@
   .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: .92rem; transition: opacity .2s, transform .2s; z-index: 40; pointer-events: none; }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+  /* ---------- Capturar (Walmart / Sam's) ---------- */
+  .cap-intro { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; margin-bottom: 14px; font-size: .92rem; color: var(--muted); }
+  .cap-intro b { color: var(--ink); }
+  .cap-fecha { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; }
+  .cap-fecha input { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); }
+  .cap-list { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); }
+  .cap-row { display: grid; grid-template-columns: minmax(150px, 1fr) 110px 112px 92px 96px; gap: 8px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--line-soft); }
+  .cap-row:first-child { border-top: 0; }
+  .cap-row.lleno { background: #FBFFE0; }
+  .cap-name b { display: block; font-size: .98rem; }
+  .cap-name small { color: var(--muted); font-size: .78rem; }
+  .cap-row input, .cap-row select { width: 100%; padding: 9px 10px; border-radius: 9px; border: 1px solid var(--line); background: var(--card); font-size: 1rem; }
+  .cap-row input:focus, .cap-row select:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(23,32,27,.12); }
+  .cap-row .cap-kg[hidden] { display: block; visibility: hidden; }
+  .cap-calc { font-size: .84rem; color: var(--muted); text-align: right; }
+  .cap-calc b { font-family: var(--display); font-size: 1.15rem; color: var(--ink); }
+  .cap-bar { position: sticky; bottom: 0; z-index: 6; margin-top: 12px; background: var(--ink); color: #fff; border-radius: var(--r); padding: 12px 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .cap-bar .btn { border-color: #fff; background: transparent; color: #fff; }
+  .cap-bar .btn.primario { background: var(--fluo); color: var(--ink); border-color: var(--fluo); }
+  .cap-bar .btn:disabled { opacity: .4; cursor: not-allowed; }
+  .cap-hecho { margin-top: 12px; background: var(--hoja-soft); border: 1px solid #BFE0CB; color: #12452A; border-radius: var(--r); padding: 14px 16px; font-size: .92rem; }
+  .cap-hecho ol { margin: 6px 0 10px 18px; padding: 0; }
+  .fecha-cap { display: block; font-size: .68rem; color: var(--muted); margin-top: 3px; font-family: var(--body); }
+
   footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: .84rem; line-height: 1.6; }
   footer p { margin: 0 0 6px; max-width: 80ch; }
 
@@ -261,6 +285,11 @@
     .lbl { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 4px; }
     .c-cen .lbl { margin: 0; }
     .precio { font-size: 1.35rem; }
+    .cap-row { grid-template-columns: 1fr 1fr; padding: 12px 14px; row-gap: 8px; }
+    .cap-name { grid-column: 1 / -1; }
+    .cap-row .cap-kg[hidden] { display: none; }
+    .cap-calc { text-align: left; }
+    .cap-calc:empty { display: none; }
   }
   @media (max-width: 520px) {
     .fecha-hoy { text-align: left; }
@@ -297,6 +326,7 @@
       <button class="navtab" role="tab" aria-selected="true" data-sec="secComparar">Comparar</button>
       <button class="navtab" role="tab" aria-selected="false" data-sec="secCambios">Cambios<span class="badge" id="navCambios" hidden></span></button>
       <button class="navtab" role="tab" aria-selected="false" data-sec="secCatalogo">Catálogo</button>
+      <button class="navtab" role="tab" aria-selected="false" data-sec="secCapturar">Capturar</button>
     </nav>
   </div>
 </div>
@@ -367,11 +397,49 @@
     <div class="cat-list" id="catList"></div>
   </section>
 
+  <section id="secCapturar" hidden>
+    <h2>Capturar Walmart y Sam's</h2>
+    <div class="cap-intro">
+      <b>Walmart y Sam's no dejan leer sus precios automáticamente</b> (su página bloquea a los programas), así que se capturan aquí cuando alguien pasa por la tienda o revisa su app.
+      Anota solo lo que viste. Si es un paquete, escribe su precio y cuántos kg trae: se calcula el precio por kg.
+      Al enviar se abre GitHub con tu captura lista: toca <b>Commit changes</b> y en 2–3 minutos aparece en la comparación. Lo que escribes se guarda en este dispositivo hasta que lo envíes.
+    </div>
+    <div class="tools-row" style="margin-bottom:10px">
+      <span class="chip-label">Tienda</span>
+      <span id="capTiendas" style="display:contents"></span>
+      <span class="spacer"></span>
+      <label class="cap-fecha">Visto el <input type="date" id="capFecha"></label>
+    </div>
+    <div class="tools-row" style="margin-bottom:10px">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="capQ" type="search" placeholder="Buscar producto para capturar…" autocomplete="off" aria-label="Buscar producto para capturar">
+      </label>
+    </div>
+    <div class="cap-list" id="capList"></div>
+    <div class="cap-bar">
+      <span id="capCuenta">0 precios capturados</span>
+      <span class="spacer"></span>
+      <button class="btn" id="capBorrar">Borrar</button>
+      <button class="btn" id="capCopiar">Copiar CSV</button>
+      <button class="btn primario" id="capEnviar">Enviar a GitHub</button>
+    </div>
+    <div class="cap-hecho" id="capHecho" hidden>
+      <b>Se abrió GitHub en otra pestaña.</b>
+      <ol>
+        <li>Si te lo pide, inicia sesión en GitHub.</li>
+        <li>Baja y toca <b>Commit changes</b> (dos veces si aparece la ventana).</li>
+        <li>En 2–3 minutos, recarga esta página: los precios ya salen en Comparar.</li>
+      </ol>
+      <button class="btn" id="capLimpiar">Ya lo guardé: limpiar captura</button>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <p><b>De dónde salen los precios.</b> Súper: catálogo público en línea de cada cadena (La Comer, sucursal Altaria; Chedraui, HEB y Soriana, precio de su tienda en línea). Central de Abasto: SNIIM de la Secretaría de Economía, precio frecuente de mayoreo en el Centro Comercial Agropecuario de Aguascalientes, publicado en días hábiles.</p>
+    <p><b>De dónde salen los precios.</b> Súper: catálogo público en línea de cada cadena (La Comer, sucursal Altaria; Chedraui, HEB y Soriana, precio de su tienda en línea). Walmart y Sam's Club: capturados a mano en la pestaña Capturar (su página no permite leerlos automáticamente), con la fecha en que se vieron. Central de Abasto: SNIIM de la Secretaría de Economía, precio frecuente de mayoreo en el Centro Comercial Agropecuario de Aguascalientes, publicado en días hábiles.</p>
     <p>Precio por kilogramo salvo que se indique otra unidad. Solo se marca “más barato” cuando las tiendas venden en la misma unidad. Tus productos marcados y tus precios se guardan solo en este dispositivo.</p>
   </div>
 </footer>
@@ -392,15 +460,19 @@
 
 <script>
 // ---------- Configuración ----------
-const ORDEN_TIENDAS = ["Central", "Chedraui", "HEB", "Comer", "Soriana"];
+const ORDEN_TIENDAS = ["Central", "Chedraui", "HEB", "Comer", "Soriana", "Walmart", "Sams"];
 const INFO_DEFAULT = {
   Central: { nombre: "Central de Abasto", tipo: "mayoreo" },
   Chedraui: { nombre: "Chedraui", tipo: "super" },
   HEB: { nombre: "HEB", tipo: "super" },
   Comer: { nombre: "La Comer", tipo: "super" },
   Soriana: { nombre: "Soriana", tipo: "super" },
+  Walmart: { nombre: "Walmart", tipo: "super", manual: true },
+  Sams: { nombre: "Sam's Club", tipo: "super", manual: true },
 };
-const COLOR = { Central: "#2F5DA8", Chedraui: "#E0662B", HEB: "#C8102E", Comer: "#0E7C4A", Soriana: "#7A3FA8" };
+// Tiendas cuyo precio se captura a mano (su sitio bloquea la lectura automática).
+const CAPTURA_TIENDAS = ["Walmart", "Sams"];
+const COLOR = { Central: "#2F5DA8", Chedraui: "#E0662B", HEB: "#C8102E", Comer: "#0E7C4A", Soriana: "#7A3FA8", Walmart: "#1A9BD7", Sams: "#4A5A66" };
 const PREFS_KEY = "pfv-prefs-v1";
 
 // ---------- Utilidades ----------
@@ -515,7 +587,8 @@ function celdaPrecio(t, info, a, cls) {
   if (!info) return `<div class="${cls} falta" role="cell">${lbl}<span class="precio">—</span></div>`;
   const nu = normUnidad(info.unidad);
   const extra = t === "Central" ? "" : (a.ganador === t ? " win" : (unidadComparable(info.unidad) !== a.base ? " otra" : ""));
-  return `<div class="${cls}${extra}" role="cell" title="${esc(info.nombre || "")}">${lbl}<span class="precio num">${moneyCorto(info.precio)}<span class="unidad">/${esc(nu)}</span></span></div>`;
+  const cap = INFO[t].manual && info.fecha ? `<span class="fecha-cap">capturado ${cuando(info.fecha)}</span>` : "";
+  return `<div class="${cls}${extra}" role="cell" title="${esc(info.nombre || "")}">${lbl}<span class="precio num">${moneyCorto(info.precio)}<span class="unidad">/${esc(nu)}</span></span>${cap}</div>`;
 }
 
 function renderTabla() {
@@ -769,9 +842,11 @@ function renderEncabezado() {
   $("fuentes").innerHTML = TIENDAS.map(t => {
     const fu = fuentes[t] || { fecha: DATA.fecha };
     const d = diasDesde(fu.fecha);
-    const tolerancia = INFO[t].tipo === "mayoreo" ? 4 : 1; // la Central no publica en fin de semana
+    // La Central no publica en fin de semana; las capturas a mano valen una semana.
+    const tolerancia = INFO[t].tipo === "mayoreo" ? 4 : INFO[t].manual ? 7 : 1;
     const cls = fu.stale ? (d > 7 ? "caida" : "vieja") : (d > tolerancia ? "vieja" : "");
-    return `<span class="fuente ${cls}" title="${fu.n ? fu.n + " productos en catálogo" : ""}"><span class="dot"></span>${esc(INFO[t].nombre)} <small>${cuando(fu.fecha)}</small></span>`;
+    const tip = INFO[t].manual ? `${fu.n || 0} precios capturados a mano` : (fu.n ? fu.n + " productos en catálogo" : "");
+    return `<span class="fuente ${cls}" title="${tip}"><span class="dot"></span>${esc(INFO[t].nombre)} <small>${INFO[t].manual ? "capt. " : ""}${cuando(fu.fecha)}</small></span>`;
   }).join("");
   const avisos = [];
   if (diasDesde(DATA.fecha) >= 2) avisos.push(`La última actualización fue el ${DATA.fecha}. Los precios en tienda pueden haber cambiado.`);
@@ -792,7 +867,9 @@ async function main() {
     $("tabla").innerHTML = `<div class="vacio"><b>No se pudieron cargar los precios.</b><br>Revisa tu conexión y recarga la página.</div>`;
     return;
   }
-  const presentes = new Set([...Object.keys(DATA.catalogos || {}), ...Object.keys(DATA.tiendas || {})]);
+  // Solo tiendas con algún precio (Walmart / Sam's aparecen tras su primera captura).
+  const conDatos = t => (DATA.catalogos?.[t] || []).length || Object.values(DATA.productos).some(r => r[t]);
+  const presentes = new Set([...Object.keys(DATA.catalogos || {}), ...Object.keys(DATA.tiendas || {})].filter(conDatos));
   TIENDAS = ORDEN_TIENDAS.filter(t => presentes.has(t)).concat([...presentes].filter(t => !ORDEN_TIENDAS.includes(t)));
   INFO = Object.fromEntries(TIENDAS.map(t => [t, (DATA.tiendas && DATA.tiendas[t]) || INFO_DEFAULT[t] || { nombre: t, tipo: "super" }]));
   SUPERS = TIENDAS.filter(t => INFO[t].tipo !== "mayoreo");
@@ -844,11 +921,130 @@ async function main() {
   $("nav").addEventListener("click", e => {
     const b = e.target.closest(".navtab"); if (!b) return;
     $("nav").querySelectorAll(".navtab").forEach(x => x.setAttribute("aria-selected", x === b));
-    ["secComparar", "secCambios", "secCatalogo"].forEach(id => $(id).hidden = id !== b.dataset.sec);
+    ["secComparar", "secCambios", "secCatalogo", "secCapturar"].forEach(id => $(id).hidden = id !== b.dataset.sec);
     window.scrollTo({ top: 0 });
   });
 
-  renderTabla(); renderCambios(); renderCatalogo();
+  renderTabla(); renderCambios(); renderCatalogo(); iniciarCaptura();
+}
+
+// ---------- Capturar (Walmart / Sam's) ----------
+const CAP_KEY = "pfv-captura-v1";
+// Repo de GitHub donde se guardan las capturas: se deduce del sitio de Pages.
+const REPO = location.hostname.endsWith(".github.io") && location.pathname.split("/")[1]
+  ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}`
+  : "derekdgv-boop/precios-frutas-verduras";
+const hoyISO = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+let cap;
+function cargarCap() {
+  try { cap = JSON.parse(localStorage.getItem(CAP_KEY)) || {}; } catch { cap = {}; }
+  cap.tienda = CAPTURA_TIENDAS.includes(cap.tienda) ? cap.tienda : CAPTURA_TIENDAS[0];
+  cap.items = cap.items || {};
+  CAPTURA_TIENDAS.forEach(t => cap.items[t] = cap.items[t] || {});
+}
+const guardarCap = () => { try { localStorage.setItem(CAP_KEY, JSON.stringify(cap)); } catch {} };
+const nombreTienda = t => (INFO && INFO[t] ? INFO[t] : INFO_DEFAULT[t]).nombre;
+
+// Convierte lo capturado a filas finales: un paquete con kg pasa a $/kg.
+function filasCaptura(t) {
+  return Object.entries(cap.items[t] || {}).flatMap(([canon, v]) => {
+    let precio = parseFloat(v.precio), unidad = v.unidad || "kg", pres = "";
+    if (!(precio > 0)) return [];
+    if (unidad === "paquete") {
+      const kg = parseFloat(v.kg);
+      if (kg > 0) { pres = `Paquete ${kg} kg a ${moneyCorto(precio)}`; precio = precio / kg; unidad = "kg"; }
+      else { pres = "Paquete"; unidad = "pza"; }
+    }
+    return [{ canon, precio: Math.round(precio * 100) / 100, unidad, pres }];
+  });
+}
+function csvCaptura(t) {
+  const fecha = cap.fecha || hoyISO();
+  const q = v => /[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : v;
+  return ["fecha,tienda,producto,precio,unidad,presentacion,nota",
+    ...filasCaptura(t).map(f => [fecha, t, f.canon, f.precio.toFixed(2), f.unidad, q(f.pres), ""].join(","))].join("\n") + "\n";
+}
+function calcTexto(v) {
+  const p = parseFloat(v.precio), kg = parseFloat(v.kg);
+  if (v.unidad === "paquete" && p > 0 && kg > 0) return `<b>${moneyCorto(p / kg)}</b>/kg`;
+  if (p > 0 && v.unidad !== "paquete") return `<b>${moneyCorto(p)}</b>/${esc(v.unidad || "kg")}`;
+  return "";
+}
+function pintarCuenta() {
+  const n = filasCaptura(cap.tienda).length;
+  $("capCuenta").textContent = `${n} ${n === 1 ? "precio capturado" : "precios capturados"} · ${nombreTienda(cap.tienda)}`;
+  $("capEnviar").disabled = $("capCopiar").disabled = !n;
+}
+function renderCaptura() {
+  $("capTiendas").innerHTML = CAPTURA_TIENDAS.map(t => `<button class="chip" data-t="${t}" aria-pressed="${t === cap.tienda}"><span class="sw" style="background:${COLOR[t]}"></span>${esc(nombreTienda(t))}</button>`).join("");
+  $("capFecha").value = cap.fecha || hoyISO();
+  const t = cap.tienda, items = cap.items[t];
+  const q = sinAcentos($("capQ").value.trim());
+  let lista = Object.entries(DATA.productos).filter(([, r]) => !q || sinAcentos(r.nombre_producto).includes(q));
+  const peso = c => (items[c] && parseFloat(items[c].precio) > 0 ? 2 : 0) + (esFav(c) ? 1 : 0);
+  lista.sort((a, b) => (peso(b[0]) - peso(a[0])) || a[1].nombre_producto.localeCompare(b[1].nombre_producto, "es"));
+  $("capList").innerHTML = lista.length ? lista.map(([canon, row]) => {
+    const v = items[canon] || {};
+    const ultimo = row[t] ? `Último: ${moneyCorto(row[t].precio)}/${esc(normUnidad(row[t].unidad))}${row[t].fecha ? " · " + cuando(row[t].fecha) : ""}` : "";
+    // Referencia: el más barato de los otros súper, en kg si alguno vende por kg.
+    const otrosT = SUPERS.filter(s => s !== t && row[s]);
+    const uRef = otrosT.some(s => unidadComparable(row[s].unidad) === "kg") ? "kg" : (otrosT[0] && unidadComparable(row[otrosT[0]].unidad));
+    const otros = otrosT.filter(s => unidadComparable(row[s].unidad) === uRef).map(s => row[s].precio);
+    const ref = otros.length ? `Otros súper desde ${moneyCorto(Math.min(...otros))}/${uRef}` : "";
+    const u = v.unidad || "kg";
+    return `<div class="cap-row${parseFloat(v.precio) > 0 ? " lleno" : ""}" data-canon="${esc(canon)}">
+      <div class="cap-name"><b>${esFav(canon) ? "★ " : ""}${esc(row.nombre_producto)}</b><small>${[ultimo, ref].filter(Boolean).join(" · ") || "Sin precio de referencia"}</small></div>
+      <input class="cap-precio" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Precio $" value="${esc(v.precio || "")}" aria-label="Precio de ${esc(row.nombre_producto)}">
+      <select class="cap-unidad" aria-label="Unidad">${[["kg", "por kg"], ["pza", "por pieza"], ["manojo", "por manojo"], ["paquete", "paquete"]].map(([k, l]) => `<option value="${k}"${k === u ? " selected" : ""}>${l}</option>`).join("")}</select>
+      <input class="cap-kg" type="number" inputmode="decimal" min="0" step="0.01" placeholder="kg paquete" value="${esc(v.kg || "")}" aria-label="Kilos del paquete"${u === "paquete" ? "" : " hidden"}>
+      <span class="cap-calc">${calcTexto(v)}</span>
+    </div>`;
+  }).join("") : `<div class="vacio">Ningún producto coincide con esa búsqueda.</div>`;
+  pintarCuenta();
+}
+function iniciarCaptura() {
+  cargarCap();
+  $("capTiendas").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    cap.tienda = b.dataset.t; guardarCap(); $("capHecho").hidden = true; renderCaptura();
+  });
+  $("capFecha").addEventListener("change", e => { cap.fecha = e.target.value; guardarCap(); });
+  $("capQ").addEventListener("input", renderCaptura);
+  // Delegación: actualizar estado sin re-renderizar (no perder el foco al teclear).
+  $("capList").addEventListener("input", e => {
+    const fila = e.target.closest(".cap-row"); if (!fila) return;
+    const canon = fila.dataset.canon, items = cap.items[cap.tienda];
+    const v = items[canon] = items[canon] || {};
+    v.precio = fila.querySelector(".cap-precio").value;
+    v.unidad = fila.querySelector(".cap-unidad").value;
+    v.kg = fila.querySelector(".cap-kg").value;
+    fila.querySelector(".cap-kg").hidden = v.unidad !== "paquete";
+    if (!v.precio && !v.kg) delete items[canon];
+    fila.classList.toggle("lleno", parseFloat(v.precio) > 0);
+    fila.querySelector(".cap-calc").innerHTML = calcTexto(v);
+    guardarCap(); pintarCuenta();
+  });
+  $("capBorrar").addEventListener("click", () => {
+    if (!filasCaptura(cap.tienda).length || confirm(`¿Borrar lo capturado de ${nombreTienda(cap.tienda)} en este dispositivo?`)) {
+      cap.items[cap.tienda] = {}; guardarCap(); renderCaptura();
+    }
+  });
+  $("capCopiar").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(csvCaptura(cap.tienda)); toast("CSV copiado"); } catch { toast("No se pudo copiar"); }
+  });
+  $("capEnviar").addEventListener("click", () => {
+    const t = cap.tienda, fecha = cap.fecha || hoyISO();
+    const hhmm = new Date().toTimeString().slice(0, 5).replace(":", "");
+    const archivo = `${fecha}-${hhmm}-${t.toLowerCase()}.csv`;
+    const url = `https://github.com/${REPO}/new/main/data/capturas?filename=${encodeURIComponent(archivo)}&value=${encodeURIComponent(csvCaptura(t))}`;
+    window.open(url, "_blank", "noopener");
+    $("capHecho").hidden = false;
+    $("capHecho").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+  $("capLimpiar").addEventListener("click", () => {
+    cap.items[cap.tienda] = {}; guardarCap(); $("capHecho").hidden = true; renderCaptura(); toast("Captura limpia");
+  });
+  renderCaptura();
 }
 main();
 </script>

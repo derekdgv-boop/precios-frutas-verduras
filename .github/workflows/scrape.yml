@@ -13,6 +13,16 @@ on:
     - cron: "0 14 * * *"   # 14:00 UTC = 08:00 hora de Aguascalientes (UTC-6).
                            # GitHub puede retrasar el cron algunos minutos.
   workflow_dispatch: {}
+  # Capturas manuales (Walmart / Sam's) enviadas desde la pestana "Capturar":
+  # se procesan al momento, sin volver a leer las demas tiendas.
+  push:
+    branches: [main]
+    paths: ["data/capturas/**"]
+
+# Nunca dos corridas a la vez (cron + captura): la segunda espera.
+concurrency:
+  group: actualizar-precios
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,9 +41,11 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
-      - name: Correr scraper (sin Comer)
+      - name: Correr scraper
         env:
-          SCRAPER_SKIP: Comer
+          # Diario: todo menos Comer (Cloudflare). Al subir una captura: solo
+          # las capturas; las tiendas omitidas conservan su dato tal cual.
+          SCRAPER_SKIP: ${{ github.event_name == 'push' && 'Chedraui,HEB,Comer,Soriana,Central' || 'Comer' }}
         run: python scraper/run.py
 
       - name: Guardar cambios
@@ -42,7 +54,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
           if ! git diff --cached --quiet; then
-            git commit -m "Actualiza precios $(date +%Y-%m-%d)"
+            if [ "${{ github.event_name }}" = "push" ]; then
+              git commit -m "Procesa captura de precios $(date +%Y-%m-%d)"
+            else
+              git commit -m "Actualiza precios $(date +%Y-%m-%d)"
+            fi
             # La PC tambien pushea (Comer); reintegra por si el remoto avanzo.
             git pull --rebase --autostash origin main
             git push
