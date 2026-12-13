@@ -967,6 +967,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Tamarindo Chedraui 500g",
+    "precio": 69.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Lechuga Fresh Garden Baby 6 Piezas 400g",
     "precio": 65.9,
     "unidad": "un"
@@ -1683,12 +1689,6 @@
     "tienda": "Chedraui",
     "nombre": "Cremini Monteblanco Rebanado 225g",
     "precio": 34.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Tamarindo Chedraui 500g",
-    "precio": 69.5,
     "unidad": "un"
   },
   {
