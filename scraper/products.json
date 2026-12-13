@@ -25,7 +25,7 @@
   },
   "arugula": {
     "nombre": "Arúgula",
-    "patron": "^(?=.*\\b(arugul)s?\\b)"
+    "patron": "^(?=.*\\b(arugula)s?\\b)"
   },
   "berenjena": {
     "nombre": "Berenjena",
@@ -45,7 +45,7 @@
   },
   "calabaza_italiana": {
     "nombre": "Calabaza Italiana",
-    "patron": "^(?=.*\\b(calabaza)s?\\b)(?=.*\\b(italian)s?\\b)"
+    "patron": "^(?=.*\\b(calabaza|calabacita)s?\\b)(?=.*\\b(italiana)s?\\b)"
   },
   "camote": {
     "nombre": "Camote",
@@ -77,7 +77,7 @@
   },
   "champinon": {
     "nombre": "Champiñón",
-    "patron": "^(?=.*\\b(champin)s?\\b)"
+    "patron": "^(?=.*\\b(champinon)s?\\b)"
   },
   "chayote": {
     "nombre": "Chayote",
@@ -113,11 +113,19 @@
   },
   "chile_jalapeno": {
     "nombre": "Chile Jalapeño",
-    "patron": "^(?=.*\\b(chile)s?\\b)(?=.*\\b(jalape)s?\\b)"
+    "patron": "^(?=.*\\b(chile)s?\\b)(?=.*\\b(jalapeno)s?\\b)"
   },
   "chile_poblano": {
     "nombre": "Chile Poblano",
     "patron": "^(?=.*\\b(chile)s?\\b)(?=.*\\b(poblano)s?\\b)"
+  },
+  "chile_pasilla": {
+    "nombre": "Chile Pasilla",
+    "patron": "^(?=.*\\b(chile)s?\\b)(?=.*\\b(pasilla)s?\\b)"
+  },
+  "chile_ancho": {
+    "nombre": "Chile Ancho",
+    "patron": "^(?=.*\\b(chile)s?\\b)(?=.*\\b(ancho)s?\\b)"
   },
   "chile_serrano": {
     "nombre": "Chile Serrano",
@@ -126,6 +134,10 @@
   "cilantro": {
     "nombre": "Cilantro",
     "patron": "^(?=.*\\b(cilantro)s?\\b)"
+  },
+  "coco": {
+    "nombre": "Coco",
+    "patron": "^(?=.*\\b(coco)s?\\b)(?!.*\\b(rallado)s?\\b)(?!.*\\b(agua)s?\\b)(?!.*\\b(leche)s?\\b)"
   },
   "ciruela_moscatel": {
     "nombre": "Ciruela Moscatel",
@@ -213,7 +225,7 @@
   },
   "jitomate_saladet": {
     "nombre": "Jitomate Saladet",
-    "patron": "^(?=.*\\b(jitomate|tomate)s?\\b)(?=.*\\b(saladet)s?\\b)"
+    "patron": "^(?=.*\\b(jitomate|tomate)s?\\b)(?=.*\\b(saladet|saladette)s?\\b)"
   },
   "jitomate_bola": {
     "nombre": "Jitomate / Tomate Bola",
@@ -225,7 +237,7 @@
   },
   "lechuga_italiana": {
     "nombre": "Lechuga Italiana",
-    "patron": "^(?=.*\\b(lechuga)s?\\b)(?=.*\\b(italian)s?\\b)"
+    "patron": "^(?=.*\\b(lechuga)s?\\b)(?=.*\\b(italiana)s?\\b)"
   },
   "lechuga_orejona": {
     "nombre": "Lechuga Orejona / Larga / Lisa",
@@ -233,7 +245,7 @@
   },
   "lechuga_romana": {
     "nombre": "Lechuga Romana",
-    "patron": "^(?=.*\\b(lechuga)s?\\b)(?=.*\\b(romana)s?\\b)"
+    "patron": "^(?=.*\\b(lechuga)s?\\b)(?=.*\\b(romana|romanita)s?\\b)"
   },
   "lechuga_sangria": {
     "nombre": "Lechuga Sangría",
@@ -241,7 +253,7 @@
   },
   "lichi": {
     "nombre": "Lichi",
-    "patron": "^(?=.*\\b(lichi)s?\\b)"
+    "patron": "^(?=.*\\b(lichi|litchi)s?\\b)"
   },
   "limon": {
     "nombre": "Limón",
@@ -277,7 +289,7 @@
   },
   "manzana_roja": {
     "nombre": "Manzana Roja",
-    "patron": "^(?=.*\\b(manzana)s?\\b)(?=.*\\b(roja)s?\\b)"
+    "patron": "^(?=.*\\b(manzana)s?\\b)(?=.*\\b(roja|red)s?\\b)"
   },
   "manzana_royal_gala": {
     "nombre": "Manzana Royal Gala",
@@ -293,7 +305,7 @@
   },
   "melon_chino": {
     "nombre": "Melón Chino",
-    "patron": "^(?=.*\\b(melon)s?\\b)(?=.*\\b(chino)s?\\b)"
+    "patron": "^(?=.*\\b(melon)s?\\b)(?=.*\\b(chino|cantaloupe)s?\\b)"
   },
   "naranja": {
     "nombre": "Naranja",
@@ -393,7 +405,7 @@
   },
   "tomate_verde": {
     "nombre": "Tomate Verde",
-    "patron": "^(?=.*\\b(tomate)s?\\b)(?=.*\\b(verde)s?\\b)"
+    "patron": "^(?=.*\\b(tomate|tomatillo)s?\\b)(?=.*\\b(verde)s?\\b)"
   },
   "tomillo": {
     "nombre": "Tomillo",
@@ -402,6 +414,10 @@
   "toronja": {
     "nombre": "Toronja",
     "patron": "^(?=.*\\b(toronja)s?\\b)"
+  },
+  "tuna": {
+    "nombre": "Tuna",
+    "patron": "^(?=.*\\b(tuna)s?\\b)"
   },
   "uva_blanca": {
     "nombre": "Uva Blanca",

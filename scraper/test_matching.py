@@ -84,5 +84,28 @@ class TestMatchBasket(unittest.TestCase):
         self.assertNotIn("mango", match_basket(productos, cat))
 
 
+class TestCatalogoReal(unittest.TestCase):
+    """Cada keyword de ITEMS es palabra completa (con plural opcional), no
+    prefijo: "jalape" nunca empataba "jalapeño". Estos nombres reales de las
+    tiendas deben caer en su producto canónico."""
+    CASOS = {
+        "chile_jalapeno": "Chile Jalapeño por Kg",
+        "champinon": "Champiñón Blanco Entero",
+        "calabaza_italiana": "Calabaza Italiana Criolla Kg",
+        "lechuga_italiana": "Lechuga Italiana Pieza",
+        "arugula": "Arúgula Baby",
+        "jitomate_saladet": "Jitomate Huaje Saladette Kg",
+        "tomate_verde": "Tomatillo Verde sin Cascara Kg",
+        "melon_chino": "Melón Chino Cantaloupe",
+    }
+
+    def test_nombres_reales(self):
+        from generar_products import ITEMS
+        kws = {i: k for i, _, k in ITEMS}
+        for canon, nombre in self.CASOS.items():
+            rx = re.compile(build_pattern(kws[canon]))
+            self.assertTrue(rx.search(normalize(nombre)), f"{canon} no empata '{nombre}'")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

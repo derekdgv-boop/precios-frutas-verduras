@@ -1,5 +1,6 @@
-"""Orquestador: junta precios de Chedraui, HEB y Comer, arma la canasta
-comparativa y guarda resultados en data/."""
+"""Orquestador: junta precios de Chedraui, HEB, Comer, Soriana y la Central
+de Abasto de Aguascalientes (SNIIM, mayoreo), arma la canasta comparativa y
+guarda resultados en data/."""
 import csv
 import json
 import os
@@ -13,6 +14,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 import vtex_store
 import heb
 import comer
+import soriana
+import sniim
 
 ROOT = Path(__file__).parent.parent
 DATA_DIR = ROOT / "data"
@@ -24,6 +27,22 @@ TZ_MX = timezone(timedelta(hours=-6))
 # history.csv se reescribe entero cada corrida; sin poda crece para siempre.
 # Conservamos las N fechas más recientes (suficiente para la gráfica de tendencia).
 HISTORY_DAYS = 180
+
+# Un "cambio de precio" solo se reporta contra un dato reciente. Si una tienda
+# estuvo caída semanas, comparar contra su precio de hace meses llena la lista
+# de "cambios de hoy" con ruido; esos casos se omiten.
+CAMBIO_MAX_DIAS = 10
+
+# Metadatos por tienda para la UI. "tipo": "super" compite por el más barato;
+# "mayoreo" (Central de Abasto) es referencia de costo y no entra al ranking.
+TIENDAS_INFO = {
+    "Chedraui": {"nombre": "Chedraui", "tipo": "super"},
+    "HEB": {"nombre": "HEB", "tipo": "super"},
+    "Comer": {"nombre": "La Comer", "tipo": "super"},
+    "Soriana": {"nombre": "Soriana", "tipo": "super"},
+    "Central": {"nombre": "Central de Abasto", "tipo": "mayoreo",
+                "nota": "Precio frecuente de mayoreo por kg, SNIIM (Secretaría de Economía)"},
+}
 
 
 def strip_accents(text):
@@ -80,6 +99,8 @@ def main():
             "https://www.chedraui.com.mx", "supermercado/frutas-y-verduras", "Chedraui"),
         "HEB": lambda: heb.fetch_products("HEB"),
         "Comer": lambda: comer.fetch_products("Comer"),
+        "Soriana": lambda: soriana.fetch_products("Soriana"),
+        "Central": lambda: sniim.fetch_products("Central"),
     }
 
     stores = {}
@@ -89,7 +110,13 @@ def main():
             stores[nombre] = []
             continue
         print(f"- {nombre}...")
-        stores[nombre] = fetch()
+        # Una tienda que truena (sitio cambió, red caída) no debe tumbar la
+        # corrida completa: cuenta como 0 productos y entra al carry-forward.
+        try:
+            stores[nombre] = fetch()
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {nombre} falló: {type(e).__name__}: {e}")
+            stores[nombre] = []
         print(f"  {len(stores[nombre])} productos")
 
     # Snapshot previo: si una tienda hoy scrapeó 0 (bloqueo anti-bot / caída),
@@ -106,7 +133,7 @@ def main():
 
     stale = {}  # tienda -> fecha del último dato bueno conservado
     for store_name, products in stores.items():
-        if not products and store_name in old_latest.get("catalogos", {}):
+        if not products and old_latest.get("catalogos", {}).get(store_name):
             prev = old_latest.get("fuentes", {}).get(store_name, {})
             stale[store_name] = prev.get("fecha") or old_latest.get("fecha", today)
             print(f"  ! {store_name} sin datos hoy — conservo {stale[store_name]}")
@@ -158,6 +185,12 @@ def main():
             prev = ultimo_previo.get((canon, store_name))
             if not prev:
                 continue
+            try:
+                antiguedad = (datetime.fromisoformat(today) - datetime.fromisoformat(prev["fecha"])).days
+            except ValueError:
+                antiguedad = 0
+            if antiguedad > CAMBIO_MAX_DIAS:
+                continue
             precio_prev = float(prev["precio"])
             precio_hoy = match["precio"]
             if abs(precio_hoy - precio_prev) < 0.01:
@@ -179,7 +212,8 @@ def main():
     # catálogo completo por tienda (todo fruta/verdura natural, sin procesados)
     # + cambios de precio respecto al último dato conocido.
     latest = {"fecha": today, "productos": {}, "catalogos": {}, "cambios": cambios,
-              "fuentes": {}}
+              "fuentes": {}, "tiendas": {t: TIENDAS_INFO.get(t, {"nombre": t, "tipo": "super"})
+                                         for t in stores}}
     for canon, info in catalogo.items():
         latest["productos"][canon] = {"nombre_producto": info["nombre"]}
         for store_name in stores:
@@ -194,7 +228,8 @@ def main():
     for store_name, products in stores.items():
         ordenados = sorted(products, key=lambda p: normalize(p["nombre"]))
         latest["catalogos"][store_name] = [
-            {"nombre": p["nombre"], "precio": p["precio"], "unidad": p.get("unidad", "")}
+            {"nombre": p["nombre"], "precio": p["precio"], "unidad": p.get("unidad", ""),
+             **({"presentacion": p["presentacion"]} if p.get("presentacion") else {})}
             for p in ordenados
         ]
 
@@ -214,8 +249,11 @@ def main():
                 "n": len(latest["catalogos"][store_name]),
             }
         else:
+            # Fuentes con fecha propia del dato (SNIIM publica solo días
+            # hábiles): se reporta la fecha del dato, no la de la corrida.
+            fecha_dato = next((p["fecha"] for p in stores[store_name] if p.get("fecha")), today)
             latest["fuentes"][store_name] = {
-                "ok": True, "stale": False, "fecha": today,
+                "ok": True, "stale": False, "fecha": fecha_dato,
                 "n": len(stores[store_name]),
             }
 

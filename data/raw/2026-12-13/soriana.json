@@ -1,0 +1,2822 @@
+[
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Piña Gota Miel Kg",
+    "precio": 23.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Golden Bolsa",
+    "precio": 39.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Roja sin Semilla Kg",
+    "precio": 104.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Blanca sin Semilla Kg",
+    "precio": 107.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Red Delicious Kg",
+    "precio": 53.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Golden Delicious Kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón con semilla Kg",
+    "precio": 34.5,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón sin Semilla Kg",
+    "precio": 38.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Hass Jumbo Kg",
+    "precio": 47.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja Kg",
+    "precio": 27.3,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Hass Malla pza",
+    "precio": 21.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papaya Kg",
+    "precio": 41.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pepino Verde Kg",
+    "precio": 24.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Melón Chino Kg",
+    "precio": 32.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Fresas Charola con 454 gr",
+    "precio": 79.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Royal Gala Kg",
+    "precio": 53.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mandarina Kg",
+    "precio": 78.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Danjou kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kiwi Kg",
+    "precio": 129.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jícama Kg",
+    "precio": 27.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Granny Smith Kg",
+    "precio": 54.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Guayaba Kg",
+    "precio": 59.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sandía sin Semilla Kg",
+    "precio": 24.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Macho Kg",
+    "precio": 40.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Blueberries Charola con 170 gr",
+    "precio": 74.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Malla Mandarina Halos",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Frambuesas Charola con 170 gr",
+    "precio": 65.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zarzamora 170 g",
+    "precio": 62.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Toronja Sangria Kg",
+    "precio": 39.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Bartlett Kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Red Delicious Bolsa Valley Foods Fresh 1.36 kg",
+    "precio": 41.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Roja Globo Kg",
+    "precio": 94.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jamaica Verde Valle 200 Gr",
+    "precio": 73.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arandano Valley Foods 100 g",
+    "precio": 26.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón Amarillo Kg",
+    "precio": 64.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nuez en Mitades Valley Foods 200 g",
+    "precio": 144.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Gala Bolsa Valley Foods Fresh 1.36 kg",
+    "precio": 67.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Bosc kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ciruela Pasa S/Hueso Verde Valle 300 Gr",
+    "precio": 96.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón Agrio Arpilla Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Pasa Valley Foods 200 g",
+    "precio": 35.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tuna Blanca Kg",
+    "precio": 32.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja sin semilla malla pza",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja Sin Semilla Importada Malla 1.5 kg",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Dominico Kg",
+    "precio": 46.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Coco Rallado Valley Foods 200 g",
+    "precio": 48.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Granny Smith Bolsa Valley Foods Fresh 1.36 kg",
+    "precio": 67.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nuez en Mitades Valley Foods 80 g",
+    "precio": 51.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ciruela Pasa con Hueso Valley 100 g",
+    "precio": 24.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Coco Agua 1 pza",
+    "precio": 41.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ciruela Roja Kg",
+    "precio": 144.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ciruela Pasa con Hueso Valley 200 g",
+    "precio": 47.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Roja Kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Pasa Valley Foods 100 g",
+    "precio": 18.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón Eureka Malla Pza",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sandía Baby Kg",
+    "precio": 34.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Coco Rallado Valley Foods 100 g",
+    "precio": 27.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja Cara Cara Malla 1.4kg",
+    "precio": 39.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Gala Premium Luxana 600 g",
+    "precio": 34.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Melón Valenciano Kg",
+    "precio": 38.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Coco Verde Valle 75 Gr",
+    "precio": 27.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Blueberry Jumbo Charola 278 g",
+    "precio": 118.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mamey Kg",
+    "precio": 71.5,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Durazno Prisco Kg",
+    "precio": 124.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Simply Limonada con Frambuesa 1.53 l",
+    "precio": 219.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Puré de Manzana-Mango Yam Yam 100gr",
+    "precio": 16.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Asiática Golden Kg",
+    "precio": 69.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mango con Chile y Limón Pikechí 250 g",
+    "precio": 109.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kéfir De Manzana 290ml",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Higo Laguneros 450 g",
+    "precio": 89.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Negra Kg",
+    "precio": 109.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bebida Viva Kombucha Manzana y Jengibre 355 ml",
+    "precio": 51.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bebida Viva Kombucha Jamaica Salvaje 355 ml",
+    "precio": 51.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bebida Viva Kombucha Mora Feroz 355 ml",
+    "precio": 51.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bebida Probiótica Kéfir de Berrys",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pepino Europeo Kg",
+    "precio": 48.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Canela Entera Especias El Alamito 25 Gr",
+    "precio": 48.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Pasa La Colina 250gr",
+    "precio": 42.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Morado Kg",
+    "precio": 26.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Maracuyá Kg",
+    "precio": 97.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chirimoya Kg",
+    "precio": 139.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Persimonio Kg",
+    "precio": 99.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Snack Energía Nutribits Valley Foods 120 g",
+    "precio": 36.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zapote Kg",
+    "precio": 54.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nectarina Kg",
+    "precio": 112.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Belara Pepita Verde S/Sal 125 Gr Bol",
+    "precio": 126.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pepino Persa Mini Orgánico Campo Vivo 400 g",
+    "precio": 74.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papel Jamaica Kalipai Sin Azucar 480 Gr",
+    "precio": 85.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Almendras cubiertas de chocolate Nature´s Heart Almond Chocolate Cover 60 g",
+    "precio": 36.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Camote Kalipai Chips Horneado",
+    "precio": 82.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Criollo Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera China Kg",
+    "precio": 79.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kéfir De Jamaica",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Flor de Jamaica Maya 1 kg",
+    "precio": 198.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nopal con Chile y Limón Pikechí 250 g",
+    "precio": 109.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Pasa Yossy 100 Gr",
+    "precio": 16.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Canela Molida Especias El Alamito 20 Gr",
+    "precio": 23.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Canela Molida Especias El Alamito 75 Gr",
+    "precio": 50.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Granada China Kg",
+    "precio": 149.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Alimento líquido Coconut Milk Calahua de 1 lt",
+    "precio": 62.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Belara Pepita Verde C/Sal 125 Gr Bol",
+    "precio": 126.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebada Especias El Alamito Bol 300 Gr",
+    "precio": 27.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Goldenberry cubiertos de chocolate Nature´s Heart Chocolate Cover Goldenberry 60 g",
+    "precio": 36.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Chanito Orgánico Kg",
+    "precio": 29.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mora Azul Campo Vivo Orgánica 170 g",
+    "precio": 99.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kombucha Durazno Bebida Viva 377 Ml",
+    "precio": 54.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bebida Viva Kombucha Original 355 ml",
+    "precio": 51.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Xoconoxtle Kg",
+    "precio": 66.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Campo Vivo 3 pzas",
+    "precio": 119.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mitades de Durazno en Almíbar Valley Foods 820g",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomates Cocktail Nature Sweet 907 g",
+    "precio": 109.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Rome Beauty Kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Xoconostle Kalipai  Enchilado  - 80 Grs",
+    "precio": 92.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Amaranto Con Chocolate Kalipai 70gr",
+    "precio": 92.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Botana Belara Nuez India Sin Sal 175 Gr Bol",
+    "precio": 190.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Snack Nuez Pecana Yomms Con Piña Y Nopal",
+    "precio": 85.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lima Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Frambuesa Campo Vivo Orgánica",
+    "precio": 98.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Piña con Chile y Limón Pikechí 220 g",
+    "precio": 109.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arándano Enchilado Saladino 100 grs",
+    "precio": 33.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja Cara Cara Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Caña de Azúcar Kg",
+    "precio": 29.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Puré de Manzana-Plátano Yam Yam 100gr",
+    "precio": 16.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Carambola Kg",
+    "precio": 99.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón Eureka en Malla 3lb 1 Pieza",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chicozapote Kg",
+    "precio": 79.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mandarina Mineola Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa blanca Kg",
+    "precio": 49.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla blanca Kg",
+    "precio": 43.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Huaje Saladette Kg",
+    "precio": 64.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Bola Kg",
+    "precio": 87.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomatillo Verde sin Cascara Kg",
+    "precio": 54.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Calabaza Italiana Criolla Kg",
+    "precio": 36.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa Morena Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Serrano Kg",
+    "precio": 79.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Kg",
+    "precio": 14.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Amarilla Kg",
+    "precio": 19.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Romana 1 pza",
+    "precio": 23.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Brócoli Kg",
+    "precio": 68.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cilantro Manojo",
+    "precio": 9.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo granel kg",
+    "precio": 169.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chayote sin Espinas Kg",
+    "precio": 34.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Poblano Kg",
+    "precio": 90.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Jalapeño Cuaresmeño Kg",
+    "precio": 37.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nopal Entero Kg",
+    "precio": 44.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Camote Amarillo Kg",
+    "precio": 69.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Col Blanca Kg",
+    "precio": 26.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimiento Morrón Verde Kg",
+    "precio": 88.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Morada Kg",
+    "precio": 62.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pimiento Morron Rojo Kg",
+    "precio": 110.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Coliflor 1 pza",
+    "precio": 64.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Elote Blanco 1 pza",
+    "precio": 11.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa Cambray Kg",
+    "precio": 49.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Blanco Granel Kg",
+    "precio": 119.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ejote Verde Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Lisa Orejona 1 pza",
+    "precio": 28.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Apio Kg",
+    "precio": 38.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Entero, Valley Foods Fresh, 4 Piezas",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Popeye Mr Lucky 284 g",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Baby Vegetalistos 125gr",
+    "precio": 33.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Cambray Manojo",
+    "precio": 15.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Betabel Kg",
+    "precio": 32.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Hidropónica Italiana Eva 1 pza",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Italiana 1 pza",
+    "precio": 28.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jengibre Kg",
+    "precio": 194.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pimiento Morrón Amarillo Kg",
+    "precio": 110.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimiento Semáforo Bolsa 1 pza",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomates Cherry NatureSweet Glorys 283 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñon Blanco Entero Valley Foods Fresh 160 g",
+    "precio": 28.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Perejil Liso Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Valley Foods Fresh 280 G",
+    "precio": 51.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Esparrago Verde Manojo",
+    "precio": 124.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Valley Foods Fresh 2 PZA",
+    "precio": 32.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Floretes de Brocoli Mr Lucky 454 g",
+    "precio": 30.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Orejona Mr Lucky 3 pzas",
+    "precio": 47.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Valley Foods Fresh 3 PZA",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Habanero Kg",
+    "precio": 112.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pimiento Morrón Naranja Kg",
+    "precio": 110.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñon Blanco Entero Valley Foods Fresh 225 g",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Mirasol Granel Kg",
+    "precio": 259.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Baby Vegetalistos 250 g",
+    "precio": 63.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Baby Valley Foods Fresh 250 G",
+    "precio": 46.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomates Uva NatureSweet Cherubs 283 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Acelga Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Monte Blanco 225 g",
+    "precio": 48.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Epazote Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñon Cremini Entero Valley Foods Fresh 160 g",
+    "precio": 26.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Col Morada Kg",
+    "precio": 49.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimientos Mixed Bell Peppers NatureSweet 3pza",
+    "precio": 76.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Baby Vegetalistos 340 g",
+    "precio": 41.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Palitos Apio Mr Lucky 520 g",
+    "precio": 56.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Ancho Valley Foods Fresh, 100 g",
+    "precio": 39.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Chilaca Kg",
+    "precio": 92.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Arbol Granel Kg",
+    "precio": 239.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Rabanitos Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Vegetalistos 200 g",
+    "precio": 46.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Guajillo Tajín 75 g",
+    "precio": 46.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Rabanitos en Bolsa Macu",
+    "precio": 20.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Ancho Seco Granel Kg",
+    "precio": 299.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Mirasol Valley Foods Fresh 100 g",
+    "precio": 47.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Mini Romaine 2 pzas",
+    "precio": 51.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Baby Valley Foods Fresh 340G",
+    "precio": 32.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Nutribits Bolsa 3 pzas",
+    "precio": 55.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arúgula Valley Foods Fresh 120 G",
+    "precio": 39.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Francesa Hidropónica Eva 1 pza",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nopal Cambray Kg",
+    "precio": 74.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Poro 1 Pieza",
+    "precio": 24.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Árbol Tajín 75 g",
+    "precio": 54.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierbabuena Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Berenjena Kg",
+    "precio": 78.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Soya Germinada Granel Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cacahuate Botanero 454Gr",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Morita Valley Foods Fresh, 100 g",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Alfalfa Valley Foods Fresh 250G",
+    "precio": 44.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cherry Mr. Lucky Orgánico 284 g",
+    "precio": 52.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hoja Plátano Manojo",
+    "precio": 48.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cacahuate Virginia 454Gr",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Roja 1 pza",
+    "precio": 24.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazón de Lechuga Orgánica Mr Lucky 3 pzas",
+    "precio": 62.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Verdolaga Manojo",
+    "precio": 15.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Bebé Nutribits 500 g",
+    "precio": 66.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Earthbound Baby Organica 142 g",
+    "precio": 129.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Campo Vivo 120 g",
+    "precio": 52.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomatillo Milpero Kg",
+    "precio": 58.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pasilla Valley Foods Fresh 100 g",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pasilla Verde Valle 75g",
+    "precio": 41.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Portabello Monte Blanco 500 g",
+    "precio": 97.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Colorin Valley Foods Fresh, 100 g",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñon Cremini Entero Valley Foods Fresh 225 g",
+    "precio": 37.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Portabella Entero Monte Blanco 250 g",
+    "precio": 48.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Romero Macho Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Arbol Valley Foods Fresh, 100 g",
+    "precio": 36.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chiles Jalapeños Herdez rajas en escabeche 390 g",
+    "precio": 30.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Albahaca Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Jumbo Monte Blanco 500 g",
+    "precio": 99.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebollines Manojo",
+    "precio": 17.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Baby Orgánico Campo Vivo 180 g",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Desgranado, Valley Foods Fresh,150 g",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomates Cherry Amarillo NatureSweet Comets 283 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Ancho Tajín 75 g",
+    "precio": 43.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arugula Earthbound Baby 142 g",
+    "precio": 164.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Cremini Entero Monte Blanco 225 g",
+    "precio": 49.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kale Vegatalistos 150 g",
+    "precio": 51.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arandano Natural 200 g",
+    "precio": 109.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Rabo Kg",
+    "precio": 54.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Flor de Calabaza Manojo Pz",
+    "precio": 29.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Homestyle Ranch Litehouse 384 ml",
+    "precio": 105.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Baby Monte blanco 250 g",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Rallada Vegetalistos 340 g",
+    "precio": 32.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Cherry Orgánico Campo Vivo",
+    "precio": 57.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mezcla de Vegetales Brócoli y Coliflor Mr Lucky 454 g",
+    "precio": 32.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile poblano tostado kg",
+    "precio": 80.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Japones Valley Foods Fresh 100 g",
+    "precio": 139.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Romero Natural Empacado",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Verde Campo Vivo Orgánico 450 gr",
+    "precio": 55.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Baby Vegetalistos 150 g",
+    "precio": 22.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Baby Bolthouse 454 g",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pasilla Tajín 75 g",
+    "precio": 43.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Rallada Valley Foods Fresh 340G",
+    "precio": 28.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Garbanzo Cocido 454gr",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Trío Hidropónica Eva 1 pza",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lenteja Cocida",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Romeritos Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mini Flakes De Coliflor Mr.Lucky 6 X 454G",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Romero Sazonarte 1 pza",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñon Blanco Entero Valley Foods Fresh 500 g",
+    "precio": 79.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cacahuate Cantinero 454Gr",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arúgula Vegetalistos 120 g",
+    "precio": 52.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mezcla de Vegetales Brócoli, Zanahoria y Coliflor Mr Lucky 454 g",
+    "precio": 39.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Pelado Mr. Lucky 12/170 Gr",
+    "precio": 57.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones De Lechuga Mr. Lucky 16/2 Pzas",
+    "precio": 33.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jamaica Orgánica Campo Vivo 100 g",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa de Verduras Charola 454 g",
+    "precio": 24.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Orégano Sazonarte 14 g",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzanilla Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chícharo Vaina Kg",
+    "precio": 88.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ruda en Manojo",
+    "precio": 11.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Rallada Freshly Eva 600 g",
+    "precio": 32.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa de Verduras Kg",
+    "precio": 55.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Mango Thai Vegetalistos 250 g",
+    "precio": 76.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Chipotle Valley Foods Fresh, 100 g",
+    "precio": 85.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Vinagreta Balsámica Marie's 340 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Queso Azul Marie's 354 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Pelado Mr Lucky 280 g",
+    "precio": 78.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Caribe Kg",
+    "precio": 98.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomillo Natural Empacado",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones de Lechuga Nutribits 2 pz",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Té de Anís Estrella Infusiónate 80 g",
+    "precio": 118.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Uva Orgánico Campo Vivo 280 g",
+    "precio": 57.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Betabel Manojo",
+    "precio": 19.95,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Berro Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papas en Bolsa Petit Mix Tasteful Selections 1.36 Kg",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Mulato Valley Foods Fresh, 100 g",
+    "precio": 38.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Lenteja Valley Foods Fresh 250G",
+    "precio": 36.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Soya Texturizada DPD 180 g",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Baby Mr Lucky 454 g",
+    "precio": 52.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Perejil Chino Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierbas de Olor Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Uva Campo Vivo 280 gr",
+    "precio": 45.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Orejona Campo Vivo Orgánica",
+    "precio": 49.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Menta Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Morita Tajín 75gr",
+    "precio": 44.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Malanga Kg",
+    "precio": 86.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tapioca 500 g",
+    "precio": 84.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Haba Verde Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Grano de Elote Kg",
+    "precio": 49.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Habanero Naranja Kg",
+    "precio": 129.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomates NatureSweet Constellation 467 g",
+    "precio": 89.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Epazote Natural Empacado",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Setas Monte Blanco 250 g",
+    "precio": 36.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierbabuena Natural Empacada",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Soya Valley Foods Fresh 250G",
+    "precio": 36.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Quinoa Cocida 227gr",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimienta Negra Molida Sazonarte 28 g",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Eneldo Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cherry Orgánico Racimo 340 g",
+    "precio": 67.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germi Alfalfa Ad Mil Islas Valley Foods Fresh 100G",
+    "precio": 36.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Azafrán Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Menta Alfavid 40 gr",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Baby Mr Lucky 180 g",
+    "precio": 61.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Tamarindo Vegetalistos 250 ml",
+    "precio": 76.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Té de Limón Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Salvia en Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Epazote Morado Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Jalapeño Rojo Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Brocoli Valley Foods Fresh 100G",
+    "precio": 46.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Huazontle Kg",
+    "precio": 79.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Radicchio 1 pza",
+    "precio": 39.95,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Albahaca Natural Empacada",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Arbol Verde Kg",
+    "precio": 174.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Setas Kg",
+    "precio": 144.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Habanero Ruvalcaba",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Apio Orgánico Campo Vivo",
+    "precio": 34.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa Poblana",
+    "precio": 16.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa Juliana Pz",
+    "precio": 16.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Húngaro Kg",
+    "precio": 89.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Laurel Sazonarte 14 g",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomillo Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mejorana Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Gordolobo Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hinojo Fresco Manojo",
+    "precio": 23.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Yuca Kg",
+    "precio": 42.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa en Escabeche Kg",
+    "precio": 16.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Vaina para Pájaro Manojo",
+    "precio": 16.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hoja Laurel Manojo",
+    "precio": 10.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Eucalipto Faz Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa Gayo Kg",
+    "precio": 49.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Aguacate Habanero Vegetalistos 254 g",
+    "precio": 76.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Vinagreta Frambuesa Marie's 340 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Miel Mostaza Marie's 354 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Ranch Marie's 354 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kale Campo Vivo Orgánico 1 Pieza",
+    "precio": 71.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chilacayote Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Comino Sazonarte 1 pza",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimiento Mini Campo Vivo Orgánico",
+    "precio": 79.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Calabaza Japonesa Kg",
+    "precio": 44.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomillo Sazonarte 14 g",
+    "precio": 31.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Calabaza de Halloween Tiger Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germi Alfalfa Ad Chile Y Limon Valley Foods Fresh 100G",
+    "precio": 36.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germi Alfalfa Ad Italiano Valley Foods Fresh 100G",
+    "precio": 36.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pasado Valley Foods Fresh, 100 g",
+    "precio": 52.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Kumato Kg",
+    "precio": 49.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebollitas Cipolines Kg",
+    "precio": 249.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Curuba Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Corazones De Orejona Organica Mr. Lucky 16 X 2 Pz",
+    "precio": 43.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cocktail Orgánico Rosso 340 g",
+    "precio": 57.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mini Pepino Mr. Lucky 10 X 500 G",
+    "precio": 42.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Colinabo Kg",
+    "precio": 79.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mini Flakes De Brocoli/Coliflor Mr.Lucky 6 X 454G",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Sweetvine Rainbow 340 g",
+    "precio": 90.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Morada Campo Vivo Orgánico 700 gr",
+    "precio": 69.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Fresa Vegetalistos 250 g",
+    "precio": 76.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Chunky Blue Cheese Litehouse 384 ml",
+    "precio": 105.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Vinagreta Ajo Parm Marie's 340 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Vinagreta Limón Vegetalistos 250 ml",
+    "precio": 76.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Berzas Manojo",
+    "precio": 18.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arúgula Baby Orgánica",
+    "precio": 66.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Habanero Hidropónico Gran Habanero 60 gr",
+    "precio": 27.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Piquin Rojo Con Sal 3 Cordero Fsco",
+    "precio": 329.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile chilaca tostado kg",
+    "precio": 82.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Manzano Kg",
+    "precio": 164.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Té Infusiónate de Salvia 40 g",
+    "precio": 26.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Alcachofa Kg",
+    "precio": 124.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Trigo Valley Foods Fresh 250G",
+    "precio": 33.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papas Russet en Bolsa Valley Foods Fresh 2.26 Kg",
+    "precio": 41.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Vinagreta Tamarindo Plant Based",
+    "precio": 79.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Japones 70g",
+    "precio": 99.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Elote Blanco en Charola",
+    "precio": 26.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Árnica Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Champiñón Baby Bella Monte blanco 350 g",
+    "precio": 64.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espárrago Verde Kg",
+    "precio": 239.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aderezo Queso Azul Light Marie's 354 ml",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Arúgula Manojo",
+    "precio": 24.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Francesa Pz",
+    "precio": 21.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cherry Orgánico Mr Lucky 284 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Orgánico Bola 4 pack",
+    "precio": 44.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Miniflorete De Broccoli Mr. Lucky 14/225 G",
+    "precio": 23.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Perejil Orgánico Campo Vivo 1 pza",
+    "precio": 21.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Orégano Manojo",
+    "precio": 7.95,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cola de Caballo Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Quelite Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hoja de Naranjo Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado de Alfalfa con Betabel San Francisco 200 g",
+    "precio": 53.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papas en Bolsa Petit Roja Tasteful Selections 1.36 Kg",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa Juliana Kg",
+    "precio": 12.7,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Rallada Mr Lucky 200 g",
+    "precio": 27.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Santa María Manojo",
+    "precio": 10.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Muicle Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierba Santa en Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papas en Bolsa Petit Amarilla Tasteful Selections 1.36 Kg",
+    "precio": 59.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Snack Tropical Nutribits Valley Foods 130 g",
+    "precio": 29.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Elote Amarillo",
+    "precio": 57.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Especias Mixtas El Alamito 30g",
+    "precio": 23.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Hidropónica Eva Freshly 1 Paquete con 3 Piezas",
+    "precio": 53.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Achicoria Kg",
+    "precio": 39.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Serrano Rojo Kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierbas Finas Sazonarte 28 g",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Macu Bolsa",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Alfalfa Fresca Manojo",
+    "precio": 13.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Escarola 1 pza",
+    "precio": 21.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kale Macu 284 g",
+    "precio": 44.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chalot Kg",
+    "precio": 199.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bok Choy Kg",
+    "precio": 59.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Col Bruselas Kg",
+    "precio": 124.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Angu Kg",
+    "precio": 64.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Campo Vivo Orgánica",
+    "precio": 47.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Chipotle Tajín 75gr",
+    "precio": 44.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mini Flakes De Brocoli Mr.Lucky 6 X 454G",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Germinado Kale Valley Foods Fresh 100G",
+    "precio": 46.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pipicha Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Perlas Kg",
+    "precio": 99.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Brotes De Lechuga 1 Pza Nutribits",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cocktail Rubello Racimo Orgánico 340 g",
+    "precio": 64.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Cherry Orgánico Mezclas 284 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Espinaca Freshly 200 g",
+    "precio": 43.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Cambray Kg",
+    "precio": 24.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chiles en Rajas Jalapeño Cultivo Sano 440g",
+    "precio": 51.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bulbo de Hinojo",
+    "precio": 144.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierbas Finas Orgánicas Campo Vivo 35 g",
+    "precio": 33.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajenjo Manojo",
+    "precio": 16.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sábila",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Camote Blanco Kg",
+    "precio": 99.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hojas de Lechuga Orejona Orgánica Mr Lucky 250 g",
+    "precio": 53.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Snack Pretcha Nutribits Valley Foods 130 g",
+    "precio": 29.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Snack Fibra Nutribits Valley Foods 130 g",
+    "precio": 29.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chayote Cambray Kg",
+    "precio": 39.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Beef kg",
+    "precio": 57.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Raf kg",
+    "precio": 59.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Rábano Negro Kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jícama Vegetalistos 454 g",
+    "precio": 46.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Marmande 700gr",
+    "precio": 142.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papalo Manojo",
+    "precio": 14.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cilantro Orgánico Campo Vivo 1 pza",
+    "precio": 20.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hoja de Aguacate en Manojo",
+    "precio": 12.9,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mini Flakes Brocoli/Colifloryzanahoria M.L. 6 X 454G",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Bits Brocoli Eva 454 g",
+    "precio": 42.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Grape Mr. Lucky Órganicos 284 g",
+    "precio": 52.2,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Hierba Cebollín Orgánica Campo Vivo",
+    "precio": 33.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Nabo Kg",
+    "precio": 66.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Mar Azul",
+    "precio": 195.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Col de Bruselas Orgánicas Campo Vivo 400 g",
+    "precio": 82.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Sopa Arrocera Charola",
+    "precio": 19.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Family Snack Nutribits 480gr",
+    "precio": 130.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo Shallot Malla 200 g",
+    "precio": 62.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Piquín Fresco Ruvalcaba",
+    "precio": 159.0,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Heirloom Orgánico 900 g",
+    "precio": 121.5,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomate Grape Orgánico 284 g",
+    "precio": 58.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Endivia Pz",
+    "precio": 51.9,
+    "unidad": "pza"
+  }
+]

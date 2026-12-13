@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#17201B"/>
+  <g transform="rotate(-6 256 256)">
+    <rect x="76" y="150" width="360" height="212" rx="14" fill="#F2FF4D"/>
+    <text x="256" y="308" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="150" font-weight="900" fill="#17201B">$/kg</text>
+  </g>
+</svg>

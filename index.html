@@ -2,286 +2,414 @@
 <html lang="es-MX">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>¿Dónde están más baratas las frutas y verduras? — Aguascalientes</title>
-<meta name="description" content="Compara diario el precio de frutas y verduras en Aguascalientes entre Chedraui, HEB y La Comer. Encuentra dónde está más barato cada producto.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Precios de frutas y verduras hoy — Aguascalientes</title>
+<meta name="description" content="Precio diario de frutas y verduras en Aguascalientes: Central de Abasto (mayoreo) contra Chedraui, HEB, La Comer y Soriana. Encuentra dónde está más barato cada producto.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#2E7D4F">
+<meta name="theme-color" content="#17201B">
 <meta property="og:type" content="website">
-<meta property="og:title" content="¿Dónde están más baratas las frutas y verduras? — Aguascalientes">
-<meta property="og:description" content="Compara diario Chedraui, HEB y La Comer. Encuentra dónde está más barato cada producto.">
+<meta property="og:title" content="Precios de frutas y verduras hoy — Aguascalientes">
+<meta property="og:description" content="Central de Abasto contra Chedraui, HEB, La Comer y Soriana, actualizado cada día.">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Precios">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Big+Shoulders+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #FBFAF6;
+    --bg: #EEF1EC;
     --card: #FFFFFF;
-    --ink: #1E2A22;
-    --muted: #6E7A72;
-    --line: #E8E4DA;
-    --leaf: #2E7D4F;
-    --leaf-ink: #1C6B3E;
-    --leaf-soft: #E6F1E9;
-    --tomato: #D3402A;
-    --tomato-soft: #FBE7E2;
-    --citrus: #E7A017;
-    --shadow: 0 1px 2px rgba(31,42,34,.05), 0 6px 20px rgba(31,42,34,.05);
-    --r: 14px;
-    --chedraui: #C85A2B;
-    --heb: #C4232A;
-    --comer: #1E7F55;
+    --ink: #17201B;
+    --muted: #5E6B63;
+    --line: #D9DFD7;
+    --line-soft: #E7EBE5;
+    --fluo: #F2FF4D;
+    --rosa: #FF4F9A;
+    --rosa-soft: #FFE3EF;
+    --hoja: #1F7A4A;
+    --hoja-soft: #DFF0E5;
+    --caja: #2F5DA8;
+    --caja-soft: #E3EBF7;
+    --ambar: #A86A00;
+    --ambar-soft: #FFF2D6;
+    --r: 12px;
+    --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+    --body: "Atkinson Hyperlegible", -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: Inter, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-size: 16px;
-    line-height: 1.5;
-    padding: 0 16px 72px;
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--body); font-size: 16px; line-height: 1.45;
   }
-  .wrap { max-width: 760px; margin: 0 auto; }
-  h1, h2, h3 { font-family: "Bricolage Grotesque", Inter, sans-serif; letter-spacing: -0.01em; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--caja); outline-offset: 2px; border-radius: 6px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+  .num { font-variant-numeric: tabular-nums; }
 
-  /* ---- Hero ---- */
-  .hero { padding: 40px 0 8px; }
-  .kicker {
+  /* ---------- Encabezado ---------- */
+  .top { background: var(--ink); color: #F4F7F2; padding: 18px 0 16px; }
+  .top-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .eyebrow { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: #A9B8AE; margin: 0 0 2px; }
+  h1 {
+    font-family: var(--display); font-weight: 900; text-transform: uppercase;
+    font-size: clamp(2rem, 6vw, 3.4rem); line-height: .92; letter-spacing: .005em; margin: 0;
+  }
+  h1 .tag-h1 {
+    display: inline-block; background: var(--fluo); color: var(--ink);
+    padding: 0 .18em; transform: rotate(-1.5deg); margin-left: .08em;
+    box-shadow: 0 2px 0 rgba(0,0,0,.35);
+  }
+  .fecha-hoy { text-align: right; }
+  .fecha-hoy b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.7rem; line-height: 1; }
+  .fecha-hoy span { font-size: .82rem; color: #A9B8AE; }
+
+  .fuentes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .fuente {
     display: inline-flex; align-items: center; gap: 7px;
-    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
-    color: var(--leaf-ink); background: var(--leaf-soft); padding: 5px 11px; border-radius: 999px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+    border-radius: 999px; padding: 4px 11px 4px 9px; font-size: .84rem;
   }
-  .kicker .seed { width: 7px; height: 7px; border-radius: 50%; background: var(--leaf); }
-  h1 { font-size: clamp(1.7rem, 5vw, 2.5rem); font-weight: 800; line-height: 1.08; margin: 16px 0 10px; }
-  .lede { color: var(--muted); font-size: 1.02rem; max-width: 52ch; margin: 0; }
-  .updated {
-    display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
-    font-size: 0.9rem; color: var(--ink);
-    background: var(--card); border: 1px solid var(--line); border-radius: 999px;
-    padding: 7px 14px; box-shadow: var(--shadow);
-  }
-  .updated b { font-weight: 600; }
-  .updated .fresh { color: var(--leaf); }
-  .updated .old { color: var(--citrus); }
+  .fuente .dot { width: 8px; height: 8px; border-radius: 50%; background: #5CD08D; flex: none; }
+  .fuente.vieja .dot { background: #F5B540; }
+  .fuente.caida .dot { background: var(--rosa); }
+  .fuente small { color: #A9B8AE; font-size: .78rem; }
 
-  /* ---- Avisos ---- */
-  .avisos { margin: 18px 0 0; display: grid; gap: 8px; }
-  .aviso {
-    display: flex; gap: 10px; align-items: flex-start;
-    font-size: 0.9rem; color: #8a6a12;
-    background: #FDF6E6; border: 1px solid #F1E2BB; border-radius: 12px; padding: 10px 13px;
-  }
-  .aviso svg { flex: none; margin-top: 1px; }
+  .avisos { display: grid; gap: 6px; margin-top: 12px; }
+  .aviso { font-size: .86rem; color: #FFE3A3; display: flex; gap: 8px; align-items: flex-start; }
+  .aviso svg { flex: none; margin-top: 2px; }
 
-  /* ---- Navegación por pestañas ---- */
-  .nav {
-    position: sticky; top: 0; z-index: 10;
-    display: flex; gap: 6px; margin-top: 20px; padding: 12px 0;
-    background: var(--paper);
-  }
+  /* ---------- Navegación ---------- */
+  .nav-wrap { position: sticky; top: 0; z-index: 15; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .nav { display: flex; gap: 2px; }
   .navtab {
-    flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-    font-family: "Bricolage Grotesque", Inter, sans-serif; font-weight: 700; font-size: 0.98rem;
-    color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-    padding: 12px 8px; cursor: pointer; box-shadow: var(--shadow); transition: background .12s, color .12s, border-color .12s;
+    position: relative; background: none; border: 0; padding: 14px 14px 12px;
+    font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: .02em; text-transform: uppercase;
+    color: var(--muted);
   }
-  .navtab:hover { border-color: #D6D0C3; }
-  .navtab.active { color: #fff; background: var(--leaf); border-color: var(--leaf); }
-  .navtab:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
-  .navtab-c { font-size: 0.74rem; font-weight: 700; background: rgba(30,42,34,.08); padding: 1px 8px; border-radius: 999px; }
-  .navtab.active .navtab-c { background: rgba(255,255,255,.24); }
+  .navtab[aria-selected="true"] { color: var(--ink); }
+  .navtab[aria-selected="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 4px; background: var(--ink); border-radius: 4px 4px 0 0; }
+  .navtab .badge { font-family: var(--body); font-size: .72rem; font-weight: 700; background: var(--rosa); color: #fff; border-radius: 999px; padding: 1px 7px; margin-left: 4px; vertical-align: 3px; }
 
-  /* ---- Section scaffolding ---- */
-  section { margin-top: 24px; }
-  section.hidden { display: none; }
-  .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 4px; flex-wrap: wrap; }
-  h2 { font-size: 1.3rem; font-weight: 700; margin: 0; }
-  .sec-hint { color: var(--muted); font-size: 0.9rem; margin: 2px 0 16px; }
-  .count { color: var(--muted); font-size: 0.82rem; font-weight: 500; }
+  main { padding: 18px 0 64px; }
+  section[hidden] { display: none; }
 
-  /* ---- Search ---- */
-  .search-wrap { position: relative; margin-bottom: 14px; }
-  .search-wrap svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); }
-  .search {
-    width: 100%; padding: 13px 14px 13px 42px; border-radius: 12px;
-    border: 1px solid var(--line); background: var(--card); color: var(--ink);
-    font-size: 1rem; font-family: inherit; box-shadow: var(--shadow);
+  /* ---------- Barra de herramientas ---------- */
+  .tools { display: grid; gap: 10px; margin-bottom: 14px; }
+  .tools-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .search { position: relative; flex: 1 1 260px; }
+  .search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .search input {
+    width: 100%; padding: 11px 12px 11px 40px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--card); font-size: 1rem;
   }
-  .search::placeholder { color: var(--muted); }
-  .search:focus { outline: none; border-color: var(--leaf); box-shadow: 0 0 0 3px var(--leaf-soft); }
-
-  /* ---- Canasta: product cards ---- */
-  .items { display: grid; gap: 10px; }
-  .item {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--r);
-    box-shadow: var(--shadow); overflow: hidden; cursor: pointer;
-    transition: border-color .12s ease, transform .12s ease;
+  .search input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(23,32,27,.12); }
+  select.sel { padding: 10px 34px 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2317201B' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center; appearance: none; font-size: .95rem; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card);
+    border-radius: 999px; padding: 6px 12px; font-size: .88rem; color: var(--ink); white-space: nowrap;
   }
-  .item:hover { border-color: #D6D0C3; }
-  .item:active { transform: scale(.995); }
-  .item:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
-  .item-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 13px 16px 9px; }
-  .item-name { font-family: "Bricolage Grotesque", Inter, sans-serif; font-weight: 700; font-size: 1.06rem; }
-  .item-spark { color: var(--muted); font-size: 0.74rem; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
-  .stores { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-  .store { padding: 11px 12px 13px; text-align: center; border-right: 1px solid var(--line); position: relative; }
-  .store:last-child { border-right: none; }
-  .store-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
-  .store-price { font-weight: 700; font-size: 1.12rem; font-variant-numeric: tabular-nums; }
-  .store-unit { color: var(--muted); font-size: 0.72rem; font-weight: 500; }
-  .store.na .store-price { color: var(--muted); font-weight: 500; font-size: 1rem; }
-  .store.win { background: var(--leaf-soft); }
-  .store.win .store-price { color: var(--leaf-ink); }
-  .store.win .store-label { color: var(--leaf-ink); }
-  .win-tag {
-    display: inline-flex; align-items: center; gap: 3px; margin-top: 5px;
-    font-size: 0.66rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
-    color: #fff; background: var(--leaf); padding: 2px 7px; border-radius: 999px;
+  .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .chip.store[aria-pressed="false"] { color: var(--muted); text-decoration: line-through; background: transparent; }
+  .chip .sw { width: 9px; height: 9px; border-radius: 3px; flex: none; }
+  .chip-label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--ink); background: var(--card);
+    border-radius: 10px; padding: 9px 13px; font-size: .9rem; font-weight: 700;
   }
+  .btn:hover { background: var(--ink); color: #fff; }
+  .spacer { flex: 1; }
+  .count { color: var(--muted); font-size: .86rem; }
 
-  /* ---- Cambios ---- */
+  /* ---------- Tabla de comparación ---------- */
+  .tabla { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); }
+  .fila {
+    display: grid; align-items: center;
+    grid-template-columns: var(--cols, 40px minmax(170px, 1.5fr) repeat(5, minmax(96px, 1fr)) 92px);
+    border-top: 1px solid var(--line-soft);
+  }
+  .fila.head {
+    border-top: 0; position: sticky; top: 49px; z-index: 5; background: var(--card);
+    border-radius: var(--r) var(--r) 0 0; border-bottom: 2px solid var(--ink);
+  }
+  .fila.head > div { font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding: 10px 10px 8px; font-weight: 700; }
+  .fila.head .h-st { text-align: right; display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
+  .fila.head .h-st .sw { width: 8px; height: 8px; border-radius: 2px; }
+  .fila.head .h-cen { color: var(--caja); text-align: right; }
+  .fila:not(.head):hover { background: #FAFBF9; }
+  .fila:not(.head) { cursor: pointer; }
+  .c-star { display: grid; place-items: center; }
+  .star { width: 32px; height: 32px; border: 0; background: none; border-radius: 8px; color: #B9C2BC; display: grid; place-items: center; }
+  .star:hover { color: var(--ink); background: var(--line-soft); }
+  .star[aria-pressed="true"] { color: #E0A400; }
+  .c-name { padding: 12px 8px 12px 2px; min-width: 0; }
+  .nombre { font-weight: 700; font-size: 1rem; line-height: 1.2; }
+  .mio { display: inline-flex; align-items: center; gap: 5px; margin-top: 4px; font-size: .78rem; border-radius: 6px; padding: 1px 7px; background: var(--line-soft); color: var(--ink); }
+  .mio.ok { background: var(--hoja-soft); color: var(--hoja); }
+  .mio.alto { background: var(--rosa-soft); color: #B0185A; }
+  .c-cen { text-align: right; padding: 10px; background: var(--caja-soft); align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+  .c-cen .precio { color: var(--caja); }
+  .c-st { text-align: right; padding: 10px; }
+  .lbl { display: none; }
+  .precio { font-family: var(--display); font-weight: 800; font-size: 1.45rem; line-height: 1; letter-spacing: .01em; }
+  .unidad { font-size: .74rem; color: var(--muted); margin-left: 2px; font-family: var(--body); font-weight: 400; letter-spacing: 0; }
+  .falta .precio { color: #B9C2BC; font-weight: 600; }
+  .otra .precio { color: var(--muted); font-weight: 700; font-size: 1.2rem; }
+  /* La cartulina: el más barato entre los súper, como letrero de puesto. */
+  .win .precio {
+    display: inline-block; background: var(--fluo); color: var(--ink);
+    padding: 4px 8px 3px; transform: rotate(-2deg);
+    box-shadow: 0 1px 0 rgba(23,32,27,.25), 0 6px 12px -6px rgba(23,32,27,.35);
+  }
+  .win .unidad { color: var(--ink); }
+  .c-vs { text-align: right; padding: 10px 14px 10px 6px; font-size: .9rem; font-weight: 700; }
+  .vs-up { color: #B0185A; }
+  .vs-dn { color: var(--hoja); }
+  .vs-na { color: #B9C2BC; font-weight: 400; }
+  .vs-inline { display: none; }
+  .vacio { padding: 28px 18px; text-align: center; color: var(--muted); }
+  .vacio b { color: var(--ink); }
+  .leyenda { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 12px; color: var(--muted); font-size: .84rem; }
+  .leyenda .mini { display: inline-block; background: var(--fluo); color: var(--ink); font-family: var(--display); font-weight: 800; padding: 0 6px; transform: rotate(-2deg); margin-right: 4px; }
+  .leyenda .mini.cen { background: var(--caja-soft); color: var(--caja); transform: none; }
+
+  /* ---------- Cambios ---------- */
   .movers { display: grid; gap: 8px; }
-  .mover {
-    display: flex; align-items: center; gap: 12px;
-    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px;
-  }
-  .mover-arrow { flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font-size: 0.9rem; font-weight: 700; }
-  .mover.baja .mover-arrow { background: var(--leaf-soft); color: var(--leaf-ink); }
-  .mover.sube .mover-arrow { background: var(--tomato-soft); color: var(--tomato); }
-  .mover-body { flex: 1; min-width: 0; }
-  .mover-name { font-weight: 600; font-size: 0.96rem; }
-  .mover-meta { color: var(--muted); font-size: 0.78rem; }
-  .mover-right { text-align: right; white-space: nowrap; }
-  .mover-prices { font-variant-numeric: tabular-nums; font-size: 0.88rem; color: var(--muted); }
-  .mover-pct { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 0.96rem; }
-  .mover.baja .mover-pct { color: var(--leaf-ink); }
-  .mover.sube .mover-pct { color: var(--tomato); }
-  .ver-mas {
-    justify-self: start; margin-top: 4px; font-family: inherit; font-size: 0.9rem; font-weight: 600;
-    color: var(--leaf-ink); background: none; border: none; cursor: pointer; padding: 6px 0;
-  }
-  .ver-mas:hover { text-decoration: underline; }
-  .vacio { color: var(--muted); font-size: 0.92rem; background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 18px; text-align: center; }
+  .mover { display: grid; grid-template-columns: 62px 1fr auto; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px 10px 10px; cursor: pointer; }
+  .mover:hover { border-color: #B9C2BC; }
+  .flecha { width: 62px; height: 46px; border-radius: 10px; display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 1.1rem; letter-spacing: .01em; }
+  .baja .flecha { background: var(--hoja-soft); color: var(--hoja); }
+  .sube .flecha { background: var(--rosa); color: #fff; transform: rotate(-2deg); }
+  .mover-name { font-weight: 700; }
+  .mover-meta { color: var(--muted); font-size: .82rem; }
+  .mover-right { text-align: right; }
+  .mover-prices { color: var(--muted); font-size: .86rem; }
+  .mover-prices b { color: var(--ink); font-family: var(--display); font-weight: 800; font-size: 1.25rem; }
+  .ver-mas { justify-self: start; border: 0; background: none; font-weight: 700; text-decoration: underline; padding: 8px 2px; }
 
-  /* ---- Catálogo ---- */
-  .tabs { display: inline-flex; gap: 4px; background: #F0EDE4; border-radius: 999px; padding: 4px; margin-bottom: 14px; }
-  .tab { font-family: inherit; font-size: 0.9rem; font-weight: 600; color: var(--muted); background: none; border: none; padding: 8px 16px; border-radius: 999px; cursor: pointer; }
-  .tab.active { color: var(--ink); background: var(--card); box-shadow: var(--shadow); }
-  .cat-list { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
-  .cat-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--card); padding: 11px 15px; }
-  .cat-name { font-size: 0.94rem; }
-  .cat-price { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .cat-price .store-unit { font-weight: 500; }
+  /* ---------- Catálogo ---------- */
+  .cat-list { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+  .cat-row { display: flex; justify-content: space-between; gap: 14px; padding: 10px 14px; border-top: 1px solid var(--line-soft); align-items: baseline; }
+  .cat-row:first-child { border-top: 0; }
+  .cat-row .pres { color: var(--muted); font-size: .8rem; }
+  .cat-row .precio { font-size: 1.25rem; white-space: nowrap; }
 
-  /* ---- Footer ---- */
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
-  footer a { color: var(--leaf-ink); }
+  h2 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 1.7rem; line-height: 1; margin: 0 0 4px; }
+  .hint { color: var(--muted); font-size: .92rem; margin: 0 0 14px; max-width: 70ch; }
 
-  /* ---- Modal ---- */
-  .modal-bg { position: fixed; inset: 0; background: rgba(31,42,34,.45); display: none; align-items: flex-end; justify-content: center; padding: 0; z-index: 20; }
+  /* ---------- Modal ---------- */
+  .modal-bg { position: fixed; inset: 0; background: rgba(23,32,27,.5); display: none; align-items: flex-end; justify-content: center; z-index: 30; }
   .modal-bg.open { display: flex; }
-  .modal { background: var(--card); border-radius: 20px 20px 0 0; padding: 22px 20px 28px; width: 100%; max-width: 560px; max-height: 88vh; overflow: auto; box-shadow: 0 -8px 40px rgba(31,42,34,.2); }
-  .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-  .modal-head h3 { margin: 0; font-size: 1.3rem; font-weight: 700; }
-  .modal-close { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: 1.2rem; line-height: 1; cursor: pointer; }
-  .modal-sub { color: var(--muted); font-size: 0.86rem; margin: 3px 0 18px; }
-  .chart-box { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 8px 6px; }
-  .chart-leyenda { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-size: 0.84rem; }
-  .chart-leyenda span { display: inline-flex; align-items: center; gap: 7px; color: var(--ink); }
-  .chart-leyenda .dot { width: 10px; height: 3px; border-radius: 2px; }
-  .chart-vacio { color: var(--muted); font-size: 0.94rem; padding: 24px 0; text-align: center; }
-  svg text { fill: var(--muted); font-size: 10px; font-family: Inter, sans-serif; }
+  .modal { background: var(--card); width: 100%; max-width: 640px; max-height: 92vh; overflow: auto; border-radius: 18px 18px 0 0; padding: 20px 18px 26px; }
+  .modal-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+  .modal h3 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 2rem; line-height: .95; margin: 0; }
+  .modal-sub { color: var(--muted); font-size: .86rem; margin: 6px 0 14px; }
+  .x { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); font-size: 1.3rem; line-height: 1; flex: none; }
+  .hoy-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin-bottom: 14px; }
+  .hoy-cell { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+  .hoy-cell.cen { background: var(--caja-soft); border-color: transparent; }
+  .hoy-cell .t { font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; gap: 5px; }
+  .hoy-cell .t .sw { width: 8px; height: 8px; border-radius: 2px; }
+  .hoy-cell .orig { font-size: .74rem; color: var(--muted); margin-top: 3px; line-height: 1.25; }
+  .chart-box { border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px 4px; }
+  .chart-ley { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: .84rem; }
+  .chart-ley span { display: inline-flex; align-items: center; gap: 6px; }
+  .chart-ley i { width: 16px; height: 3px; border-radius: 2px; display: inline-block; }
+  .chart-vacio { color: var(--muted); padding: 22px 0; text-align: center; }
+  .mi-precio { margin-top: 16px; padding: 14px; border-radius: 12px; background: var(--bg); display: grid; gap: 8px; }
+  .mi-precio label { font-weight: 700; font-size: .92rem; }
+  .mi-precio .in { display: flex; gap: 8px; align-items: center; }
+  .mi-precio input { width: 140px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); font-size: 1.05rem; }
+  .mi-precio small { color: var(--muted); }
+  svg text { fill: var(--muted); font-size: 10px; font-family: var(--body); }
 
-  @media (min-width: 620px) {
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: .92rem; transition: opacity .2s, transform .2s; z-index: 40; pointer-events: none; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: .84rem; line-height: 1.6; }
+  footer p { margin: 0 0 6px; max-width: 80ch; }
+
+  @media (min-width: 640px) {
     .modal-bg { align-items: center; padding: 20px; }
-    .modal { border-radius: 20px; }
+    .modal { border-radius: 18px; padding: 24px; }
+  }
+
+  /* ---------- Móvil: cada producto es una tarjeta ---------- */
+  @media (max-width: 860px) {
+    .fila.head { display: none; }
+    .tabla { background: transparent; border: 0; display: grid; gap: 10px; }
+    .fila {
+      position: relative; grid-template-columns: 1fr 1fr; gap: 0;
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden;
+    }
+    .c-star { position: absolute; top: 6px; right: 6px; }
+    .c-name { grid-column: 1 / -1; padding: 12px 48px 8px 14px; }
+    .nombre { font-size: 1.06rem; }
+    .c-cen.falta { display: none; }
+    .c-cen { grid-column: 1 / -1; flex-direction: row; align-items: baseline; justify-content: space-between; text-align: left; padding: 8px 14px; gap: 8px; }
+    .c-cen .lbl { display: inline; color: var(--caja); }
+    .vs-inline { display: inline; font-size: .84rem; font-weight: 700; margin-left: auto; }
+    .c-vs { display: none; }
+    .c-st { text-align: left; padding: 10px 14px 12px; border-top: 1px solid var(--line-soft); }
+    .c-st { box-shadow: inset -1px 0 var(--line-soft); }
+    .lbl { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 4px; }
+    .c-cen .lbl { margin: 0; }
+    .precio { font-size: 1.35rem; }
+  }
+  @media (max-width: 520px) {
+    .fecha-hoy { text-align: left; }
+    .navtab { padding: 13px 10px 11px; font-size: 1.05rem; }
+    .btn .t-largo { display: none; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  @media print {
+    .nav-wrap, .tools, .star, .leyenda, footer { display: none !important; }
+    .top { background: none; color: var(--ink); }
+    body { background: #fff; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="hero">
-    <span class="kicker"><span class="seed"></span>Aguascalientes</span>
-    <h1>¿Dónde están más baratas las frutas y verduras hoy?</h1>
-    <p class="lede">Comparamos todos los días el precio de cada fruta y verdura entre Chedraui, HEB y La Comer, según el catálogo en línea de cada tienda.</p>
-    <div class="updated" id="updated">Cargando precios…</div>
-    <div class="avisos" id="avisos"></div>
-  </header>
-
-  <nav class="nav" id="nav">
-    <button class="navtab active" data-sec="secCanasta">Comparar</button>
-    <button class="navtab" data-sec="secCambios">Cambios<span class="navtab-c" id="navCambios"></span></button>
-    <button class="navtab" data-sec="secCatalogo">Catálogo</button>
-  </nav>
-
-  <section id="secCanasta">
-    <div class="sec-head">
-      <h2>Comparación por producto</h2>
-      <span class="count" id="conteoCanasta"></span>
-    </div>
-    <p class="sec-hint">El precio más bajo va marcado en verde. Toca un producto para ver cómo ha cambiado.</p>
-    <div class="search-wrap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-      <input class="search" id="buscadorCanasta" type="text" placeholder="Buscar una fruta o verdura…" autocomplete="off">
-    </div>
-    <div class="items" id="items"></div>
-  </section>
-
-  <section id="secCambios" class="hidden">
-    <div class="sec-head">
-      <h2>Cambios de hoy</h2>
-      <span class="count" id="conteoCambios"></span>
-    </div>
-    <p class="sec-hint">Comparado con el último precio que teníamos. <b style="color:var(--leaf-ink)">▼ bajó</b> = más barato · <b style="color:var(--tomato)">▲ subió</b> = más caro.</p>
-    <div class="movers" id="movers"></div>
-  </section>
-
-  <section id="secCatalogo" class="hidden">
-    <div class="sec-head">
-      <h2>Catálogo completo por tienda</h2>
-    </div>
-    <p class="sec-hint">Todas las frutas y verduras frescas del catálogo en línea (sin ensaladas, jugos ni cortes procesados).</p>
-    <div class="tabs" id="tabs"></div>
-    <div class="search-wrap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-      <input class="search" id="buscador" type="text" placeholder="Buscar en el catálogo…" autocomplete="off">
-    </div>
-    <div class="count" id="conteo" style="margin-bottom:10px"></div>
-    <div class="cat-list" id="catList"></div>
-  </section>
-
-  <footer>
-    Precios tomados del catálogo público en línea de cada cadena (sucursal Aguascalientes cuando aplica).
-    Se actualizan solos todos los días. Precio por kilogramo salvo que se indique otra unidad.
-    No incluye Mega Comercial Mexicana (no tiene tienda en línea).
-  </footer>
-</div>
-
-<div class="modal-bg" id="modalBg">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
-    <div class="modal-head">
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
       <div>
-        <h3 id="modalTitulo"></h3>
-        <div class="modal-sub" id="modalSub"></div>
+        <p class="eyebrow">Aguascalientes · mayoreo y súper</p>
+        <h1>Frutas y verduras <span class="tag-h1">hoy</span></h1>
       </div>
-      <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+      <div class="fecha-hoy" id="fechaHoy"><b>Cargando…</b></div>
     </div>
-    <div id="modalBody"></div>
+    <div class="fuentes" id="fuentes"></div>
+    <div class="avisos" id="avisos"></div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="wrap">
+    <nav class="nav" id="nav" role="tablist" aria-label="Secciones">
+      <button class="navtab" role="tab" aria-selected="true" data-sec="secComparar">Comparar</button>
+      <button class="navtab" role="tab" aria-selected="false" data-sec="secCambios">Cambios<span class="badge" id="navCambios" hidden></span></button>
+      <button class="navtab" role="tab" aria-selected="false" data-sec="secCatalogo">Catálogo</button>
+    </nav>
   </div>
 </div>
 
-<script>
-const TIENDAS = ["Chedraui", "HEB", "Comer"];
-const COLOR_TIENDA = { Chedraui: "#C85A2B", HEB: "#C4232A", Comer: "#1E7F55" };
+<main class="wrap">
 
-// Sinónimos de unidad: "un" y "pza" son ambos pieza, "kilo" es kg, etc.
-// Normalizar deja comparar más productos de forma justa.
+  <section id="secComparar">
+    <div class="tools">
+      <div class="tools-row">
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="q" type="search" placeholder="Buscar producto: aguacate, jitomate, limón…" autocomplete="off" aria-label="Buscar producto">
+        </label>
+        <select class="sel" id="orden" aria-label="Ordenar">
+          <option value="az">Orden: A–Z</option>
+          <option value="dif">Orden: mayor diferencia entre súper</option>
+          <option value="vs">Orden: súper más caro que mayoreo</option>
+        </select>
+      </div>
+      <div class="tools-row">
+        <button class="chip" id="fTodos" aria-pressed="true">Todos</button>
+        <button class="chip" id="fMios" aria-pressed="false">★ Mis productos <span id="nMios"></span></button>
+        <button class="chip" id="fCen" aria-pressed="false">Con precio de Central</button>
+        <span class="spacer"></span>
+        <button class="btn" id="copiar" title="Copia la lista visible para pegarla en WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          <span>Copiar<span class="t-largo"> para WhatsApp</span></span></button>
+        <button class="btn" id="csv" title="Descarga la lista visible como hoja de cálculo">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
+          Excel</button>
+      </div>
+      <div class="tools-row" id="storeChips"><span class="chip-label">Tiendas</span></div>
+    </div>
+
+    <div class="tools-row" style="margin-bottom:8px"><span class="count" id="conteo"></span></div>
+    <div class="tabla" id="tabla" role="table" aria-label="Comparación de precios por producto"></div>
+    <div class="leyenda">
+      <span><span class="mini">$00</span> el más barato entre los súper</span>
+      <span><span class="mini cen">$00</span> Central de Abasto: precio de mayoreo por kg</span>
+      <span>“Súper vs Central”: cuánto más cuesta el súper más barato que el mayoreo</span>
+    </div>
+  </section>
+
+  <section id="secCambios" hidden>
+    <h2>Cambios de precio</h2>
+    <p class="hint">Contra el último precio registrado de cada tienda. Toca uno para ver su historial.</p>
+    <div class="tools-row" style="margin-bottom:12px">
+      <button class="chip" id="cTodos" aria-pressed="true">Todos</button>
+      <button class="chip" id="cBaja" aria-pressed="false">▼ Bajaron</button>
+      <button class="chip" id="cSube" aria-pressed="false">▲ Subieron</button>
+      <button class="chip" id="cMios" aria-pressed="false">★ Solo mis productos</button>
+      <span class="spacer"></span><span class="count" id="conteoCambios"></span>
+    </div>
+    <div class="movers" id="movers"></div>
+  </section>
+
+  <section id="secCatalogo" hidden>
+    <h2>Catálogo por tienda</h2>
+    <p class="hint">Todo lo fresco que publica cada tienda, no solo los productos de la comparación. Sin ensaladas, jugos ni cortes procesados.</p>
+    <div class="tools-row" id="catTabs" style="margin-bottom:10px"></div>
+    <div class="tools-row" style="margin-bottom:10px">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="qCat" type="search" placeholder="Buscar en el catálogo…" autocomplete="off" aria-label="Buscar en el catálogo">
+      </label>
+      <span class="count" id="conteoCat"></span>
+    </div>
+    <div class="cat-list" id="catList"></div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>De dónde salen los precios.</b> Súper: catálogo público en línea de cada cadena (La Comer, sucursal Altaria; Chedraui, HEB y Soriana, precio de su tienda en línea). Central de Abasto: SNIIM de la Secretaría de Economía, precio frecuente de mayoreo en el Centro Comercial Agropecuario de Aguascalientes, publicado en días hábiles.</p>
+    <p>Precio por kilogramo salvo que se indique otra unidad. Solo se marca “más barato” cuando las tiendas venden en la misma unidad. Tus productos marcados y tus precios se guardan solo en este dispositivo.</p>
+  </div>
+</footer>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
+    <div class="modal-head">
+      <div>
+        <h3 id="mTitulo"></h3>
+        <div class="modal-sub" id="mSub"></div>
+      </div>
+      <button class="x" id="mCerrar" aria-label="Cerrar">&times;</button>
+    </div>
+    <div id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// ---------- Configuración ----------
+const ORDEN_TIENDAS = ["Central", "Chedraui", "HEB", "Comer", "Soriana"];
+const INFO_DEFAULT = {
+  Central: { nombre: "Central de Abasto", tipo: "mayoreo" },
+  Chedraui: { nombre: "Chedraui", tipo: "super" },
+  HEB: { nombre: "HEB", tipo: "super" },
+  Comer: { nombre: "La Comer", tipo: "super" },
+  Soriana: { nombre: "Soriana", tipo: "super" },
+};
+const COLOR = { Central: "#2F5DA8", Chedraui: "#E0662B", HEB: "#C8102E", Comer: "#0E7C4A", Soriana: "#7A3FA8" };
+const PREFS_KEY = "pfv-prefs-v1";
+
+// ---------- Utilidades ----------
+const $ = id => document.getElementById(id);
+const money = n => "$" + Number(n).toLocaleString("es-MX", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+// Precio estilo letrero: enteros sin centavos ($46), si no siempre 2 decimales ($9.90).
+const moneyCorto = n => { const r = Math.round(n * 100) / 100; return "$" + r.toLocaleString("es-MX", Number.isInteger(r) ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const sinAcentos = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 function normUnidad(u) {
   const s = (u || "kg").toLowerCase().trim();
   if (["kg", "kilo", "kilogramo", "k"].includes(s)) return "kg";
@@ -291,241 +419,437 @@ function normUnidad(u) {
   if (["l", "lt", "litro"].includes(s)) return "l";
   return s;
 }
-const money = n => "$" + n.toFixed(2);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+// Para decidir "más barato": manojo y pieza son la misma unidad de venta
+// (un rollo de acelga = 1 pza en otra tienda). Se sigue mostrando la etiqueta original.
+const unidadComparable = u => { const n = normUnidad(u); return n === "manojo" ? "pza" : n; };
+const fechaLocal = f => new Date(f + "T12:00:00");
+const diasDesde = f => Math.round((new Date().setHours(12, 0, 0, 0) - fechaLocal(f)) / 86400000);
+function cuando(f) {
+  const d = diasDesde(f);
+  if (d <= 0) return "hoy";
+  if (d === 1) return "ayer";
+  return fechaLocal(f).toLocaleDateString("es-MX", { day: "numeric", month: "short" }).replace(".", "");
+}
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2200);
+}
 
-// ---- history.csv -> { producto: { tienda: [{fecha, precio}] } } ----
+// ---------- Preferencias locales ----------
+function cargarPrefs() {
+  try { const p = JSON.parse(localStorage.getItem(PREFS_KEY)) || {}; return { favs: p.favs || [], ocultas: p.ocultas || [], mis: p.mis || {}, orden: p.orden || "az" }; }
+  catch { return { favs: [], ocultas: [], mis: {}, orden: "az" }; }
+}
+const prefs = cargarPrefs();
+const guardarPrefs = () => { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch {} };
+const esFav = c => prefs.favs.includes(c);
+
+// ---------- Historial ----------
 async function cargarHistorial() {
   try {
     const res = await fetch("data/history.csv", { cache: "no-store" });
     if (!res.ok) return {};
     const lineas = (await res.text()).trim().split(/\r?\n/);
     const cols = lineas[0].split(",");
-    const iF = cols.indexOf("fecha"), iP = cols.indexOf("producto"),
-          iT = cols.indexOf("tienda"), iPr = cols.indexOf("precio");
+    const iF = cols.indexOf("fecha"), iP = cols.indexOf("producto"), iT = cols.indexOf("tienda"), iPr = cols.indexOf("precio");
     const hist = {};
     for (let i = 1; i < lineas.length; i++) {
       const f = lineas[i].split(",");
       const prod = f[iP], tienda = f[iT];
       if (!prod || !tienda) continue;
-      (hist[prod] ??= {});
-      (hist[prod][tienda] ??= []).push({ fecha: f[iF], precio: parseFloat(f[iPr]) });
+      ((hist[prod] ??= {})[tienda] ??= []).push({ fecha: f[iF], precio: parseFloat(f[iPr]) });
     }
     for (const p in hist) for (const t in hist[p]) hist[p][t].sort((a, b) => a.fecha.localeCompare(b.fecha));
     return hist;
   } catch { return {}; }
 }
 
-// ---- SVG de líneas, una por tienda ----
-function graficaSVG(series) {
-  const W = 520, H = 220, P = { t: 14, r: 14, b: 26, l: 42 };
-  const puntos = TIENDAS.flatMap(t => (series[t] || []));
+// ---------- Estado ----------
+let DATA, HIST, TIENDAS, INFO, SUPERS, HAY_CENTRAL;
+const vista = { q: "", filtro: "todos", orden: prefs.orden };
+
+// Calcula, para un producto, el ganador entre súper visibles y la relación con la Central.
+function analizar(row) {
+  const visibles = SUPERS.filter(t => !prefs.ocultas.includes(t) && row[t]);
+  const disp = visibles.map(t => ({ t, precio: row[t].precio, nu: unidadComparable(row[t].unidad) }));
+  const cuenta = {};
+  disp.forEach(d => cuenta[d.nu] = (cuenta[d.nu] || 0) + 1);
+  const base = cuenta.kg ? "kg" : Object.keys(cuenta).sort((a, b) => cuenta[b] - cuenta[a])[0];
+  const comparables = disp.filter(d => d.nu === base);
+  const min = comparables.length ? Math.min(...comparables.map(d => d.precio)) : null;
+  const max = comparables.length ? Math.max(...comparables.map(d => d.precio)) : null;
+  const ganador = comparables.length > 1 ? comparables.find(d => d.precio === min) : null;
+  const dif = comparables.length > 1 ? (max - min) / min : 0;
+  let vs = null;
+  const cen = row.Central;
+  if (cen && min !== null && unidadComparable(cen.unidad) === base) vs = min / cen.precio - 1;
+  const mio = prefs.mis[row._canon];
+  const vsMio = (mio && min !== null) ? mio / min - 1 : null;
+  return { base, min, ganador: ganador && ganador.t, dif, vs, mio, vsMio, comparables: comparables.length };
+}
+
+function filasVisibles() {
+  const q = sinAcentos(vista.q.trim());
+  let lista = Object.entries(DATA.productos).map(([canon, row]) => { row._canon = canon; return [canon, row, analizar(row)]; });
+  if (q) lista = lista.filter(([, r]) => sinAcentos(r.nombre_producto).includes(q));
+  if (vista.filtro === "mios") lista = lista.filter(([c]) => esFav(c));
+  if (vista.filtro === "cen") lista = lista.filter(([, r]) => r.Central);
+  // Quita productos sin ningún precio en las tiendas visibles.
+  lista = lista.filter(([, r]) => TIENDAS.some(t => r[t] && !prefs.ocultas.includes(t)));
+  const az = (a, b) => a[1].nombre_producto.localeCompare(b[1].nombre_producto, "es");
+  if (vista.orden === "dif") lista.sort((a, b) => (b[2].dif - a[2].dif) || az(a, b));
+  else if (vista.orden === "vs") lista.sort((a, b) => ((b[2].vs ?? -9) - (a[2].vs ?? -9)) || az(a, b));
+  else lista.sort(az);
+  // Favoritos primero en "Todos" para encontrarlos rápido.
+  if (vista.filtro === "todos" && vista.orden === "az") lista.sort((a, b) => (esFav(b[0]) - esFav(a[0])));
+  return lista;
+}
+
+// ---------- Render: comparación ----------
+const ICON_STAR = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
+
+function pct(x) { return (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x * 100).toFixed(0) + "%"; }
+
+function celdaPrecio(t, info, a, cls) {
+  const lbl = `<span class="lbl">${esc(INFO[t].nombre)}</span>`;
+  if (!info) return `<div class="${cls} falta" role="cell">${lbl}<span class="precio">—</span></div>`;
+  const nu = normUnidad(info.unidad);
+  const extra = t === "Central" ? "" : (a.ganador === t ? " win" : (unidadComparable(info.unidad) !== a.base ? " otra" : ""));
+  return `<div class="${cls}${extra}" role="cell" title="${esc(info.nombre || "")}">${lbl}<span class="precio num">${moneyCorto(info.precio)}<span class="unidad">/${esc(nu)}</span></span></div>`;
+}
+
+function renderTabla() {
+  const visibles = SUPERS.filter(t => !prefs.ocultas.includes(t));
+  const muestraCen = HAY_CENTRAL && !prefs.ocultas.includes("Central");
+  const tabla = $("tabla");
+  const cols = `40px minmax(170px,1.5fr) ${muestraCen ? "minmax(104px,1fr)" : ""} repeat(${visibles.length}, minmax(96px,1fr)) ${muestraCen ? "92px" : ""}`;
+  tabla.style.setProperty("--cols", cols);
+  const lista = filasVisibles();
+  $("conteo").textContent = `${lista.length} de ${Object.keys(DATA.productos).length} productos`;
+  $("nMios").textContent = prefs.favs.length ? `(${prefs.favs.length})` : "";
+
+  let html = `<div class="fila head" role="row">
+    <div role="columnheader" aria-label="Mis productos"></div><div role="columnheader">Producto</div>
+    ${muestraCen ? `<div class="h-cen" role="columnheader">Central</div>` : ""}
+    ${visibles.map(t => `<div class="h-st" role="columnheader"><span class="sw" style="background:${COLOR[t] || "#999"}"></span>${esc(INFO[t].nombre)}</div>`).join("")}
+    ${muestraCen ? `<div class="h-st" role="columnheader" title="Cuánto más cuesta el súper más barato que el mayoreo">Súper vs Central</div>` : ""}
+  </div>`;
+
+  if (!lista.length) {
+    html += vista.filtro === "mios" && !prefs.favs.length
+      ? `<div class="vacio">Todavía no marcas productos. Toca <b>★</b> en los que compras seguido y aquí quedan juntos.</div>`
+      : `<div class="vacio">Ningún producto coincide con “<b>${esc(vista.q)}</b>”. Prueba con otro nombre o quita los filtros.</div>`;
+    tabla.innerHTML = html; return;
+  }
+
+  for (const [canon, row, a] of lista) {
+    const vsTxt = a.vs === null ? `<span class="vs-na">—</span>` : `<span class="${a.vs > 0 ? "vs-up" : "vs-dn"}">${pct(a.vs)}</span>`;
+    let mio = "";
+    if (a.mio) {
+      const cl = a.vsMio === null ? "" : a.vsMio <= 0 ? " ok" : " alto";
+      mio = `<span class="mio${cl}">Tu precio ${moneyCorto(a.mio)}${a.vsMio !== null ? ` · ${pct(a.vsMio)} vs súper` : ""}</span>`;
+    }
+    html += `<div class="fila" role="row" data-canon="${esc(canon)}">
+      <div class="c-star"><button class="star" aria-pressed="${esFav(canon)}" aria-label="${esFav(canon) ? "Quitar de" : "Agregar a"} mis productos: ${esc(row.nombre_producto)}" data-fav="${esc(canon)}">${ICON_STAR}</button></div>
+      <div class="c-name" role="cell"><div class="nombre">${esc(row.nombre_producto)}</div>${mio}</div>
+      ${muestraCen ? (row.Central
+        ? `<div class="c-cen" role="cell" title="${esc(row.Central.nombre || "")}"><span class="lbl">Central de Abasto</span><span class="precio num">${moneyCorto(row.Central.precio)}<span class="unidad">/${esc(normUnidad(row.Central.unidad))}</span></span>${a.vs !== null ? `<span class="vs-inline">súper ${vsTxt}</span>` : ""}</div>`
+        : `<div class="c-cen falta" role="cell"><span class="lbl">Central de Abasto</span><span class="precio">—</span></div>`) : ""}
+      ${visibles.map(t => celdaPrecio(t, row[t], a, "c-st")).join("")}
+      ${muestraCen ? `<div class="c-vs" role="cell">${vsTxt}</div>` : ""}
+    </div>`;
+  }
+  tabla.innerHTML = html;
+}
+
+// ---------- Exportar ----------
+function exportFilas() {
+  return filasVisibles().map(([canon, row, a]) => ({ canon, row, a }));
+}
+$("copiar").addEventListener("click", async () => {
+  const filas = exportFilas();
+  const fecha = fechaLocal(DATA.fecha).toLocaleDateString("es-MX", { weekday: "long", day: "numeric", month: "long" });
+  const lineas = [`*Precios frutas y verduras — ${fecha}*`, ""];
+  for (const { row, a } of filas) {
+    const partes = [];
+    if (a.ganador) partes.push(`${moneyCorto(row[a.ganador].precio)}/${a.base} en ${INFO[a.ganador].nombre}`);
+    else {
+      const t = SUPERS.find(t => row[t] && !prefs.ocultas.includes(t));
+      if (t) partes.push(`${moneyCorto(row[t].precio)}/${normUnidad(row[t].unidad)} en ${INFO[t].nombre}`);
+    }
+    if (row.Central) partes.push(`Central ${moneyCorto(row.Central.precio)}/${normUnidad(row.Central.unidad)}`);
+    if (partes.length) lineas.push(`• ${row.nombre_producto}: ${partes.join(" · ")}`);
+  }
+  const texto = lineas.join("\n");
+  try { await navigator.clipboard.writeText(texto); toast(`Lista copiada: ${filas.length} productos`); }
+  catch {
+    const ta = document.createElement("textarea"); ta.value = texto; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); toast(`Lista copiada: ${filas.length} productos`); } catch { toast("No se pudo copiar. Selecciona y copia a mano."); }
+    ta.remove();
+  }
+});
+$("csv").addEventListener("click", () => {
+  const filas = exportFilas();
+  const head = ["Producto", ...TIENDAS.map(t => `${INFO[t].nombre} precio`), ...TIENDAS.map(t => `${INFO[t].nombre} unidad`), "Más barato (súper)", "Súper vs Central %", "Mi precio"];
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const out = [head.map(q).join(",")];
+  for (const { row, a } of filas) {
+    out.push([
+      row.nombre_producto,
+      ...TIENDAS.map(t => row[t] ? row[t].precio : ""),
+      ...TIENDAS.map(t => row[t] ? normUnidad(row[t].unidad) : ""),
+      a.ganador ? INFO[a.ganador].nombre : "",
+      a.vs !== null ? (a.vs * 100).toFixed(1) : "",
+      a.mio || "",
+    ].map(q).join(","));
+  }
+  const blob = new Blob(["﻿" + out.join("\r\n")], { type: "text/csv;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob); link.download = `precios-${DATA.fecha}.csv`;
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  toast("Archivo descargado");
+});
+
+// ---------- Render: cambios ----------
+const vistaC = { tipo: "todos", mios: false, todos: false };
+function renderCambios() {
+  let lista = (DATA.cambios || []).filter(c => !prefs.ocultas.includes(c.tienda));
+  if (vistaC.tipo === "baja") lista = lista.filter(c => c.diferencia < 0);
+  if (vistaC.tipo === "sube") lista = lista.filter(c => c.diferencia > 0);
+  if (vistaC.mios) lista = lista.filter(c => esFav(c.producto));
+  $("conteoCambios").textContent = lista.length ? `${lista.length} cambios` : "";
+  if (!lista.length) {
+    $("movers").innerHTML = `<div class="vacio">${(DATA.cambios || []).length ? "Ningún cambio con estos filtros." : "Sin cambios de precio desde la última actualización."}</div>`;
+    return;
+  }
+  const TOPE = 25;
+  const vis = vistaC.todos ? lista : lista.slice(0, TOPE);
+  $("movers").innerHTML = vis.map(c => {
+    const baja = c.diferencia < 0;
+    const nombreT = (INFO[c.tienda] || { nombre: c.tienda }).nombre;
+    return `<div class="mover ${baja ? "baja" : "sube"}" data-canon="${esc(c.producto)}" role="button" tabindex="0">
+      <div class="flecha">${baja ? "▼" : "▲"}${Math.abs(c.porcentaje).toFixed(0)}%</div>
+      <div><div class="mover-name">${esc(c.nombre_producto)}${esFav(c.producto) ? " ★" : ""}</div>
+        <div class="mover-meta"><span class="sw" style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${COLOR[c.tienda] || "#999"}"></span> ${esc(nombreT)} · antes ${cuando(c.fecha_anterior)}</div></div>
+      <div class="mover-right"><div class="mover-prices num">${moneyCorto(c.precio_anterior)} → <b>${moneyCorto(c.precio_nuevo)}</b></div></div>
+    </div>`;
+  }).join("") + (lista.length > TOPE ? `<button class="ver-mas" id="verMas">${vistaC.todos ? "Ver menos" : `Ver los ${lista.length} cambios`}</button>` : "");
+  const vm = $("verMas"); if (vm) vm.onclick = () => { vistaC.todos = !vistaC.todos; renderCambios(); };
+}
+function chipsGrupo(ids, onPick) {
+  ids.forEach(id => $(id).addEventListener("click", () => { ids.forEach(x => $(x).setAttribute("aria-pressed", x === id)); onPick(id); }));
+}
+chipsGrupo(["cTodos", "cBaja", "cSube"], id => { vistaC.tipo = { cTodos: "todos", cBaja: "baja", cSube: "sube" }[id]; renderCambios(); });
+$("cMios").addEventListener("click", e => { vistaC.mios = !vistaC.mios; e.currentTarget.setAttribute("aria-pressed", vistaC.mios); renderCambios(); });
+$("movers").addEventListener("click", e => { const m = e.target.closest(".mover"); if (m) abrir(m.dataset.canon); });
+$("movers").addEventListener("keydown", e => { const m = e.target.closest(".mover"); if (m && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); abrir(m.dataset.canon); } });
+
+// ---------- Render: catálogo ----------
+let catActiva;
+function renderCatalogo() {
+  const arr = (DATA.catalogos && DATA.catalogos[catActiva]) || [];
+  const q = sinAcentos($("qCat").value.trim());
+  const lista = q ? arr.filter(p => sinAcentos(p.nombre).includes(q)) : arr;
+  $("conteoCat").textContent = `${lista.length} de ${arr.length}`;
+  $("catList").innerHTML = lista.length ? lista.map(p => `<div class="cat-row">
+      <span>${esc(p.nombre)}${p.presentacion ? `<br><span class="pres">Se vende en: ${esc(p.presentacion)}</span>` : ""}</span>
+      <span class="precio num">${moneyCorto(p.precio)}<span class="unidad">/${esc(normUnidad(p.unidad))}</span></span></div>`).join("")
+    : `<div class="vacio">${arr.length ? "Nada coincide con esa búsqueda." : "Esta tienda no tiene catálogo disponible ahora."}</div>`;
+}
+$("qCat").addEventListener("input", renderCatalogo);
+
+// ---------- Modal ----------
+const modalBg = $("modalBg");
+const cerrar = () => { modalBg.classList.remove("open"); document.body.style.overflow = ""; };
+$("mCerrar").addEventListener("click", cerrar);
+modalBg.addEventListener("click", e => { if (e.target === modalBg) cerrar(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && modalBg.classList.contains("open")) cerrar(); });
+
+function grafica(series) {
+  const W = 560, H = 230, P = { t: 14, r: 14, b: 26, l: 46 };
+  const tiendas = TIENDAS.filter(t => (series[t] || []).length && !prefs.ocultas.includes(t));
+  const puntos = tiendas.flatMap(t => series[t]);
   if (!puntos.length) return null;
   const fechas = [...new Set(puntos.map(d => d.fecha))].sort();
   const precios = puntos.map(d => d.precio);
   let min = Math.min(...precios), max = Math.max(...precios);
   if (min === max) { min -= 1; max += 1; }
-  const pad = (max - min) * 0.12; min -= pad; max += pad;
-  const xi = f => fechas.length === 1 ? (P.l + (W - P.l - P.r) / 2)
-    : P.l + fechas.indexOf(f) / (fechas.length - 1) * (W - P.l - P.r);
+  const pad = (max - min) * .12; min = Math.max(0, min - pad); max += pad;
+  const t0 = fechaLocal(fechas[0]).getTime(), t1 = fechaLocal(fechas.at(-1)).getTime();
+  const xi = f => t0 === t1 ? (P.l + (W - P.l - P.r) / 2) : P.l + (fechaLocal(f).getTime() - t0) / (t1 - t0) * (W - P.l - P.r);
   const yi = p => P.t + (1 - (p - min) / (max - min)) * (H - P.t - P.b);
-  const fmt = f => f.slice(5);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cómo ha cambiado el precio">`;
-  s += `<line x1="${P.l}" y1="${P.t}" x2="${P.l}" y2="${H - P.b}" stroke="var(--line)"/>`;
-  s += `<line x1="${P.l}" y1="${H - P.b}" x2="${W - P.r}" y2="${H - P.b}" stroke="var(--line)"/>`;
-  s += `<text x="${P.l - 6}" y="${yi(max) + 3}" text-anchor="end">${money(max).replace('.00','')}</text>`;
-  s += `<text x="${P.l - 6}" y="${yi(min) + 3}" text-anchor="end">${money(min).replace('.00','')}</text>`;
-  s += `<text x="${xi(fechas[0])}" y="${H - 8}" text-anchor="middle">${fmt(fechas[0])}</text>`;
-  if (fechas.length > 1) s += `<text x="${xi(fechas.at(-1))}" y="${H - 8}" text-anchor="middle">${fmt(fechas.at(-1))}</text>`;
-  for (const t of TIENDAS) {
-    const serie = series[t] || []; if (!serie.length) continue;
-    const c = COLOR_TIENDA[t];
-    if (serie.length === 1) {
-      s += `<circle cx="${xi(serie[0].fecha)}" cy="${yi(serie[0].precio)}" r="4" fill="${c}"/>`;
-    } else {
+  const fmt = f => fechaLocal(f).toLocaleDateString("es-MX", { day: "numeric", month: "short" }).replace(".", "");
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Historial de precio">`;
+  for (const v of [min, (min + max) / 2, max]) {
+    s += `<line x1="${P.l}" x2="${W - P.r}" y1="${yi(v)}" y2="${yi(v)}" stroke="#E7EBE5"/>`;
+    s += `<text x="${P.l - 6}" y="${yi(v) + 3}" text-anchor="end">$${Math.round(v)}</text>`;
+  }
+  s += `<text x="${P.l}" y="${H - 8}" text-anchor="start">${fmt(fechas[0])}</text>`;
+  if (fechas.length > 1) s += `<text x="${W - P.r}" y="${H - 8}" text-anchor="end">${fmt(fechas.at(-1))}</text>`;
+  for (const t of tiendas) {
+    const serie = series[t], c = COLOR[t] || "#999";
+    const dash = t === "Central" ? ` stroke-dasharray="5 4"` : "";
+    if (serie.length === 1) s += `<circle cx="${xi(serie[0].fecha)}" cy="${yi(serie[0].precio)}" r="4" fill="${c}"/>`;
+    else {
       const d = serie.map((p, k) => `${k ? "L" : "M"}${xi(p.fecha).toFixed(1)},${yi(p.precio).toFixed(1)}`).join(" ");
-      s += `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
-      for (const p of serie) s += `<circle cx="${xi(p.fecha)}" cy="${yi(p.precio)}" r="3" fill="${c}"/>`;
+      s += `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"${dash}/>`;
+      const u = serie.at(-1); s += `<circle cx="${xi(u.fecha)}" cy="${yi(u.precio)}" r="3.5" fill="${c}"/>`;
     }
   }
-  return s + `</svg>`;
+  return s + "</svg>";
 }
 
+function abrir(canon) {
+  const row = DATA.productos[canon]; if (!row) return;
+  row._canon = canon;
+  const a = analizar(row);
+  const series = HIST[canon] || {};
+  $("mTitulo").textContent = row.nombre_producto;
+  const nF = new Set(TIENDAS.flatMap(t => (series[t] || []).map(x => x.fecha))).size;
+  $("mSub").textContent = nF ? `Historial de ${nF} ${nF === 1 ? "día" : "días"}` : "Aún sin historial suficiente";
+  const celdas = TIENDAS.filter(t => !prefs.ocultas.includes(t)).map(t => {
+    const i = row[t];
+    return `<div class="hoy-cell${t === "Central" ? " cen" : ""}">
+      <div class="t"><span class="sw" style="background:${COLOR[t] || "#999"}"></span>${esc(INFO[t].nombre)}</div>
+      ${i ? `<div class="${a.ganador === t ? "win" : ""}"><span class="precio num">${moneyCorto(i.precio)}<span class="unidad">/${esc(normUnidad(i.unidad))}</span></span></div>
+             <div class="orig">${esc(i.nombre || "")}</div>` : `<div class="falta"><span class="precio">—</span></div>`}
+    </div>`;
+  }).join("");
+  const svg = grafica(series);
+  const ley = TIENDAS.filter(t => (series[t] || []).length && !prefs.ocultas.includes(t))
+    .map(t => `<span><i style="background:${COLOR[t]}"></i>${esc(INFO[t].nombre)}</span>`).join("");
+  $("mBody").innerHTML = `<div class="hoy-grid">${celdas}</div>
+    ${svg ? `<div class="chart-box">${svg}</div><div class="chart-ley">${ley}</div>` : `<div class="chart-vacio">Todavía no hay días suficientes para la gráfica.</div>`}
+    <div class="mi-precio">
+      <label for="miPrecio">Tu precio de venta (${esc(a.base || "kg")})</label>
+      <div class="in"><input id="miPrecio" type="number" inputmode="decimal" min="0" step="0.5" placeholder="0.00" value="${a.mio || ""}">
+        <button class="btn" id="favModal" aria-pressed="${esFav(canon)}">${esFav(canon) ? "★ En mis productos" : "☆ Agregar a mis productos"}</button></div>
+      <small id="miPrecioInfo"></small>
+    </div>`;
+  const inp = $("miPrecio"), info = $("miPrecioInfo");
+  const pinta = () => {
+    const v = parseFloat(inp.value);
+    if (!v || a.min === null) { info.textContent = a.min !== null ? `El súper más barato está en ${moneyCorto(a.min)}/${a.base}.` : ""; return; }
+    const d = v / a.min - 1;
+    const abs = Math.abs(d * 100).toFixed(0);
+    let txt = d < 0 ? `${abs}% abajo del súper más barato (${moneyCorto(a.min)}).`
+      : d > 0 ? `${abs}% arriba del súper más barato (${moneyCorto(a.min)}).` : `Igual que el súper más barato (${moneyCorto(a.min)}).`;
+    if (row.Central && unidadComparable(row.Central.unidad) === a.base) txt += ` Margen sobre Central: ${pct(v / row.Central.precio - 1)}.`;
+    info.textContent = txt;
+  };
+  inp.addEventListener("input", () => {
+    const v = parseFloat(inp.value);
+    if (v > 0) prefs.mis[canon] = Math.round(v * 100) / 100; else delete prefs.mis[canon];
+    guardarPrefs(); pinta(); renderTabla();
+  });
+  $("favModal").addEventListener("click", e => {
+    toggleFav(canon);
+    e.currentTarget.setAttribute("aria-pressed", esFav(canon));
+    e.currentTarget.textContent = esFav(canon) ? "★ En mis productos" : "☆ Agregar a mis productos";
+  });
+  pinta();
+  modalBg.classList.add("open");
+  document.body.style.overflow = "hidden";
+  $("mCerrar").focus();
+}
+
+function toggleFav(canon) {
+  const i = prefs.favs.indexOf(canon);
+  if (i >= 0) prefs.favs.splice(i, 1); else prefs.favs.push(canon);
+  guardarPrefs(); renderTabla(); renderCambios();
+}
+
+// ---------- Encabezado ----------
+function renderEncabezado() {
+  const f = fechaLocal(DATA.fecha);
+  const fTxt = f.toLocaleDateString("es-MX", { weekday: "short", day: "numeric", month: "short" }).replace(/\./g, "");
+  $("fechaHoy").innerHTML = `<b>${fTxt.charAt(0).toUpperCase() + fTxt.slice(1)}</b><span>${Object.keys(DATA.productos).length} productos · ${TIENDAS.length} fuentes</span>`;
+  const fuentes = DATA.fuentes || {};
+  $("fuentes").innerHTML = TIENDAS.map(t => {
+    const fu = fuentes[t] || { fecha: DATA.fecha };
+    const d = diasDesde(fu.fecha);
+    const tolerancia = INFO[t].tipo === "mayoreo" ? 4 : 1; // la Central no publica en fin de semana
+    const cls = fu.stale ? (d > 7 ? "caida" : "vieja") : (d > tolerancia ? "vieja" : "");
+    return `<span class="fuente ${cls}" title="${fu.n ? fu.n + " productos en catálogo" : ""}"><span class="dot"></span>${esc(INFO[t].nombre)} <small>${cuando(fu.fecha)}</small></span>`;
+  }).join("");
+  const avisos = [];
+  if (diasDesde(DATA.fecha) >= 2) avisos.push(`La última actualización fue el ${DATA.fecha}. Los precios en tienda pueden haber cambiado.`);
+  const caidas = TIENDAS.filter(t => fuentes[t] && fuentes[t].stale);
+  if (caidas.length) avisos.push(`${caidas.map(t => INFO[t].nombre).join(", ")}: no se pudo leer hoy; se muestra su último precio conocido (fecha en el punto ámbar o rosa).`);
+  $("avisos").innerHTML = avisos.map(a => `<div class="aviso"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg><span>${esc(a)}</span></div>`).join("");
+}
+
+// ---------- Arranque ----------
 async function main() {
-  let data, historial;
   try {
-    [data, historial] = await Promise.all([
-      fetch("data/latest.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(); return r.json(); }),
+    [DATA, HIST] = await Promise.all([
+      fetch("data/latest.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
       cargarHistorial(),
     ]);
   } catch {
-    document.querySelector(".wrap").innerHTML =
-      `<header class="hero"><h1>No pudimos cargar los precios</h1><p class="lede">Vuelve a intentar en un momento.</p></header>`;
+    $("fechaHoy").innerHTML = "<b>Sin conexión</b>";
+    $("tabla").innerHTML = `<div class="vacio"><b>No se pudieron cargar los precios.</b><br>Revisa tu conexión y recarga la página.</div>`;
     return;
   }
+  const presentes = new Set([...Object.keys(DATA.catalogos || {}), ...Object.keys(DATA.tiendas || {})]);
+  TIENDAS = ORDEN_TIENDAS.filter(t => presentes.has(t)).concat([...presentes].filter(t => !ORDEN_TIENDAS.includes(t)));
+  INFO = Object.fromEntries(TIENDAS.map(t => [t, (DATA.tiendas && DATA.tiendas[t]) || INFO_DEFAULT[t] || { nombre: t, tipo: "super" }]));
+  SUPERS = TIENDAS.filter(t => INFO[t].tipo !== "mayoreo");
+  HAY_CENTRAL = TIENDAS.includes("Central");
+  if (!HAY_CENTRAL) $("fCen").hidden = true;
 
-  // ---- Frescura ----
-  const hoy = new Date();
-  const dias = f => Math.floor((hoy - new Date(f + "T00:00:00")) / 86400000);
-  const d = dias(data.fecha);
-  const nProd = Object.keys(data.productos).length;
-  const frescura = d <= 0 ? `<span class="fresh">Actualizado hoy</span>`
-    : d === 1 ? `<span class="fresh">Actualizado ayer</span>`
-    : `<span class="old">Actualizado hace ${d} días</span>`;
-  document.getElementById("updated").innerHTML =
-    `${frescura} · <b>${nProd}</b>&nbsp;productos · 3&nbsp;tiendas`;
+  renderEncabezado();
 
-  const avisos = [];
-  if (d >= 3) avisos.push(`Estos precios son del ${data.fecha}. Puede que ya cambiaron en la tienda.`);
-  for (const t of TIENDAS) {
-    const f = data.fuentes && data.fuentes[t];
-    if (f && f.stale) avisos.push(`${t} no se pudo actualizar hoy: mostramos su último precio conocido (${f.fecha}).`);
-  }
-  document.getElementById("avisos").innerHTML = avisos.map(a =>
-    `<div class="aviso"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg><span>${esc(a)}</span></div>`).join("");
-
-  // ---- Comparación por producto ----
-  const items = document.getElementById("items");
-  const buscador1 = document.getElementById("buscadorCanasta");
-  const conteo1 = document.getElementById("conteoCanasta");
-  const entradas = Object.entries(data.productos)
-    .sort((a, b) => a[1].nombre_producto.localeCompare(b[1].nombre_producto, "es"));
-
-  function tarjeta([canon, row]) {
-    const disp = TIENDAS.map(t => row[t]
-      ? { t, precio: row[t].precio, unidad: row[t].unidad || "kg", nu: normUnidad(row[t].unidad) } : null).filter(Boolean);
-    const nus = new Set(disp.map(x => x.nu));
-    const min = (nus.size === 1 && disp.length > 1) ? Math.min(...disp.map(x => x.precio)) : null;
-
-    let stores = "";
-    for (const t of TIENDAS) {
-      const info = row[t];
-      if (!info) {
-        stores += `<div class="store na"><div class="store-label">${t}</div><div class="store-price">—</div></div>`;
-      } else {
-        const win = min !== null && info.precio === min;
-        stores += `<div class="store${win ? " win" : ""}">
-          <div class="store-label">${t}</div>
-          <div class="store-price">${money(info.precio)} <span class="store-unit">/${esc(info.unidad || "kg")}</span></div>
-          ${win ? `<span class="win-tag">✓ más barato</span>` : ""}</div>`;
-      }
+  // Chips de tiendas (mostrar/ocultar columnas).
+  const sc = $("storeChips");
+  sc.insertAdjacentHTML("beforeend", TIENDAS.map(t =>
+    `<button class="chip store" data-t="${esc(t)}" aria-pressed="${!prefs.ocultas.includes(t)}"><span class="sw" style="background:${COLOR[t] || "#999"}"></span>${esc(INFO[t].nombre)}</button>`).join(""));
+  sc.addEventListener("click", e => {
+    const b = e.target.closest(".chip.store"); if (!b) return;
+    const t = b.dataset.t, i = prefs.ocultas.indexOf(t);
+    if (i >= 0) prefs.ocultas.splice(i, 1);
+    else {
+      if (SUPERS.filter(s => !prefs.ocultas.includes(s)).length <= 1 && SUPERS.includes(t)) { toast("Deja al menos un súper visible"); return; }
+      prefs.ocultas.push(t);
     }
-    return `<div class="item" tabindex="0" role="button" data-canon="${canon}">
-      <div class="item-top">
-        <span class="item-name">${esc(row.nombre_producto)}</span>
-        <span class="item-spark"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l5-5 4 3 6-7"/></svg>tendencia</span>
-      </div>
-      <div class="stores">${stores}</div></div>`;
-  }
+    b.setAttribute("aria-pressed", !prefs.ocultas.includes(t));
+    guardarPrefs(); renderTabla(); renderCambios();
+  });
 
-  function renderCanasta() {
-    const q = buscador1.value.trim().toLowerCase();
-    const lista = q ? entradas.filter(([, r]) => r.nombre_producto.toLowerCase().includes(q)) : entradas;
-    conteo1.textContent = `${lista.length} de ${entradas.length}`;
-    items.innerHTML = lista.length ? lista.map(tarjeta).join("")
-      : `<div class="vacio">Nada con “${esc(q)}”. Prueba otro nombre.</div>`;
-  }
-  items.addEventListener("click", e => { const it = e.target.closest(".item"); if (it) abrir(it.dataset.canon, data, historial); });
-  items.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("item")) { e.preventDefault(); abrir(e.target.dataset.canon, data, historial); } });
-  buscador1.addEventListener("input", renderCanasta);
-  renderCanasta();
+  $("orden").value = vista.orden;
+  $("orden").addEventListener("change", e => { vista.orden = prefs.orden = e.target.value; guardarPrefs(); renderTabla(); });
+  $("q").addEventListener("input", e => { vista.q = e.target.value; renderTabla(); });
+  chipsGrupo(["fTodos", "fMios", "fCen"], id => { vista.filtro = { fTodos: "todos", fMios: "mios", fCen: "cen" }[id]; renderTabla(); });
 
-  // ---- Cambios de hoy ----
-  const movers = document.getElementById("movers");
-  const conteoC = document.getElementById("conteoCambios");
-  const cambios = (data.cambios || []).slice();
-  const TOPE = 8;
-  let expandido = false;
+  $("tabla").addEventListener("click", e => {
+    const fav = e.target.closest("[data-fav]");
+    if (fav) { e.stopPropagation(); toggleFav(fav.dataset.fav); return; }
+    const fila = e.target.closest(".fila[data-canon]"); if (fila) abrir(fila.dataset.canon);
+  });
 
-  function filaMover(c) {
-    const baja = c.diferencia < 0;
-    return `<div class="mover ${baja ? "baja" : "sube"}">
-      <div class="mover-arrow">${baja ? "▼" : "▲"}</div>
-      <div class="mover-body">
-        <div class="mover-name">${esc(c.nombre_producto)}</div>
-        <div class="mover-meta">${esc(c.tienda)} · desde ${c.fecha_anterior}</div>
-      </div>
-      <div class="mover-right">
-        <div class="mover-prices">${money(c.precio_anterior)} → ${money(c.precio_nuevo)}</div>
-        <div class="mover-pct">${baja ? "−" : "+"}${Math.abs(c.porcentaje).toFixed(0)}%</div>
-      </div></div>`;
-  }
-  function renderCambios() {
-    conteoC.textContent = cambios.length ? `${cambios.length} en total` : "";
-    if (!cambios.length) { movers.innerHTML = `<div class="vacio">Sin cambios de precio desde la última vez. 🥬</div>`; return; }
-    const vis = expandido ? cambios : cambios.slice(0, TOPE);
-    movers.innerHTML = vis.map(filaMover).join("")
-      + (cambios.length > TOPE ? `<button class="ver-mas" id="verMas">${expandido ? "Ver menos" : `Ver los ${cambios.length} cambios`}</button>` : "");
-    const btn = document.getElementById("verMas");
-    if (btn) btn.addEventListener("click", () => { expandido = !expandido; renderCambios(); });
-  }
-  renderCambios();
-
-  // ---- Catálogo completo ----
-  const tabsEl = document.getElementById("tabs");
-  const catList = document.getElementById("catList");
-  const buscador2 = document.getElementById("buscador");
-  const conteo2 = document.getElementById("conteo");
-  let activa = TIENDAS[0];
-
-  function renderCatalogo() {
-    const arr = (data.catalogos && data.catalogos[activa]) || [];
-    const q = buscador2.value.trim().toLowerCase();
-    const lista = q ? arr.filter(p => p.nombre.toLowerCase().includes(q)) : arr;
-    conteo2.textContent = `${lista.length} de ${arr.length} productos`;
-    catList.innerHTML = lista.length ? lista.map(p =>
-      `<div class="cat-row"><span class="cat-name">${esc(p.nombre)}</span><span class="cat-price">${money(p.precio)} <span class="store-unit">/${esc(p.unidad || "kg")}</span></span></div>`
-    ).join("") : `<div class="cat-row"><span class="cat-name" style="color:var(--muted)">Nada con “${esc(q)}”.</span></div>`;
-  }
-  tabsEl.innerHTML = TIENDAS.map(t => `<button class="tab${t === activa ? " active" : ""}" data-t="${t}">${t}</button>`).join("");
-  tabsEl.addEventListener("click", e => {
-    const b = e.target.closest(".tab"); if (!b) return;
-    activa = b.dataset.t;
-    tabsEl.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
+  // Catálogo
+  catActiva = TIENDAS.find(t => (DATA.catalogos[t] || []).length) || TIENDAS[0];
+  $("catTabs").innerHTML = TIENDAS.map(t => `<button class="chip" data-t="${esc(t)}" aria-pressed="${t === catActiva}"><span class="sw" style="background:${COLOR[t] || "#999"}"></span>${esc(INFO[t].nombre)} <small>${(DATA.catalogos[t] || []).length}</small></button>`).join("");
+  $("catTabs").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    catActiva = b.dataset.t;
+    $("catTabs").querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
     renderCatalogo();
   });
-  buscador2.addEventListener("input", renderCatalogo);
-  renderCatalogo();
 
-  // ---- Navegación por pestañas ----
-  const navCambios = document.getElementById("navCambios");
-  if (cambios.length) navCambios.textContent = cambios.length;
-  const nav = document.getElementById("nav");
-  const SECS = ["secCanasta", "secCambios", "secCatalogo"];
-  nav.addEventListener("click", e => {
+  // Navegación
+  const nCambios = (DATA.cambios || []).length;
+  if (nCambios) { $("navCambios").textContent = nCambios; $("navCambios").hidden = false; }
+  $("nav").addEventListener("click", e => {
     const b = e.target.closest(".navtab"); if (!b) return;
-    nav.querySelectorAll(".navtab").forEach(x => x.classList.toggle("active", x === b));
-    SECS.forEach(id => document.getElementById(id).classList.toggle("hidden", id !== b.dataset.sec));
+    $("nav").querySelectorAll(".navtab").forEach(x => x.setAttribute("aria-selected", x === b));
+    ["secComparar", "secCambios", "secCatalogo"].forEach(id => $(id).hidden = id !== b.dataset.sec);
     window.scrollTo({ top: 0 });
   });
+
+  renderTabla(); renderCambios(); renderCatalogo();
 }
-
-// ---- Modal de tendencia ----
-const modalBg = document.getElementById("modalBg");
-const cerrar = () => modalBg.classList.remove("open");
-document.getElementById("modalClose").addEventListener("click", cerrar);
-modalBg.addEventListener("click", e => { if (e.target === modalBg) cerrar(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") cerrar(); });
-
-function abrir(canon, data, historial) {
-  const row = data.productos[canon] || {};
-  const series = (historial && historial[canon]) || {};
-  document.getElementById("modalTitulo").textContent = row.nombre_producto || canon;
-  const body = document.getElementById("modalBody");
-  const svg = graficaSVG(series);
-  if (!svg) {
-    document.getElementById("modalSub").textContent = "Todavía no hay suficiente historial.";
-    body.innerHTML = `<div class="chart-vacio">Aún no tenemos días suficientes para dibujar la tendencia. Vuelve pronto.</div>`;
-  } else {
-    const nF = new Set(TIENDAS.flatMap(t => (series[t] || []).map(x => x.fecha))).size;
-    document.getElementById("modalSub").textContent = `Cómo ha cambiado el precio · ${nF} ${nF === 1 ? "día" : "días"} registrados`;
-    const ley = TIENDAS.filter(t => (series[t] || []).length)
-      .map(t => `<span><span class="dot" style="background:${COLOR_TIENDA[t]}"></span>${t}</span>`).join("");
-    body.innerHTML = `<div class="chart-box">${svg}</div><div class="chart-leyenda">${ley}</div>`;
-  }
-  modalBg.classList.add("open");
-}
-
 main();
 </script>
 </body>
