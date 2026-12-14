@@ -301,6 +301,12 @@
   },
   {
     "tienda": "Soriana",
+    "nombre": "Ciruela Moscatel Kg",
+    "precio": 88.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
     "nombre": "Coco Agua 1 pza",
     "precio": 41.5,
     "unidad": "pza"
@@ -2155,6 +2161,12 @@
   },
   {
     "tienda": "Soriana",
+    "nombre": "Tomate Cherry Uvita Clam Importado 1 pza",
+    "precio": 34.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
     "nombre": "Calabaza de Halloween Tiger Kg",
     "precio": 69.9,
     "unidad": "kg"
@@ -2245,14 +2257,14 @@
   },
   {
     "tienda": "Soriana",
-    "nombre": "Aderezo Chunky Blue Cheese Litehouse 384 ml",
-    "precio": 105.5,
+    "nombre": "Vinagreta Ajo Parm Marie's 340 ml",
+    "precio": 142.9,
     "unidad": "pza"
   },
   {
     "tienda": "Soriana",
-    "nombre": "Vinagreta Ajo Parm Marie's 340 ml",
-    "precio": 142.9,
+    "nombre": "Aderezo Chunky Blue Cheese Litehouse 384 ml",
+    "precio": 105.5,
     "unidad": "pza"
   },
   {

@@ -103,6 +103,12 @@
   },
   {
     "tienda": "HEB",
+    "nombre": "HEB Fresh Pepino Cortado 500 g",
+    "precio": 58.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
     "nombre": "Melon Picasso 1 Kg",
     "precio": 52.0,
     "unidad": "kg"
@@ -1201,6 +1207,12 @@
   },
   {
     "tienda": "HEB",
+    "nombre": "Poro Granel",
+    "precio": 82.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
     "nombre": "Cebolla Cambray",
     "precio": 18.5,
     "unidad": "un"
@@ -1885,12 +1897,6 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Mandarina Murcott 1 Kg",
-    "precio": 62.9,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Ajo Pelado 100 Gr 100 Gr",
     "precio": 35.0,
     "unidad": "un"
@@ -1916,6 +1922,12 @@
   {
     "tienda": "HEB",
     "nombre": "Calabaza Kabocha 1 Kg",
+    "precio": 79.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Calabaza Butternut 1 kg",
     "precio": 79.0,
     "unidad": "kg"
   },
@@ -2095,12 +2107,6 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "HEB Fresh Pepino Cortado 500 g",
-    "precio": 58.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Lechuga Francesa Hidropónica  1 Cmt",
     "precio": 47.0,
     "unidad": "un"
@@ -2119,15 +2125,15 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Poro Granel",
-    "precio": 82.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Endivia Corazon Natural 1 Pz",
     "precio": 66.9,
     "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Mandarina Murcott 1 Kg",
+    "precio": 62.9,
+    "unidad": "kg"
   },
   {
     "tienda": "HEB",
@@ -2139,12 +2145,6 @@
     "tienda": "HEB",
     "nombre": "Ajo en Malla",
     "precio": 29.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Pera Red Danjou en Bolsa 1.36 Kg 1 Pz",
-    "precio": 69.95,
     "unidad": "un"
   },
   {
