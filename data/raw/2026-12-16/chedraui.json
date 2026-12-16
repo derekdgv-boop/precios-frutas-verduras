@@ -32,7 +32,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Calabaza Italiana por Kg",
-    "precio": 39.0,
+    "precio": 42.0,
     "unidad": "kg"
   },
   {
@@ -86,7 +86,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Chile Serrano por Kg",
-    "precio": 79.0,
+    "precio": 49.9,
     "unidad": "kg"
   },
   {
@@ -97,8 +97,8 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Guayaba por Kg",
-    "precio": 56.0,
+    "nombre": "Papa Cambray por kg",
+    "precio": 49.0,
     "unidad": "kg"
   },
   {
@@ -206,7 +206,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Mandarina por Kg",
-    "precio": 66.5,
+    "precio": 55.0,
     "unidad": "kg"
   },
   {
@@ -283,8 +283,14 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Toronja por Kg",
+    "precio": 19.5,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Lechuga Romana Pieza",
-    "precio": 19.9,
+    "precio": 9.9,
     "unidad": "un"
   },
   {
@@ -338,7 +344,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Apio por kg",
-    "precio": 24.5,
+    "precio": 14.9,
     "unidad": "kg"
   },
   {
@@ -476,7 +482,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Sandia Blanca Rayada por Kg",
-    "precio": 15.0,
+    "precio": 16.9,
     "unidad": "kg"
   },
   {
@@ -523,20 +529,14 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Epazote Rollo",
-    "precio": 15.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Coliflor Pre Enfriada Pieza",
-    "precio": 59.9,
+    "precio": 24.9,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Rábano Cambray Manojo",
-    "precio": 17.9,
+    "nombre": "Zarzamora por Pieza",
+    "precio": 42.9,
     "unidad": "un"
   },
   {
@@ -595,6 +595,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Maracuyá kg",
+    "precio": 103.5,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Palitos de Apio Orgánico 4 Piezas de 100gr",
     "precio": 44.5,
     "unidad": "un"
@@ -613,18 +619,6 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Chile Güero por Kg",
-    "precio": 87.5,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Granada Roja por kg",
-    "precio": 68.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Espinaca MrLucky' Popeye 284g",
     "precio": 59.0,
     "unidad": "un"
@@ -638,7 +632,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Mamey por Kg",
-    "precio": 45.9,
+    "precio": 66.9,
     "unidad": "kg"
   },
   {
@@ -663,24 +657,6 @@
     "tienda": "Chedraui",
     "nombre": "Champiñón Monteblanco Baby 250g",
     "precio": 39.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Cebollín por Pieza",
-    "precio": 13.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Albahaca Rollo",
-    "precio": 16.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Hierba Buena Rollo",
-    "precio": 14.5,
     "unidad": "un"
   },
   {
@@ -735,12 +711,6 @@
     "tienda": "Chedraui",
     "nombre": "Tomates Uva y Cherry NatureSweet Constellation 467g",
     "precio": 94.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Ajo Campo Vivo Orgánico 1 Pieza",
-    "precio": 43.0,
     "unidad": "un"
   },
   {
@@ -883,6 +853,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Lechuga Sweet Crunchy Eva 2 Piezas",
+    "precio": 53.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Coco Diamante A de Coco 1 Pieza",
     "precio": 74.9,
     "unidad": "un"
@@ -908,19 +884,19 @@
   {
     "tienda": "Chedraui",
     "nombre": "Romero Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Menta Fresca Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Albahaca Verde Fresca Tiempo de Cosecha 50g",
-    "precio": 44.5,
+    "precio": 35.6,
     "unidad": "un"
   },
   {
@@ -963,12 +939,6 @@
     "tienda": "Chedraui",
     "nombre": "Hojas de Lechuga MrLucky' Orejona Orgánica 250g",
     "precio": 57.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Floretes de Coliflor Mr. Lucky 454g",
-    "precio": 33.5,
     "unidad": "un"
   },
   {
@@ -1045,20 +1015,8 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Hierbas de Olor por Pieza",
-    "precio": 14.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Manzanilla Rollo",
     "precio": 13.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Berros Rollo",
-    "precio": 11.9,
     "unidad": "un"
   },
   {
@@ -1099,12 +1057,6 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Espinaca EarthBound Baby Organica 284g",
-    "precio": 159.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Arugula EarthBound Organica 284g",
     "precio": 159.9,
     "unidad": "un"
@@ -1113,18 +1065,6 @@
     "tienda": "Chedraui",
     "nombre": "Aguacate Hass Extra Malla 3 Piezas",
     "precio": 91.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Mini Chile Morrón Orgánico 350g",
-    "precio": 59.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Mezcla de Berries 227g",
-    "precio": 129.0,
     "unidad": "un"
   },
   {
@@ -1159,18 +1099,6 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Zanahoria Campo Vivo Orgánica Bolsa 450g",
-    "precio": 37.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Papa Cambray Campo Vivo Orgánica 1kg",
-    "precio": 41.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Cebolla Blanca Campo Vivo Orgánica 700g",
     "precio": 59.9,
     "unidad": "un"
@@ -1195,20 +1123,8 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Laurel por Pieza",
-    "precio": 24.5,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Lechuga Eva Trio Viva 1 Pieza",
     "precio": 47.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Arugula Baby Daily 120g",
-    "precio": 64.5,
     "unidad": "un"
   },
   {
@@ -1231,14 +1147,14 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Hoja de Plátano Pieza",
-    "precio": 41.5,
+    "nombre": "Huazontle Rollo",
+    "precio": 20.5,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Huazontle Rollo",
-    "precio": 20.5,
+    "nombre": "Naranja en Arpilla 5kg",
+    "precio": 189.5,
     "unidad": "un"
   },
   {
@@ -1310,13 +1226,13 @@
   {
     "tienda": "Chedraui",
     "nombre": "Tomillo Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Epazote Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -1381,44 +1297,38 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Higo Mr Lucky 454 g",
-    "precio": 88.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Yerbabuena Fresca Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Té de Limón fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Perejil Fresco Tiempo de Cosecha 50g",
-    "precio": 42.0,
+    "precio": 33.6,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Orégano Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Germen de Soya Germimax 250g",
-    "precio": 35.9,
+    "nombre": "Perejil Fresco Tiempo de Cosecha 50g",
+    "precio": 33.6,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Málaga Pieza",
-    "precio": 54.5,
+    "nombre": "Orégano Fresco Tiempo de Cosecha 50g",
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -1431,18 +1341,6 @@
     "tienda": "Chedraui",
     "nombre": "Garbanzo Fresco por Pieza",
     "precio": 24.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Vaina de Pájaro Rollo",
-    "precio": 11.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Germinado Cultivos Naturales San Francisco Alfalfa con Brócoli 200g",
-    "precio": 45.0,
     "unidad": "un"
   },
   {
@@ -1465,26 +1363,20 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Tomate Mr Lucky Orgánico 454 g",
-    "precio": 74.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Bouquet Hierbas Finas Frescas Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Salvia Fresca Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
     "nombre": "Hinojo Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -1538,7 +1430,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Bouquet Garni Frescas Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -1549,14 +1441,8 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Hongo Eryngii Monteblanco 160g",
-    "precio": 62.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Arugula Daily Baby Orgánica 120g",
-    "precio": 61.2,
+    "nombre": "Tomate Golden Berry Clamshell 170g",
+    "precio": 89.9,
     "unidad": "un"
   },
   {
@@ -1568,19 +1454,13 @@
   {
     "tienda": "Chedraui",
     "nombre": "Alfalfa Fresca Tiempo de Cosecha 50g",
-    "precio": 39.0,
+    "precio": 31.2,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Chile Habanero por Kg",
-    "precio": 123.5,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Papa Cambray por kg",
-    "precio": 50.5,
+    "nombre": "Guayaba por Kg",
+    "precio": 17.5,
     "unidad": "kg"
   },
   {
@@ -1597,12 +1477,6 @@
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Toronja por Kg",
-    "precio": 7.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
     "nombre": "Fresa Domo 454g",
     "precio": 78.0,
     "unidad": "un"
@@ -1611,12 +1485,6 @@
     "tienda": "Chedraui",
     "nombre": "Chile Habanero Naranja por kg",
     "precio": 171.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Jitomate Beef Gourmet Bola Kg",
-    "precio": 30.0,
     "unidad": "kg"
   },
   {
@@ -1645,14 +1513,20 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Epazote Rollo",
+    "precio": 10.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Frambuesa Domo 170g",
     "precio": 48.0,
     "unidad": "un"
   },
   {
     "tienda": "Chedraui",
-    "nombre": "Zarzamora por Pieza",
-    "precio": 48.5,
+    "nombre": "Rábano Cambray Manojo",
+    "precio": 12.5,
     "unidad": "un"
   },
   {
@@ -1681,6 +1555,18 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Chile Güero por Kg",
+    "precio": 56.5,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Granada Roja por kg",
+    "precio": 69.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Romerito kg",
     "precio": 23.9,
     "unidad": "kg"
@@ -1696,6 +1582,24 @@
     "nombre": "Pera Asiática por Kg",
     "precio": 78.5,
     "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Cebollín por Pieza",
+    "precio": 9.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Albahaca Rollo",
+    "precio": 12.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Hierba Buena Rollo",
+    "precio": 10.5,
+    "unidad": "un"
   },
   {
     "tienda": "Chedraui",
@@ -1741,6 +1645,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Ajo Campo Vivo Orgánico 1 Pieza",
+    "precio": 43.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Betabel Cambray con Rabo",
     "precio": 15.5,
     "unidad": "kg"
@@ -1761,12 +1671,6 @@
     "tienda": "Chedraui",
     "nombre": "Calabaza Castilla por kg",
     "precio": 14.9,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Chícharo por kg",
-    "precio": 58.5,
     "unidad": "kg"
   },
   {
@@ -1803,6 +1707,12 @@
     "tienda": "Chedraui",
     "nombre": "Manzana Puré Harvest Golden 600g",
     "precio": 40.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Floretes de Coliflor Mr. Lucky 454g",
+    "precio": 33.5,
     "unidad": "un"
   },
   {
@@ -1849,8 +1759,20 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Hierbas de Olor por Pieza",
+    "precio": 8.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Perejil Chino Rollo",
     "precio": 14.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Berros Rollo",
+    "precio": 12.0,
     "unidad": "un"
   },
   {
@@ -1897,6 +1819,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Laurel por Pieza",
+    "precio": 24.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Seta kg",
     "precio": 79.9,
     "unidad": "kg"
@@ -1927,6 +1855,12 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Hoja de Plátano Pieza",
+    "precio": 41.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Té de Limón Manojo por Pieza",
     "precio": 15.0,
     "unidad": "un"
@@ -1935,12 +1869,6 @@
     "tienda": "Chedraui",
     "nombre": "Coco por Pieza",
     "precio": 42.0,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Naranja en Arpilla 5kg",
-    "precio": 165.0,
     "unidad": "un"
   },
   {
@@ -2054,7 +1982,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Cilantro Fresco Tiempo de Cosecha 50g",
-    "precio": 42.0,
+    "precio": 33.6,
     "unidad": "un"
   },
   {
@@ -2062,6 +1990,18 @@
     "nombre": "Pepinillo Pinkle kg",
     "precio": 68.5,
     "unidad": "kg"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Germen de Soya Germimax 250g",
+    "precio": 36.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Málaga Pieza",
+    "precio": 54.5,
+    "unidad": "un"
   },
   {
     "tienda": "Chedraui",
@@ -2077,8 +2017,20 @@
   },
   {
     "tienda": "Chedraui",
+    "nombre": "Vaina de Pájaro Rollo",
+    "precio": 12.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
     "nombre": "Nopal Flor Azteca en Tira en Escabeche 1kg",
     "precio": 50.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "Chedraui",
+    "nombre": "Champiñón Baby Bella Relleno Monteblanco 250g",
+    "precio": 60.0,
     "unidad": "un"
   },
   {
@@ -2108,7 +2060,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Ruda Fresca Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -2258,7 +2210,7 @@
   {
     "tienda": "Chedraui",
     "nombre": "Bouquet Provence Fresco Tiempo de Cosecha 50g",
-    "precio": 43.5,
+    "precio": 34.8,
     "unidad": "un"
   },
   {
@@ -2289,12 +2241,6 @@
     "tienda": "Chedraui",
     "nombre": "Domo Melón Fresa Pieza",
     "precio": 35.9,
-    "unidad": "un"
-  },
-  {
-    "tienda": "Chedraui",
-    "nombre": "Tomate Golden Berry Clamshell 170g",
-    "precio": 90.0,
     "unidad": "un"
   },
   {

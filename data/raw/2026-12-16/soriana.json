@@ -67,6 +67,12 @@
   },
   {
     "tienda": "Soriana",
+    "nombre": "Papaya Kg",
+    "precio": 35.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
     "nombre": "Aguacate Hass Malla pza",
     "precio": 39.9,
     "unidad": "pza"
@@ -75,12 +81,6 @@
     "tienda": "Soriana",
     "nombre": "Aguacate Hass Jumbo Kg",
     "precio": 29.8,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Soriana",
-    "nombre": "Papaya Kg",
-    "precio": 35.8,
     "unidad": "kg"
   },
   {
@@ -127,14 +127,14 @@
   },
   {
     "tienda": "Soriana",
-    "nombre": "Kiwi Kg",
-    "precio": 129.0,
+    "nombre": "Manzana Granny Smith Kg",
+    "precio": 54.8,
     "unidad": "kg"
   },
   {
     "tienda": "Soriana",
-    "nombre": "Manzana Granny Smith Kg",
-    "precio": 54.8,
+    "nombre": "Kiwi Kg",
+    "precio": 129.0,
     "unidad": "kg"
   },
   {
@@ -193,15 +193,15 @@
   },
   {
     "tienda": "Soriana",
-    "nombre": "Cebolla Amarilla Kg",
-    "precio": 38.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "Soriana",
     "nombre": "Lechuga Romana 1 pza",
     "precio": 14.8,
     "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Amarilla Kg",
+    "precio": 38.0,
+    "unidad": "kg"
   },
   {
     "tienda": "Soriana",
@@ -217,14 +217,14 @@
   },
   {
     "tienda": "Soriana",
-    "nombre": "Ajo granel kg",
-    "precio": 169.0,
+    "nombre": "Chile Poblano Kg",
+    "precio": 72.8,
     "unidad": "kg"
   },
   {
     "tienda": "Soriana",
-    "nombre": "Chile Poblano Kg",
-    "precio": 72.8,
+    "nombre": "Ajo granel kg",
+    "precio": 169.0,
     "unidad": "kg"
   },
   {
@@ -241,8 +241,8 @@
   },
   {
     "tienda": "Soriana",
-    "nombre": "Camote Amarillo Kg",
-    "precio": 69.0,
+    "nombre": "Col Blanca Kg",
+    "precio": 26.9,
     "unidad": "kg"
   },
   {

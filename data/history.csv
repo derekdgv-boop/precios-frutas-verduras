@@ -15704,10 +15704,10 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,alcachofa,HEB,105.0,Nutribits Alcachofa Microondas 2 pz,un
 2026-12-16,alfalfa,Chedraui,13.9,Alfalfa Fresca Kg,un
 2026-12-16,alfalfa,HEB,18.5,Alfalfa Manojo 1 pz,un
-2026-12-16,apio,Chedraui,24.5,Apio por kg,kg
+2026-12-16,apio,Chedraui,14.9,Apio por kg,kg
 2026-12-16,apio,HEB,41.9,Apio,kg
 2026-12-16,apio,Central,12.0,Apio · Zacatecas,kg
-2026-12-16,arugula,Chedraui,61.2,Arugula Daily Baby Orgánica 120g,un
+2026-12-16,arugula,Chedraui,86.0,Espinaca Mr Lucky Arugula 200g,un
 2026-12-16,arugula,HEB,41.9,HEB Arugula Empacada 50 g,un
 2026-12-16,berenjena,Chedraui,64.9,Berenjena por Kg,kg
 2026-12-16,berenjena,HEB,94.0,Berenjena,kg
@@ -15719,12 +15719,11 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,brocoli,HEB,68.0,Mr Lucky Brócoli Coronas 1 kg,kg
 2026-12-16,brocoli,Soriana,68.0,Brócoli Kg,kg
 2026-12-16,brocoli,Central,12.0,Brócoli · Aguascalientes,kg
-2026-12-16,calabaza_italiana,Chedraui,39.0,Calabaza Italiana por Kg,kg
+2026-12-16,calabaza_italiana,Chedraui,42.0,Calabaza Italiana por Kg,kg
 2026-12-16,calabaza_italiana,Soriana,41.9,Calabaza Italiana Criolla Kg,kg
 2026-12-16,calabaza_italiana,Central,30.0,Calabaza Italiana · Jalisco,kg
 2026-12-16,camote,Chedraui,44.5,Camote Amarillo por kg,kg
 2026-12-16,camote,HEB,52.0,Camote Garnet,kg
-2026-12-16,camote,Soriana,69.0,Camote Amarillo Kg,kg
 2026-12-16,cana_azucar,Chedraui,26.0,Caña por Kg,kg
 2026-12-16,cana_azucar,HEB,31.0,Caña de Azucar,kg
 2026-12-16,cana_azucar,Central,12.5,Caña · Veracruz,pza
@@ -15736,7 +15735,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,cebolla_cambray,HEB,18.5,Cebolla Cambray,un
 2026-12-16,cebolla_morada,Chedraui,59.0,Cebolla Morada por kg,kg
 2026-12-16,cebolla_morada,HEB,72.0,Cebolla Morada Limpia,kg
-2026-12-16,cebollin,Chedraui,13.9,Cebollín por Pieza,un
+2026-12-16,cebollin,Chedraui,9.5,Cebollín por Pieza,un
 2026-12-16,cebollin,HEB,26.0,Cebollin 1 pz,un
 2026-12-16,cereza,Chedraui,195.0,Cereza Jumbo 454 gr,un
 2026-12-16,cereza,HEB,366.0,HEB Cereza Importada,kg
@@ -15746,7 +15745,6 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,chayote,HEB,26.0,Chayote con Espinas,kg
 2026-12-16,chayote,Soriana,24.8,Chayote sin Espinas Kg,kg
 2026-12-16,chayote,Central,14.0,Chayote · Veracruz,kg
-2026-12-16,chicharo,Chedraui,58.5,Chícharo por kg,kg
 2026-12-16,chicharo,HEB,121.0,Chicharo en Vaina,kg
 2026-12-16,chicharo,Central,55.0,Chícharo · Morelos,kg
 2026-12-16,chile_caribe,HEB,79.0,Chile Caribe,kg
@@ -15756,10 +15754,10 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,chile_arbol,Central,125.0,Chile de Árbol seco · Importación,kg
 2026-12-16,chile_guajillo,HEB,49.0,Tajin Tajin Chile Guajillo 75 g,un
 2026-12-16,chile_guajillo,Central,140.0,Chile Guajillo · Aguascalientes,kg
-2026-12-16,chile_guero,Chedraui,87.5,Chile Güero por Kg,kg
+2026-12-16,chile_guero,Chedraui,56.5,Chile Güero por Kg,kg
 2026-12-16,chile_guero,HEB,105.0,Chile Hungaro,kg
 2026-12-16,chile_guero,Central,35.0,Chile Húngaro · Sinaloa,kg
-2026-12-16,chile_habanero,Chedraui,123.5,Chile Habanero por Kg,kg
+2026-12-16,chile_habanero,Chedraui,171.0,Chile Habanero Naranja por kg,kg
 2026-12-16,chile_habanero,HEB,156.0,Chile Habanero Naranja,kg
 2026-12-16,chile_jalapeno,Chedraui,10.0,Chile Jalapeño por Kg,kg
 2026-12-16,chile_jalapeno,HEB,58.0,Chile Jalapeño Rojo,kg
@@ -15773,7 +15771,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,chile_pasilla,Central,140.0,Chile Pasilla · Aguascalientes,kg
 2026-12-16,chile_ancho,HEB,47.0,HEB Chile Ancho 100 g,un
 2026-12-16,chile_ancho,Central,140.0,Chile ancho · Zacatecas,kg
-2026-12-16,chile_serrano,Chedraui,79.0,Chile Serrano por Kg,kg
+2026-12-16,chile_serrano,Chedraui,49.9,Chile Serrano por Kg,kg
 2026-12-16,chile_serrano,HEB,52.0,Chile Serrano Rojo,kg
 2026-12-16,chile_serrano,Soriana,79.9,Chile Serrano Kg,kg
 2026-12-16,chile_serrano,Central,28.0,Chile Serrano · Sinaloa,kg
@@ -15786,8 +15784,9 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,ciruela_roja,Chedraui,63.5,Ciruela con Hueso por kg,kg
 2026-12-16,ciruela_roja,HEB,114.0,Ciruela Negra Importada 1 Kg,kg
 2026-12-16,col_blanca,Chedraui,16.5,Col Blanca por kg,kg
+2026-12-16,col_blanca,Soriana,26.9,Col Blanca Kg,kg
 2026-12-16,col_blanca,Central,10.0,Col Blanca mediana · Aguascalientes,kg
-2026-12-16,coliflor,Chedraui,33.5,Floretes de Coliflor Mr. Lucky 454g,un
+2026-12-16,coliflor,Chedraui,24.9,Coliflor Pre Enfriada Pieza,un
 2026-12-16,coliflor,HEB,42.95,HEB Coliflor Blanca,un
 2026-12-16,coliflor,Central,15.0,Coliflor mediana · Aguascalientes,pza
 2026-12-16,durazno_rojo,Chedraui,91.5,Durazno Rojo por Kg,kg
@@ -15797,7 +15796,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,elote,Chedraui,56.0,Grano de Elote por kg,kg
 2026-12-16,elote,HEB,14.0,Elote Blanco,un
 2026-12-16,elote,Central,7.0,Elote · Aguascalientes,pza
-2026-12-16,epazote,Chedraui,15.9,Epazote Rollo,un
+2026-12-16,epazote,Chedraui,10.0,Epazote Rollo,un
 2026-12-16,epazote,HEB,20.9,Epazote Verde 1 pz,un
 2026-12-16,esparrago,Chedraui,149.0,Esparrago Verde 454g,un
 2026-12-16,esparrago,HEB,94.0,Esparrago,un
@@ -15812,7 +15811,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,germen_soya,Chedraui,64.9,Germen de Soya por kg,kg
 2026-12-16,guanabana,Chedraui,89.5,Guanábana por Kg,kg
 2026-12-16,guanabana,HEB,81.0,Guanábana Grande,kg
-2026-12-16,guayaba,Chedraui,56.0,Guayaba por Kg,kg
+2026-12-16,guayaba,Chedraui,17.5,Guayaba por Kg,kg
 2026-12-16,guayaba,HEB,66.0,Guayaba Suprema 1 kg,kg
 2026-12-16,guayaba,Central,15.0,Guayaba · Aguascalientes,kg
 2026-12-16,hierbabuena,HEB,31.0,Hierbabuena en Manojo 1 pz,un
@@ -15826,7 +15825,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,jitomate_saladet,Chedraui,59.9,Tomate Saladet por kg,kg
 2026-12-16,jitomate_saladet,Soriana,79.9,Jitomate Huaje Saladette Kg,kg
 2026-12-16,jitomate_saladet,Central,56.25,Jitomate saladette · Sinaloa,kg
-2026-12-16,jitomate_bola,Chedraui,30.0,Jitomate Beef Gourmet Bola Kg,kg
+2026-12-16,jitomate_bola,Chedraui,89.9,Tomate Bola por kg,kg
 2026-12-16,jitomate_bola,HEB,105.0,Tomate Bola Supremo 1 kg,kg
 2026-12-16,jitomate_bola,Soriana,87.9,Jitomate Bola Kg,kg
 2026-12-16,jitomate_bola,Central,71.43,Jitomate bola · Sinaloa,kg
@@ -15838,7 +15837,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,lechuga_orejona,Chedraui,24.9,Lechuga Larga Pieza,un
 2026-12-16,lechuga_orejona,HEB,26.0,Lechuga Orejona,un
 2026-12-16,lechuga_orejona,Central,10.0,Lechuga Orejona sin clasificación · Aguascalientes,pza
-2026-12-16,lechuga_romana,Chedraui,19.9,Lechuga Romana Pieza,un
+2026-12-16,lechuga_romana,Chedraui,9.9,Lechuga Romana Pieza,un
 2026-12-16,lechuga_romana,HEB,19.95,Lechuga Romana 1 pz,un
 2026-12-16,lechuga_romana,Soriana,14.8,Lechuga Romana 1 pza,pza
 2026-12-16,lechuga_romana,Central,8.0,Lechuga Romana sin clasificación · Aguascalientes,pza
@@ -15848,10 +15847,10 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,limon,HEB,38.0,Limón sin Semilla,kg
 2026-12-16,limon,Soriana,34.5,Limón con semilla Kg,kg
 2026-12-16,limon,Central,18.67,Limón c/semilla # 5 · Michoacán,kg
-2026-12-16,mamey,Chedraui,45.9,Mamey por Kg,kg
+2026-12-16,mamey,Chedraui,66.9,Mamey por Kg,kg
 2026-12-16,mamey,HEB,73.0,Mamey Gde,kg
-2026-12-16,mandarina,Chedraui,66.5,Mandarina por Kg,kg
-2026-12-16,mandarina,HEB,62.9,Mandarina Dancy,kg
+2026-12-16,mandarina,Chedraui,55.0,Mandarina por Kg,kg
+2026-12-16,mandarina,HEB,49.95,Mandarina Dancy,kg
 2026-12-16,mandarina,Soriana,78.9,Mandarina Kg,kg
 2026-12-16,mandarina,Central,25.0,Mandarina · Tamaulipas,kg
 2026-12-16,mango_ataulfo,HEB,114.0,Mango Ataulfo Supremo,kg
@@ -15887,7 +15886,7 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,papa_blanca,HEB,46.0,Papa Blanca Chica,kg
 2026-12-16,papa_blanca,Soriana,46.8,Papa blanca Kg,kg
 2026-12-16,papa_blanca,Central,25.0,Papa Blanca Alpha · México,kg
-2026-12-16,papa_cambray,Chedraui,50.5,Papa Cambray por kg,kg
+2026-12-16,papa_cambray,Chedraui,49.0,Papa Cambray por kg,kg
 2026-12-16,papaya,Chedraui,29.5,Papaya Maradol por kg,kg
 2026-12-16,papaya,HEB,45.0,Papaya Maradol,kg
 2026-12-16,papaya,Soriana,35.8,Papaya Kg,kg
@@ -15921,10 +15920,10 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,platano_chiapas,Central,12.0,Plátano Tabasco · Tabasco,kg
 2026-12-16,platano_macho,Chedraui,32.5,Plátano Macho por Kg,kg
 2026-12-16,platano_macho,HEB,37.0,Plátano Macho Grande,kg
-2026-12-16,rabano,Chedraui,17.9,Rábano Cambray Manojo,un
+2026-12-16,rabano,Chedraui,12.5,Rábano Cambray Manojo,un
 2026-12-16,rabano,HEB,83.9,Rabano Negro,kg
 2026-12-16,repollo,HEB,31.0,Repollo Verde,kg
-2026-12-16,sandia,Chedraui,15.0,Sandia Blanca Rayada por Kg,kg
+2026-12-16,sandia,Chedraui,16.9,Sandia Blanca Rayada por Kg,kg
 2026-12-16,sandia,HEB,26.0,Sandía Roja sin Semilla,kg
 2026-12-16,sandia,Central,13.0,Sandía Sangría · Guerrero,kg
 2026-12-16,te_limon,Chedraui,15.0,Té de Limón Manojo por Pieza,un
@@ -15935,15 +15934,15 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,tomate_verde,Chedraui,69.9,Tomate Verde por kg,kg
 2026-12-16,tomate_verde,Soriana,58.9,Tomatillo Verde sin Cascara Kg,kg
 2026-12-16,tomate_verde,Central,15.0,Tomate Verde · Sinaloa,kg
-2026-12-16,tomillo,Chedraui,43.5,Tomillo Fresco Tiempo de Cosecha 50g,un
+2026-12-16,tomillo,Chedraui,34.8,Tomillo Fresco Tiempo de Cosecha 50g,un
 2026-12-16,tomillo,HEB,28.0,Tomillo 1 pz,un
-2026-12-16,toronja,Chedraui,7.0,Toronja por Kg,kg
+2026-12-16,toronja,Chedraui,19.5,Toronja por Kg,kg
 2026-12-16,toronja,HEB,31.0,Toronja Sangría,kg
 2026-12-16,toronja,Central,15.0,Toronja Roja · Tamaulipas,kg
 2026-12-16,tuna,Chedraui,29.9,Tuna Roja por Kg,kg
 2026-12-16,tuna,HEB,41.9,Tuna Roja,kg
 2026-12-16,tuna,Central,21.0,Tuna Blanca · Zacatecas,kg
-2026-12-16,uva_blanca,HEB,156.0,HEB Uvas Blancas Supremas sin Semilla,kg
+2026-12-16,uva_blanca,HEB,167.0,HEB Uvas Blancas Supremas sin Semilla,kg
 2026-12-16,uva_blanca,Soriana,129.9,Uva Blanca sin Semilla Kg,kg
 2026-12-16,uva_globo,Chedraui,48.0,Uva Globo Emperador por kg,kg
 2026-12-16,uva_globo,HEB,146.0,Uva Globo Roja,kg
@@ -15960,5 +15959,5 @@ fecha,producto,tienda,precio,nombre_original,unidad
 2026-12-16,zanahoria,HEB,16.0,Zanahoria,kg
 2026-12-16,zanahoria,Soriana,13.8,Zanahoria Kg,kg
 2026-12-16,zanahoria,Central,3.5,Zanahoria polvo · Zacatecas,kg
-2026-12-16,zarzamora,Chedraui,48.5,Zarzamora por Pieza,un
+2026-12-16,zarzamora,Chedraui,42.9,Zarzamora por Pieza,un
 2026-12-16,zarzamora,HEB,62.9,HEB Zarzamora 170 g,un

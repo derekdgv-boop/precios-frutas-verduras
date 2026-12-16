@@ -115,6 +115,12 @@
   },
   {
     "tienda": "HEB",
+    "nombre": "Romerito",
+    "precio": 31.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
     "nombre": "HEB Lechuga Italiana Hidropónica",
     "precio": 47.0,
     "unidad": "un"
@@ -253,12 +259,6 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Ciruela Negra Importada 1 Kg",
-    "precio": 114.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Pera Comice Imp 1 Kg",
     "precio": 94.0,
     "unidad": "kg"
@@ -295,12 +295,6 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Calabaza Brujita 1 kg",
-    "precio": 73.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Apio",
     "precio": 41.9,
     "unidad": "kg"
@@ -325,12 +319,6 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Calabaza Fantasía",
-    "precio": 73.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
     "nombre": "Pera Seckel",
     "precio": 94.0,
     "unidad": "kg"
@@ -340,12 +328,6 @@
     "nombre": "Nutribits Alcachofa Microondas 2 pz",
     "precio": 105.0,
     "unidad": "un"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Calabaza Halloween",
-    "precio": 62.9,
-    "unidad": "kg"
   },
   {
     "tienda": "HEB",
@@ -454,12 +436,6 @@
     "nombre": "Alcachofa Suprema 1 Pz",
     "precio": 105.0,
     "unidad": "un"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Calabaza Spaghetti",
-    "precio": 79.0,
-    "unidad": "kg"
   },
   {
     "tienda": "HEB",
@@ -836,7 +812,7 @@
   {
     "tienda": "HEB",
     "nombre": "HEB Uvas Blancas Supremas sin Semilla",
-    "precio": 156.0,
+    "precio": 167.0,
     "unidad": "kg"
   },
   {
@@ -1149,6 +1125,12 @@
     "tienda": "HEB",
     "nombre": "Toronja en Malla 2.5 Kg",
     "precio": 83.9,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Seasons Select Naranja Malla 5 kg",
+    "precio": 188.0,
     "unidad": "un"
   },
   {
@@ -1688,7 +1670,7 @@
   {
     "tienda": "HEB",
     "nombre": "Mandarina Dancy",
-    "precio": 62.9,
+    "precio": 49.95,
     "unidad": "kg"
   },
   {
@@ -1909,21 +1891,9 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Calabaza Kabocha 1 Kg",
-    "precio": 79.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Calabaza Butternut 1 kg",
-    "precio": 79.0,
-    "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Calabaza Acorn 1 Kg",
-    "precio": 79.0,
-    "unidad": "kg"
+    "nombre": "Blueberry Jumbo 278 Gr",
+    "precio": 125.0,
+    "unidad": "un"
   },
   {
     "tienda": "HEB",
@@ -2119,9 +2089,9 @@
   },
   {
     "tienda": "HEB",
-    "nombre": "Lechuga Hidroponica Mini Romaine 2pz 1 Pz",
-    "precio": 52.0,
-    "unidad": "un"
+    "nombre": "Ciruela Negra Importada 1 Kg",
+    "precio": 114.0,
+    "unidad": "kg"
   },
   {
     "tienda": "HEB",
@@ -2140,12 +2110,6 @@
     "nombre": "HEB Papa Russet 1 kg",
     "precio": 39.0,
     "unidad": "kg"
-  },
-  {
-    "tienda": "HEB",
-    "nombre": "Blueberry Jumbo 278 Gr",
-    "precio": 125.0,
-    "unidad": "un"
   },
   {
     "tienda": "HEB",
