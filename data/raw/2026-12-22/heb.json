@@ -1,0 +1,170 @@
+[
+  {
+    "tienda": "HEB",
+    "nombre": "Plátano",
+    "precio": 19.95,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Manzana Golden en Bolsa",
+    "precio": 31.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Naranja Suprema",
+    "precio": 26.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Pepino",
+    "precio": 20.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Lechuga Romana 1 pz",
+    "precio": 19.95,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Papa Blanca",
+    "precio": 60.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Papa Blanca Chica",
+    "precio": 46.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Tomate Bola Supremo 1 kg",
+    "precio": 105.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Chayote sin Espinas",
+    "precio": 41.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Papaya Maradol",
+    "precio": 45.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Chile Serrano",
+    "precio": 73.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Manzana Ambrosia",
+    "precio": 77.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Pera Ya",
+    "precio": 54.95,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Ajo Pelado Mr Lucky 170 g",
+    "precio": 58.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Elote Amarillo Mp 1 Pz",
+    "precio": 89.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Manzana Rockit 907 g",
+    "precio": 87.5,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "HEB Fresh Pepino Cortado 250 g",
+    "precio": 37.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "HEB Fresh Pepino Cortado 500 g",
+    "precio": 58.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Melon Picasso 1 Kg",
+    "precio": 52.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Lechuga Gourmet Hidropónica  1 Cmt",
+    "precio": 49.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Lechuga Francesa Hidropónica  1 Cmt",
+    "precio": 47.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Romerito",
+    "precio": 31.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "HEB Lechuga Italiana Hidropónica",
+    "precio": 47.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "HEB Elote Dulce Pack de 4 pz",
+    "precio": 99.95,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Lechuga Hidroponica Mini Romaine 2pz 1 Pz",
+    "precio": 52.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Blueberries Clam 311 g",
+    "precio": 125.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "Tomate Cherry 284 g",
+    "precio": 58.0,
+    "unidad": "un"
+  },
+  {
+    "tienda": "HEB",
+    "nombre": "HEB Pera D Anjou en Bolsa 1.36 1.36 g",
+    "precio": 69.95,
+    "unidad": "un"
+  }
+]
