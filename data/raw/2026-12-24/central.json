@@ -1,0 +1,612 @@
+[
+  {
+    "tienda": "Central",
+    "nombre": "Aguacate Hass · Michoacán",
+    "precio": 33.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 31.0,
+    "max": 35.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Fresa · Guanajuato",
+    "precio": 50.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 48.0,
+    "max": 52.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Limón c/semilla # 5 · Colima",
+    "precio": 23.68,
+    "unidad": "kg",
+    "presentacion": "Caja de 19 kg.",
+    "min": 23.58,
+    "max": 23.79,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Limón c/semilla # 5 · Michoacán",
+    "precio": 18.67,
+    "unidad": "kg",
+    "presentacion": "Arpilla de 15 kg.",
+    "min": 18.53,
+    "max": 18.8,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Manzana Golden Delicious · Importación",
+    "precio": 55.56,
+    "unidad": "kg",
+    "presentacion": "Caja de 18 kg.",
+    "min": 55.44,
+    "max": 55.67,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Manzana Roja Red Delicious · Importación",
+    "precio": 50.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 18 kg.",
+    "min": 49.89,
+    "max": 50.11,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Naranja March chica · Nuevo León",
+    "precio": 12.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 10.0,
+    "max": 14.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Papaya Maradol · Michoacán",
+    "precio": 15.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 13.0,
+    "max": 17.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Piña mediana · Oaxaca",
+    "precio": 15.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 13.0,
+    "max": 17.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Plátano Tabasco · Tabasco",
+    "precio": 12.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 10.0,
+    "max": 14.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Toronja Roja · Tamaulipas",
+    "precio": 15.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 13.0,
+    "max": 17.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Caña · Veracruz",
+    "precio": 12.5,
+    "unidad": "pza",
+    "presentacion": "Rollo de 20 pzas.",
+    "min": 12.4,
+    "max": 12.6,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Coco · Colima",
+    "precio": 31.0,
+    "unidad": "pza",
+    "presentacion": "Pieza",
+    "min": 29.0,
+    "max": 33.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Guayaba · Aguascalientes",
+    "precio": 15.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 10 kg.",
+    "min": 14.8,
+    "max": 15.2,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Mandarina · Tamaulipas",
+    "precio": 25.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 23.0,
+    "max": 27.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Tuna Blanca · Zacatecas",
+    "precio": 21.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 15 kg.",
+    "min": 20.87,
+    "max": 21.13,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Uva Globo · Importación",
+    "precio": 75.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 8 kg.",
+    "min": 74.75,
+    "max": 75.25,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Ajo Blanco · Aguascalientes",
+    "precio": 100.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 98.0,
+    "max": 102.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Ajo Morado · Importación",
+    "precio": 95.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 93.0,
+    "max": 97.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Apio · Zacatecas",
+    "precio": 12.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 25 kg.",
+    "min": 11.92,
+    "max": 12.2,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Berenjena · Sinaloa",
+    "precio": 18.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 10 kg.",
+    "min": 17.8,
+    "max": 18.2,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Brócoli · Aguascalientes",
+    "precio": 12.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 10.0,
+    "max": 14.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Cacahuate · Importación",
+    "precio": 52.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 50.0,
+    "max": 54.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Cacahuate · Sinaloa",
+    "precio": 37.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 35.0,
+    "max": 39.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Calabaza Italiana · Jalisco",
+    "precio": 30.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 15 kg.",
+    "min": 29.87,
+    "max": 30.13,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Cebolla Blanca Bola grande · Zacatecas",
+    "precio": 12.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 10.0,
+    "max": 14.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Col Blanca mediana · Aguascalientes",
+    "precio": 10.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 8.0,
+    "max": 12.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Coliflor mediana · Aguascalientes",
+    "precio": 15.0,
+    "unidad": "pza",
+    "presentacion": "Pieza",
+    "min": 13.0,
+    "max": 17.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chayote · Veracruz",
+    "precio": 14.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 20 kg.",
+    "min": 13.9,
+    "max": 14.1,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chícharo · Morelos",
+    "precio": 55.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 53.0,
+    "max": 57.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Anaheim · Sinaloa",
+    "precio": 35.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 33.0,
+    "max": 37.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Caloro · Sinaloa",
+    "precio": 28.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 26.0,
+    "max": 30.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Chilaca · Sinaloa",
+    "precio": 26.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 24.0,
+    "max": 28.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Húngaro · Sinaloa",
+    "precio": 35.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 33.0,
+    "max": 37.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Jalapeño · Sinaloa",
+    "precio": 26.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 24.0,
+    "max": 28.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Pimiento Verde Morrón · Sinaloa",
+    "precio": 48.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 46.0,
+    "max": 50.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Poblano · Sinaloa",
+    "precio": 45.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 43.0,
+    "max": 47.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Serrano · Sinaloa",
+    "precio": 28.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 26.0,
+    "max": 30.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Ejote · Jalisco",
+    "precio": 35.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 33.0,
+    "max": 37.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Elote · Aguascalientes",
+    "precio": 7.0,
+    "unidad": "pza",
+    "presentacion": "Pieza",
+    "min": 5.0,
+    "max": 9.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Jícama · Guanajuato",
+    "precio": 16.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 14.0,
+    "max": 18.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Lechuga Orejona sin clasificación · Aguascalientes",
+    "precio": 10.0,
+    "unidad": "pza",
+    "presentacion": "Pieza",
+    "min": 8.0,
+    "max": 12.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Lechuga Romana sin clasificación · Aguascalientes",
+    "precio": 8.0,
+    "unidad": "pza",
+    "presentacion": "Pieza",
+    "min": 6.0,
+    "max": 10.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Melón Chino Cantaloupe sin clasificación · Guerrero",
+    "precio": 17.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 15.0,
+    "max": 19.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Nopal grande · Baja California",
+    "precio": 16.0,
+    "unidad": "kg",
+    "presentacion": "Caja de 25 kg.",
+    "min": 15.92,
+    "max": 16.08,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Papa Blanca Alpha · México",
+    "precio": 25.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 23.0,
+    "max": 27.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Pepino · Sinaloa",
+    "precio": 12.17,
+    "unidad": "kg",
+    "presentacion": "Caja de 23 kg.",
+    "min": 12.09,
+    "max": 12.26,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Sandía Sangría · Guerrero",
+    "precio": 13.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 11.0,
+    "max": 15.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Jitomate bola · Sinaloa",
+    "precio": 76.92,
+    "unidad": "kg",
+    "presentacion": "Caja de 13 kg.",
+    "min": 76.77,
+    "max": 77.08,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Jitomate saladette · Sinaloa",
+    "precio": 73.08,
+    "unidad": "kg",
+    "presentacion": "Caja de 13 kg.",
+    "min": 72.92,
+    "max": 73.23,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Jitomate saladette · Sinaloa",
+    "precio": 56.25,
+    "unidad": "kg",
+    "presentacion": "Caja de 32 kg.",
+    "min": 56.19,
+    "max": 56.31,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Tomate Verde · Sinaloa",
+    "precio": 15.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 13.0,
+    "max": 17.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Zanahoria leña · Zacatecas",
+    "precio": 5.26,
+    "unidad": "kg",
+    "presentacion": "Arpilla de 19 kg.",
+    "min": 5.16,
+    "max": 5.37,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Zanahoria mediana · Zacatecas",
+    "precio": 6.32,
+    "unidad": "kg",
+    "presentacion": "Arpilla de 19 kg.",
+    "min": 6.21,
+    "max": 6.42,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Zanahoria polvo · Zacatecas",
+    "precio": 3.5,
+    "unidad": "kg",
+    "presentacion": "Arpilla de 20 kg.",
+    "min": 3.4,
+    "max": 3.6,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile ancho · Zacatecas",
+    "precio": 140.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 138.0,
+    "max": 142.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile de Árbol seco · Importación",
+    "precio": 125.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 123.0,
+    "max": 127.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile de Árbol seco · Zacatecas",
+    "precio": 180.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 178.0,
+    "max": 182.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Guajillo · Aguascalientes",
+    "precio": 140.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 138.0,
+    "max": 142.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Pasilla · Aguascalientes",
+    "precio": 140.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 138.0,
+    "max": 142.0,
+    "fecha": "2026-12-24"
+  },
+  {
+    "tienda": "Central",
+    "nombre": "Chile Puya seco · Aguascalientes",
+    "precio": 135.0,
+    "unidad": "kg",
+    "presentacion": "Kilogramo",
+    "min": 133.0,
+    "max": 137.0,
+    "fecha": "2026-12-24"
+  }
+]
