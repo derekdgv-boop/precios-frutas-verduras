@@ -1,0 +1,266 @@
+[
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Blanca sin Semilla Kg",
+    "precio": 96.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Red Delicious Kg",
+    "precio": 45.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Golden Delicious Kg",
+    "precio": 45.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Royal Gala Kg",
+    "precio": 45.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Plátano Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Piña Gota Miel Kg",
+    "precio": 25.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Golden Bolsa",
+    "precio": 35.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Uva Roja sin Semilla Kg",
+    "precio": 94.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón sin Semilla Kg",
+    "precio": 36.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Naranja Kg",
+    "precio": 27.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Fresas Charola con 454 gr",
+    "precio": 79.8,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Limón con semilla Kg",
+    "precio": 34.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Hass Malla pza",
+    "precio": 39.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Aguacate Hass Jumbo Kg",
+    "precio": 48.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papaya Kg",
+    "precio": 41.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Manzana Granny Smith Kg",
+    "precio": 45.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pepino Verde Kg",
+    "precio": 24.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Melón Chino Kg",
+    "precio": 32.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Mandarina Kg",
+    "precio": 49.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pera Danjou kg",
+    "precio": 64.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Guayaba Kg",
+    "precio": 52.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Kiwi Kg",
+    "precio": 89.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jícama Kg",
+    "precio": 29.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa blanca Kg",
+    "precio": 49.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla blanca Kg",
+    "precio": 48.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Huaje Saladette Kg",
+    "precio": 64.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Jitomate Bola Kg",
+    "precio": 99.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa Morena Kg",
+    "precio": 21.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Tomatillo Verde sin Cascara Kg",
+    "precio": 54.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Serrano Kg",
+    "precio": 78.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Calabaza Italiana Criolla Kg",
+    "precio": 41.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Ajo granel kg",
+    "precio": 239.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Zanahoria Kg",
+    "precio": 14.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Poblano Kg",
+    "precio": 92.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Lechuga Romana 1 pza",
+    "precio": 19.9,
+    "unidad": "pza"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cebolla Amarilla Kg",
+    "precio": 23.8,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Papa Cambray Kg",
+    "precio": 42.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Cilantro Manojo",
+    "precio": 11.5,
+    "unidad": "manojo"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Brócoli Kg",
+    "precio": 68.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Jalapeño Cuaresmeño Kg",
+    "precio": 37.1,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chile Pimiento Morron Rojo Kg",
+    "precio": 120.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Pimiento Morrón Verde Kg",
+    "precio": 88.0,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Chayote sin Espinas Kg",
+    "precio": 34.9,
+    "unidad": "kg"
+  },
+  {
+    "tienda": "Soriana",
+    "nombre": "Camote Amarillo Kg",
+    "precio": 74.9,
+    "unidad": "kg"
+  }
+]
